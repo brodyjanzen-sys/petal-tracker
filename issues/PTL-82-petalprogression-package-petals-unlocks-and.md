@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 20:03 · claude · comment: Petals are now XP (never spent) driving Bloom levels — see progression.md and PTL-165.
