@@ -1,0 +1,41 @@
+---
+id: PTL-180
+title: "Petal Steps: the second isle"
+status: Backlog
+priority: high
+project: web
+milestone: M1 First Bloom
+labels: [design, feature, delight]
+assignee: art-director
+estimate: 5
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and wake it up — blossoms, lanterns, doves and a staircase that loops into itself.
+
+## Acceptance criteria
+
+- [ ] Petal Steps isle per world-bible §3.2: look, palette, Lavender Rain + ambience, 9 restore beats, inhabitants, keepsake
+- [ ] Arrival vignette (4 beats) and the Endless Stair impossible moment at the finale
+- [ ] Postcard on finale (with the scrapbook ticket)
+
+## QA test points
+
+- Screenshots: arrival frames, beats 0/5/9, the impossible moment; no console errors.
+- Vibe: girly · fun
+
+_Plan via /ticket-plan._
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 21:48 · game-designer · created in Backlog
