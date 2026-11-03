@@ -36,3 +36,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 21:48 · game-designer · comment: World bible §3.2–3.3: Petal Steps (Endless Stair) and Mist Lake (the hush + echo; the Mirror; the egg) — beats and moments specified. Web versions: PTL-180, PTL-181.
