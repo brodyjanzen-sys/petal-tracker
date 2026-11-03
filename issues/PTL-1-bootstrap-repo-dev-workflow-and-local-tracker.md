@@ -66,3 +66,4 @@ Chill: Brody sees calm, readable progress without learning developer tools; the 
 - 2026-11-02 19:38 · brody · created in Todo
 - 2026-11-02 19:38 · ios-engineer · plan written
 - 2026-11-02 19:38 · ios-engineer · status: Todo → In Progress
+- 2026-11-02 19:38 · ios-engineer · comment: Tracker is live: `scripts/tk init` created the team, 14 projects and README; seed issues PTL-1 to PTL-7 created with `tk new`. Board: `scripts/tk html` → tracker/out/index.html, or `scripts/tk serve`.
