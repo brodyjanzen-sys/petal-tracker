@@ -2,9 +2,9 @@
 id: PTL-50
 title: "Adaptive music layers that grow with the board"
 status: Backlog
-priority: high
+priority: urgent
 project: sound
-milestone: M2 The Gift
+milestone: M1 First Bloom
 labels: [audio, playtest, differentiator]
 assignee: sound-designer
 estimate: 5
@@ -38,3 +38,5 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 20:03 · claude · milestone: M2 The Gift → M1 First Bloom
+- 2026-11-02 20:03 · claude · priority: high → urgent
