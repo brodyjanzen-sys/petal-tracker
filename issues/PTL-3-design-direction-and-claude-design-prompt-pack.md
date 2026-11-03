@@ -38,8 +38,25 @@ As the art director, I want a written design direction and a pack of ready-to-us
 
 ## Plan
 
-_No plan yet._
+### Approach
+Start from the feeling — a quiet garden at dawn, pastel and soft — and derive concrete rules. Write the brief first, then derive the prompt pack from it so every prompt quotes the same vocabulary. Each prompt is a template: a short fixed preamble (brief summary + constraints) followed by a per-surface ask and the expected handoff format.
+
+### Files / areas
+- `design/brief.md`
+- `design/prompts/*.md` — one per surface: app icon, board, victory bloom, journey map, settings, onboarding
+- `design/README.md` — how handoffs flow into `design/handoffs/`
+- Later: tokens move into the design-system package (follow-up issue)
+
+### Branch
+`docs/ptl-3-design-direction`
+
+### QA
+Dry-run two prompts in Claude Design; check palette contrast; Brody picks a direction and that choice becomes follow-up token issues.
+
+### Vibe check
+Girly and relaxing by construction: the brief is where those words become colours, curves and sounds.
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in In Progress
+- 2026-11-02 19:38 · art-director · plan written
