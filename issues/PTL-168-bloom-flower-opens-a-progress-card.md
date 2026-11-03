@@ -1,0 +1,40 @@
+---
+id: PTL-168
+title: "Bloom flower opens a progress card"
+status: In Progress
+priority: high
+project: web
+milestone: M0 Seedling
+labels: [ui, delight, bug]
+assignee: ios-engineer
+estimate: 1
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, when I tap the little flower with my Bloom number, I want to see how close I am to the next Bloom and what's waiting for me.
+
+## Acceptance criteria
+
+- [x] The Bloom flower opens the same card on the home and game screens (the puzzle stays underneath)
+- [x] Card: Bloom level, big flower filling with petals, `into / need` petals, the next gift wrapped (kind icon + Bloom level), and the next song if it isn't the next gift
+- [x] Music-box button on the card (the home flower used to open the music box directly)
+- [x] Reduce Motion respected
+
+## QA test points
+
+- Chrome: game screen → tap flower → card shows Bloom 1, 0/20, gifts at 2 and 3; no console errors.
+- Vibe: fun · girly
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 21:35 · claude · created in In Progress
