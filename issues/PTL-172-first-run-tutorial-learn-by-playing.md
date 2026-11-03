@@ -1,0 +1,41 @@
+---
+id: PTL-172
+title: "First-run tutorial: learn by playing"
+status: Todo
+priority: urgent
+project: web
+milestone: M0 Seedling
+labels: [ux, feature, playtest]
+assignee: game-designer
+estimate: 5
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want a friendly first-time walkthrough that teaches me sudoku and how Petal works by actually playing, so I'm never confused.
+
+## Acceptance criteria
+
+- [ ] Flow per docs/game-design/tutorial.md §2: hello (name + picture) → sudoku? → rule → first note → sing → pencil → oops → firefly → bloom, then the home tour
+- [ ] Learn-by-doing on a real 4×4 board; every step skippable; "I know sudoku" skips the rules
+- [ ] Runs once on first launch; replayable from Settings
+- [ ] Calm Contract: no pressure, kind copy, Reduce Motion paths
+
+## QA test points
+
+- Chrome: full run-through at phone size, screenshot every step; skip paths; replay from Settings; no console errors.
+- Device playtest: Brody runs it cold; then Player One.
+- Vibe: chill · fun — she should feel clever, never lost
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 21:41 · claude · created in Todo
