@@ -1,7 +1,7 @@
 ---
 id: PTL-188
 title: "Hotfix: Petal jumps back to the start screen while she plays (iPhone)"
-status: In Progress
+status: QA
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -45,3 +45,4 @@ _No plan yet._
 - 2026-11-02 23:24 · sound-designer · comment: Verified in Chrome (Rush stage 2 + an automated player placing/erasing every 0.45 s, ~100 s each). BEFORE v0.2.0 (her live link): 13,879 audio nodes created, 0 ever disconnected (~140/s accumulating ≈ 500k/hour). AFTER f2ca611: 13,953 created, 13,694 disconnected; still-connected flat at 226–298 (≈25 permanent buses + what's sounding); live chains 24–32, peak 47, 0 skipped. Reload mid-puzzle → straight back on the same board (30 digits), no splash; first touch wakes the music (ctx running). App health sheet renders (Settings → long-press 'Petal 0.2.1'). Tests 100/100, typecheck clean, build ok, no console errors. Needs her iPhone: play the Journey 20+ min; then check App health shows 0 unexpected restarts.
 - 2026-11-02 23:26 · claude · comment: Lead verification: 100/100 tests, typecheck clean, build ok. Independent 30 s stress (Rush forced, 98 placements): created 769 / disposed 742, live 25–38, peak 50 — bounded. Resume-on-reload confirmed (landed on the board). On the test link; awaiting Brody's 'release' (hotfix from main → v0.2.1).
 - 2026-11-02 23:27 · claude · comment: Released as v0.2.1 (Brody: 'release'): main ee13758, tag v0.2.1, her link serves app-gbiaw5q7.js; merged back into staging. Gate: tracker valid, tk 13/13, web 100/100, typecheck clean. Stays in QA until Player One plays ~20 min of Journey on her iPhone and App health shows 0 unexpected restarts.
+- 2026-11-02 23:27 · claude · status: In Progress → QA
