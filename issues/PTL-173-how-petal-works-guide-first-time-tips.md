@@ -1,7 +1,7 @@
 ---
 id: PTL-173
 title: "\"How Petal works\" guide + first-time tips"
-status: In Progress
+status: Done
 priority: high
 project: web
 milestone: M0 Seedling
@@ -46,3 +46,4 @@ _No plan yet._
 - 2026-11-02 22:48 · game-designer · comment: Built on feat/ptl-171-tutorial-profile. 'How Petal works': 15 illustrated cards + Replay the tutorial; once-only tips (journey, notes, tier, gift, levelup, garden), queued one at a time, never during the tutorial. Verified each card renders and each tip fires once.
 - 2026-11-02 22:51 · claude · comment: Combined on feat/web-batch-2 @ e5d7a3b (Rush + Android fit + tutorial/profile/guide; clean merge). Lead check: 71/71 tests, typecheck clean, build ok; phone-frame 290×640: document = viewport, tutorial hello renders. On the test link https://preview.petal-bloom-1g8.pages.dev. Her link untouched.
 - 2026-11-02 22:55 · claude · comment: Released in web v0.2.0 (Brody: 'release', 2026-11-02): staging a4b5944 → main 5108eee, tag v0.2.0, live at https://petal-bloom-1g8.pages.dev (verified: update arrives on second open, no console errors).
+- 2026-11-02 22:55 · claude · status: In Progress → Done
