@@ -10,7 +10,7 @@ assignee: ios-engineer
 estimate: 8
 parent: null
 blocked_by: []
-branch: null
+branch: feat/ptl-154-web-app
 created: 2026-11-02
 updated: 2026-11-02
 ---
@@ -64,3 +64,4 @@ As Player One, I want to tap a Petal icon on my home screen and play a calm, bea
 - 2026-11-02 19:55 · claude · created in In Progress
 - 2026-11-02 19:55 · brody · plan written
 - 2026-11-02 19:55 · brody · comment: Requested directly by Brody in chat (2026-11-02): 'can you make a web app for now that she can add to her home screen?' — treated as approval to build; hosting waits for his choice (PTL-155).
+- 2026-11-02 19:55 · brody · branch: none → feat/ptl-154-web-app
