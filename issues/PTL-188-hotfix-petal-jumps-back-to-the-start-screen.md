@@ -40,3 +40,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 23:13 · claude · created in In Progress
+- 2026-11-02 23:13 · claude · comment: Brody (2026-11-02): 'shes playing it but it keeps resetting back to the start screen randomly' — 'shes on journey, playing as add to home screen open as web app' — 'shes not minimizing it though, shes actively playing the board'. No code reloads the page; a reload mid-play on iOS = WebContent process killed. Prime suspect: WebKit keeps finished per-note Web Audio chains connected (Chrome GCs them), so nodes accumulate during play (worse in the Rush) → memory/CPU → jetsam. Secondary: hidden home world keeps animating under the board. Journey progress is safe (journeyGame resumes the unsolved game).
