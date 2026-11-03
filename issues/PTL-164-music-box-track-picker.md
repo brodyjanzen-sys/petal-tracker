@@ -9,7 +9,7 @@ labels: [ui, audio, delight]
 assignee: ios-engineer
 estimate: 3
 parent: null
-blocked_by: []
+blocked_by: [PTL-157, PTL-166]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -38,3 +38,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 20:03 · claude · created in Backlog
+- 2026-11-02 20:03 · claude · blocked_by: +PTL-157 +PTL-166
