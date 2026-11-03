@@ -1,7 +1,7 @@
 ---
 id: PTL-172
 title: "First-run tutorial: learn by playing"
-status: In Progress
+status: Done
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -47,3 +47,4 @@ _No plan yet._
 - 2026-11-02 22:48 · game-designer · comment: Built on feat/ptl-171-tutorial-profile. 4×4 learn-by-doing tutorial spoken by Petal (the firefly): hello → played before? → rule → first note → a row sings → pencil → mistake + eraser → firefly (where / why / answer) → finish & bloom → 7-stop spotlight tour → end card. Every step skippable (skip ›, ×), 'I know sudoku' path, replay from the guide. Verified end to end in Chrome from a fresh state; no console errors. Reduce Motion not checked on a device.
 - 2026-11-02 22:51 · claude · comment: Combined on feat/web-batch-2 @ e5d7a3b (Rush + Android fit + tutorial/profile/guide; clean merge). Lead check: 71/71 tests, typecheck clean, build ok; phone-frame 290×640: document = viewport, tutorial hello renders. On the test link https://preview.petal-bloom-1g8.pages.dev. Her link untouched.
 - 2026-11-02 22:55 · claude · comment: Released in web v0.2.0 (Brody: 'release', 2026-11-02): staging a4b5944 → main 5108eee, tag v0.2.0, live at https://petal-bloom-1g8.pages.dev (verified: update arrives on second open, no console errors).
+- 2026-11-02 22:55 · claude · status: In Progress → Done
