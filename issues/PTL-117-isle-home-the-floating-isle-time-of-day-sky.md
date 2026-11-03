@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 21:48 · game-designer · comment: World bible §4: the Isle home becomes the Home Isle hub (Dawn Garden) — Sunlit Spot, Gate/Road, Teahouse, Garden, music box, Heart Bloom, Petal's notebook; camera glides; dock of three stays. Web version: PTL-177.
