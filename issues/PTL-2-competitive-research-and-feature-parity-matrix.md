@@ -37,8 +37,25 @@ As the game designer, I want a clear picture of what the best sudoku apps do —
 
 ## Plan
 
-_No plan yet._
+### Approach
+Study the leading apps through their App Store listings, reviews, release notes and gameplay videos, then write three documents. The parity matrix is the deliverable that drives the backlog: rows are features (input modes, notes, hints, difficulty, daily, events, stats, themes, sound, accessibility, sync, monetisation), columns are apps, and the last column is Petal's call plus the target project.
+
+### Files / areas
+- `docs/research/competitive-analysis.md`
+- `docs/research/feature-parity.md`
+- `docs/research/inspiration.md`
+- Follow-up issues via `scripts/tk new … --status Backlog`
+
+### Branch
+`docs/ptl-2-competitive-research`
+
+### QA
+Cross-check matrix project slugs against `scripts/tk projects`; `scripts/tk validate` after creating follow-ups; Brody reviews the "never" column.
+
+### Vibe check
+Fun and girly: we borrow what makes the best apps delightful and leave behind anything that pressures her.
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in In Progress
+- 2026-11-02 19:38 · game-designer · plan written
