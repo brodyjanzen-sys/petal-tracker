@@ -39,3 +39,4 @@ _No plan yet._
 
 - 2026-11-02 21:35 · claude · created in In Progress
 - 2026-11-02 21:35 · claude · comment: Brody (2026-11-02): 'the flower with the one in the game screen' doesn't do anything — it only bumped. Fixed: opens the Bloom card everywhere. Verified in Chrome (local build). Uncommitted, unpublished.
+- 2026-11-02 22:22 · claude · comment: Committed (Brody: 'yes') as dd3e92e on feat/ptl-169-world-modes (40/40 tests in a clean copy). On the private test link https://preview.petal-bloom-1g8.pages.dev for Brody's Android; production untouched. Next: Brody tries it → merge to staging → release.
