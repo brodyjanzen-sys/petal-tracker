@@ -38,3 +38,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 21:45 · claude · comment: Design change (Brody 2026-11-02): no remaining-count dots — a colour fill rising with placed/9, bolder + glow at 1–2 left, flower when done (PTL-174).
