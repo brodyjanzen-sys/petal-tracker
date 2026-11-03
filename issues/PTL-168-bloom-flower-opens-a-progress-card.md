@@ -38,3 +38,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:35 · claude · created in In Progress
+- 2026-11-02 21:35 · claude · comment: Brody (2026-11-02): 'the flower with the one in the game screen' doesn't do anything — it only bumped. Fixed: opens the Bloom card everywhere. Verified in Chrome (local build). Uncommitted, unpublished.
