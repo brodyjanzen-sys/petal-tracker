@@ -1,0 +1,41 @@
+---
+id: PTL-170
+title: "Notes mode breaks the game-screen layout (pad floats over tools)"
+status: In Progress
+priority: urgent
+project: web
+milestone: M0 Seedling
+labels: [bug, ui]
+assignee: ios-engineer
+estimate: 1
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want to switch pencil notes on and off without the screen falling apart, and to tell the eraser and the pencil apart at a glance.
+
+## Acceptance criteria
+
+- [ ] Toggling Notes never moves the layout: tools row stays visible, pad keeps its size, board stays put
+- [ ] Root cause fixed: cell pencil-mark styles scoped to `.cell .notes`; pad state classes renamed so they can't collide
+- [ ] Erase looks like an eraser, Notes like a pencil — no two pen-like icons
+- [ ] Notes is a clear on/off toggle; centre notes behind a long-press (with a visible badge)
+
+## QA test points
+
+- Chrome (desktop + Android-sized): toggle notes on/off ×5, add corner + centre notes, erase, undo — layout unchanged, no console errors; screenshots before/after.
+- Brody re-tests on his Android phone after the next publish.
+- Vibe: chill — nothing should ever feel broken
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 21:39 · claude · created in In Progress
