@@ -39,3 +39,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:45 · claude · created in In Progress
+- 2026-11-02 21:45 · claude · comment: Brody (2026-11-02): 'instead of the literal count on each number, use an intuitive UX like bolder emphasis, etc.' Folded into the PTL-169 builder's batch (same code).
