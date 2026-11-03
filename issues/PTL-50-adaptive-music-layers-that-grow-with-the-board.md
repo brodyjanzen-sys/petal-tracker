@@ -1,7 +1,7 @@
 ---
 id: PTL-50
 title: "Adaptive music layers that grow with the board"
-status: Backlog
+status: Todo
 priority: urgent
 project: sound
 milestone: M1 First Bloom
@@ -40,3 +40,4 @@ _Plan via /ticket-plan._
 - 2026-11-02 19:52 · claude · created in Backlog
 - 2026-11-02 20:03 · claude · milestone: M2 The Gift → M1 First Bloom
 - 2026-11-02 20:03 · claude · priority: high → urgent
+- 2026-11-02 20:03 · claude · status: Backlog → Todo
