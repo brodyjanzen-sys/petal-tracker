@@ -4,7 +4,7 @@ title: "Competitive research & feature-parity matrix"
 status: In Progress
 priority: high
 project: foundations
-milestone: Research
+milestone: M0 Seedling
 labels: [docs, parity]
 assignee: game-designer
 estimate: 3
@@ -59,3 +59,4 @@ Fun and girly: we borrow what makes the best apps delightful and leave behind an
 
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · game-designer · plan written
+- 2026-11-02 19:46 · brody · milestone: Research → M0 Seedling
