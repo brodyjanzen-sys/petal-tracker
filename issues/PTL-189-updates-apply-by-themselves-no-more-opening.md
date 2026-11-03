@@ -37,3 +37,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 23:27 · claude · created in Todo
+- 2026-11-02 23:27 · claude · comment: Brody (2026-11-02): 'open twice?' — the service worker serves the cached shell first; updates land on the second open. Now that resume-on-restart exists (PTL-188), an automatic switch at a safe moment can be seamless.
