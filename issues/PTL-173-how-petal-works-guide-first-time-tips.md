@@ -1,0 +1,40 @@
+---
+id: PTL-173
+title: "\"How Petal works\" guide + first-time tips"
+status: Todo
+priority: high
+project: web
+milestone: M0 Seedling
+labels: [ux, docs, feature]
+assignee: game-designer
+estimate: 3
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, when I wonder "what does this do?", I want a gentle guide that answers my question in a sentence or two, with a picture.
+
+## Acceptance criteria
+
+- [ ] Settings → "How Petal works": the 15 questions in docs/game-design/tutorial.md §3, each a small card with an illustration or mini animation
+- [ ] "Replay the tutorial" entry
+- [ ] First-time tips (once each, non-blocking bubbles): first Journey, first gift, first garden flower, first notes, first level-up, first new tier
+- [ ] Copy reviewed for warmth and accuracy against the actual behaviour
+
+## QA test points
+
+- Chrome: open every card; each tip fires once and never again (persisted).
+- Vibe: chill
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 21:41 · claude · created in Todo
