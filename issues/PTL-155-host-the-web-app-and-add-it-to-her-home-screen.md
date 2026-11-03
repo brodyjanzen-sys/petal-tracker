@@ -44,3 +44,4 @@ _No plan yet._
 - 2026-11-02 21:27 · claude · comment: Hosted 2026-11-02 on Brody's personal Cloudflare account (not the Spraggs work account): https://petal-bloom-1g8.pages.dev (classic Pages project 'petal-bloom', created with --force because wrangler 4.156 now delegates new Pages projects to Workers). Live check: loads, no console errors, service worker active + controlling, manifest standalone, apple-touch-icon present. Next: Brody tries it on his phone, then installs on hers. Redeploys only on his OK.
 - 2026-11-02 21:27 · claude · status: Todo → In Progress
 - 2026-11-02 22:22 · claude · comment: Preview channel set up (2026-11-02): Cloudflare Pages branch 'preview' → https://preview.petal-bloom-1g8.pages.dev for Brody's testing; production (her link) only changes on 'release'.
+- 2026-11-02 22:55 · claude · comment: v0.2.0 is live on her link. Remaining: add it to her iPhone's home screen (Safari → Share → Add to Home Screen) — the gift moment.
