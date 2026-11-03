@@ -39,3 +39,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:39 · claude · created in In Progress
+- 2026-11-02 21:39 · claude · comment: Reported by Brody on Android (2026-11-02): 'what does the pen do? it broke on my android when i clicked it and clicked something else'. Reproduced live in Chrome: .pad gets class 'notes' → matches cell rule '.notes{position:absolute;inset:7%…}' → pad absolute, tools hidden behind it, .controls collapses to 46px. Also: Erase (feather) reads as a second pen; Notes is a confusing 3-state cycle. Fix delegated to the PTL-169 builder (same files).
