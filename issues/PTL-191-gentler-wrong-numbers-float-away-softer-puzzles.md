@@ -1,0 +1,44 @@
+---
+id: PTL-191
+title: "Gentler: wrong numbers float away, softer puzzles, a Journey that adapts"
+status: In Progress
+priority: urgent
+project: web
+milestone: M0 Seedling
+labels: [ux, engine, feature, playtest]
+assignee: game-designer
+estimate: 5
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want puzzles that feel doable and a board that never fills up with my wrong guesses, so playing stays relaxing instead of frustrating.
+
+## Acceptance criteria
+
+- [ ] Gentle mode (default): a wrong number blushes, wobbles, then floats away as a petal, leaving a crossed-out note of that number in the cell; never a penalty
+- [ ] Existing boards: wrong numbers in her in-progress games float away on first open after the update (crossed-out notes kept), with a soft line from Petal
+- [ ] Puzzle bank rebuilt: Gentle 44–48 givens (singles only), Easy ~38–42, Medium ~33–35, Hard/Expert unchanged-ish; uniqueness + soundness tests still pass
+- [ ] Journey curve much slower (chapter 1 all Gentle; chapter 2 Gentle→Easy; …) + invisible adaptation (struggle → gentler next; two smooth solves → step up)
+- [ ] "Something gentler" from the difficulty petals on any board: swap to an easier puzzle at the same stone, no penalty
+- [ ] Teacher/Purist keep their behaviour; Settings copy explains Gentle ("wrong numbers float away")
+
+## QA test points
+
+- Unit tests: bank givens per tier; adaptive curve function; float-away keeps a crossed note and never touches givens/correct digits; tidy-on-open migration.
+- Chrome: place a wrong digit → it floats away and leaves "×3"; open an old save with wrong digits → tidied; swap for gentler.
+- Player One: "does it feel relaxing now?"
+- Vibe: chill · relaxing — never frustrating
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 23:42 · claude · created in In Progress
