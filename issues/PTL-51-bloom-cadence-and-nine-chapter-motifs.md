@@ -1,6 +1,6 @@
 ---
 id: PTL-51
-title: "Bloom cadence & nine chapter motifs"
+title: "Bloom cadence & a motif for every track"
 status: Backlog
 priority: high
 project: sound
@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 20:03 · claude · title: "Bloom cadence & nine chapter motifs" → "Bloom cadence & a motif for every track"
