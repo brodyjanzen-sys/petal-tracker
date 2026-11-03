@@ -40,3 +40,4 @@ _No plan yet._
 
 - 2026-11-02 19:55 · claude · created in Todo
 - 2026-11-02 19:55 · brody · blocked_by: +PTL-154
+- 2026-11-02 19:58 · brody · comment: Brody chose Cloudflare Pages (2026-11-02). Next: he creates a personal Cloudflare account and runs 'bunx wrangler login' once; then 'bunx wrangler pages deploy web/dist --project-name <name>' on his OK.
