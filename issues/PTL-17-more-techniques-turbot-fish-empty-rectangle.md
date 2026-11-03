@@ -40,3 +40,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 20:34 · claude · comment: Partly delivered early in PTL-6: Empty Rectangle, finned X-Wing, finned Swordfish, Unique Rectangle type 1 already implemented + soundness-tested. Re-scope to the remainder (turbot fish family, UR types 2–6, etc.) at /ticket-plan.
