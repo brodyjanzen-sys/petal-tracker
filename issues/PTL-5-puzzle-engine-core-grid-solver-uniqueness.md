@@ -65,3 +65,4 @@ Relaxing: a fair, unique puzzle every time means she never hits a dead end that 
 - 2026-11-02 19:38 · puzzle-engineer · branch: none → feat/ptl-5-engine-core
 - 2026-11-02 19:46 · brody · milestone: Core engine → M0 Seedling
 - 2026-11-02 20:34 · claude · comment: Implemented on feat/ptl-5-engine-core @ 1851120 (puzzle-engineer). 45 tests pass. Release perf (M2 Ultra): solve+uniqueness AI Escargot 0.28 ms; generation 0.3–0.6 ms/puzzle. Note: debug test-speed fix 6e61b9c lives on the PTL-6 branch — cherry-pick if PTL-5 merges alone. /code-review not yet run (runs once in /ticket-work).
+- 2026-11-02 21:08 · claude · comment: Merged to staging as 2d6236d (Brody: 'commit and merge them all'). Gate after merge: 45 tests ✓.
