@@ -39,8 +39,27 @@ As Player One, I want to tap a Petal icon on my home screen and play a calm, bea
 
 ## Plan
 
-_No plan yet._
+**Approach.** Grow the feel prototype into a real installable web app in `web/`: Bun + TypeScript, no framework, bundled by `bun build` into static files in `web/dist/` (any static host works). Visuals from the v0 Claude Design handoff (`design/handoffs/2026-11-02-petal-v0/`: tokens.css, the slab board, pebbles, icons, the Isle art) with the brief's contrast fixes; sound from `docs/game-design/audio.md`.
+
+**Modules.**
+- `web/src/engine/` — JS sudoku engine: grid, bitmask solver, uniqueness, seeded RNG, generator, a human-technique solver (singles → locked candidates → subsets → X-Wing/Swordfish → XY/XYZ-Wing → skyscraper/kite) for grading and hints. `bun test` incl. the soundness property. (The Swift engine, PTL-5/6, stays the native source of truth; once it lands we can regenerate the bank with it.)
+- `web/scripts/gen-bank.ts` → `web/src/puzzles.json`: a graded bank per tier (Gentle, Easy, Medium, Hard, Expert); Today's Bloom = date-seeded pick, identical on every device.
+- `web/src/audio/` — Web Audio synth (kalimba pluck, pad, layers, arpeggios, bloom cadence) from the prototype; `navigator.audioSession` where supported; a sound toggle + "play on silent" option.
+- `web/src/ui/` — Home (Isle, three wordless choices), Board, Bloom, Garden calendar, Settings sheet.
+- `web/src/store/` — versioned localStorage schema: in-progress puzzle (save every move), petals, garden days, settings, seen-puzzle ledger; export/import backup.
+- `web/public/` — manifest, service worker (offline, cache-busting by build hash), icons incl. 180 px apple-touch-icon.
+
+**iOS specifics.** Standalone meta tags, `viewport-fit=cover` + safe areas, no double-tap zoom, no overscroll bounce, audio unlocked on first tap, haptic tick via the iOS 18+ switch-input technique if it works (else none).
+
+**Non-code steps.** Hosting is PTL-155 (Brody chooses; outward-facing, so it waits for his OK). No personal content goes into this public build.
+
+**Branch.** `feat/ptl-154-web-app` off `staging` (committed when Brody says "commit").
+
+**QA.** `bun test` (engine); Chrome at 375×812 and 430×932 — no console errors, place/complete-row/solve/bloom, reload resumes; offline after first load; then a device check via PTL-155.
+
+**Vibe check.** Girly (Dawn/Moonlight, petals, flowers), chill (no timer, no failure), relaxing (breathing board, music), fun (bloom, petals, garden, daily ritual).
 
 ## Activity
 
 - 2026-11-02 19:55 · claude · created in In Progress
+- 2026-11-02 19:55 · brody · plan written
