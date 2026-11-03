@@ -61,3 +61,4 @@ Girly and relaxing by construction: the brief is where those words become colour
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · art-director · plan written
 - 2026-11-02 19:46 · brody · milestone: Direction → M0 Seedling
+- 2026-11-02 21:08 · claude · comment: Merged to staging as 1c8154a (Brody: 'commit and merge them all'). Brief + prompt pack + v0 Claude Design handoff + feel prototype. Mockup review continues in PTL-32.
