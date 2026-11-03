@@ -60,3 +60,4 @@ Fun and girly: we borrow what makes the best apps delightful and leave behind an
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · game-designer · plan written
 - 2026-11-02 19:46 · brody · milestone: Research → M0 Seedling
+- 2026-11-02 21:08 · claude · comment: Merged to staging as 85f8169 (Brody: 'commit and merge them all').
