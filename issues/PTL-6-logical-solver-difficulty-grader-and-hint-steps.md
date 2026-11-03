@@ -39,8 +39,25 @@ As Player One, I want puzzles labelled by how they actually feel to solve, and h
 
 ## Plan
 
-_No plan yet._
+### Approach
+Build on PTL-5's geometry and candidates. Each technique is a small pure function `(Board) -> Step?`, tried in ascending difficulty; the logical solver loops "apply the easiest available step" until solved or stuck. Steps are value types the board can animate and the hint system can show with highlights instead of words. The grader replays the solve and maps the hardest technique (plus step count) onto six tiers. `generate(difficulty:seed:)` draws candidates from PTL-5's generator on a seeded stream and keeps the first that grades to the requested tier, with a bounded number of attempts.
+
+### Files / areas
+- `Sources/SudokuEngine/Logic/` — `Technique.swift`, `Step.swift`, one file per technique family, `LogicalSolver.swift`
+- `Sources/SudokuEngine/Grader.swift`, `Hints.swift`
+- `Sources/sudoku-tool/` — `grade` and `hint` subcommands
+- `Tests/SudokuEngineTests/Logic/` — technique fixtures, the soundness property test, tier-exactness tests
+
+### Branch
+`feat/ptl-6-logic-grader`
+
+### QA
+Fixtures per technique; the soundness property test (logic vs brute force) over many seeds — never weakened to pass; tier-exactness; timing in release mode. Blocked by PTL-5 for the core types: PTL-5 merges into `staging` first.
+
+### Vibe check
+Fun and chill: hints teach rather than tell, and difficulty labels are honest, so a "gentle" puzzle really is gentle.
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in In Progress
+- 2026-11-02 19:38 · puzzle-engineer · plan written
