@@ -4,7 +4,7 @@ title: "Install Xcode & the iOS toolchain"
 status: Todo
 priority: urgent
 project: foundations
-milestone: Toolchain
+milestone: M0 Seedling
 labels: [human, infra]
 assignee: brody
 estimate: 2
@@ -65,3 +65,4 @@ Chill: one sitting with a cup of tea, no surprises; the agent explains every pro
 
 - 2026-11-02 19:38 · brody · created in Todo
 - 2026-11-02 19:38 · ios-engineer · plan written
+- 2026-11-02 19:46 · brody · milestone: Toolchain → M0 Seedling
