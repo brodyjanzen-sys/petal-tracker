@@ -44,3 +44,4 @@ _No plan yet._
 - 2026-11-02 22:25 · claude · status: Todo → In Progress
 - 2026-11-02 22:25 · claude · branch: none → feat/ptl-171-tutorial-profile
 - 2026-11-02 22:25 · claude · comment: Brody (2026-11-02): 'start the tutorial and profile now'. Built in a separate worktree on feat/ptl-171-tutorial-profile (from dd3e92e) because the Rush (PTL-185) is concurrently editing web/ in the main checkout.
+- 2026-11-02 22:48 · game-designer · comment: Built on feat/ptl-171-tutorial-profile (14e71cd, d06137e, 58d39d0). Name + photo (on-device crop → 256 px JPEG, ~6 KB) or six pastel avatars; her picture in every Bloom flower; time-aware greeting; '{name}'s garden'; 'For you, {name}'; Settings → You. Verified in Chrome: set name/photo/avatar, reload persists, backup restore round-trip keeps profile. 53/53 tests, typecheck clean.
