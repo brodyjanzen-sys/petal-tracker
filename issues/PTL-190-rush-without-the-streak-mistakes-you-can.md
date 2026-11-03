@@ -10,7 +10,7 @@ assignee: art-director
 estimate: 2
 parent: null
 blocked_by: []
-branch: null
+branch: fix/ptl-190-rush-streak-errors
 created: 2026-11-02
 updated: 2026-11-02
 ---
@@ -40,3 +40,4 @@ _No plan yet._
 
 - 2026-11-02 23:37 · claude · created in In Progress
 - 2026-11-02 23:37 · claude · comment: Brody (2026-11-02): 'the white streak across the board is too distracting on rush, and errors are not noticeable enough'.
+- 2026-11-02 23:37 · claude · branch: none → fix/ptl-190-rush-streak-errors
