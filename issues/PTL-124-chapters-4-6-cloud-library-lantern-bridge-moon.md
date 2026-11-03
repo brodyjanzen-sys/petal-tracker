@@ -1,6 +1,6 @@
 ---
 id: PTL-124
-title: "Chapters 4–6: Cloud Library, Lantern Bridge, Moon Pool"
+title: "Chapters 4–6: Cloud Library, Sea Glass Shore, Moon Pool"
 status: Backlog
 priority: medium
 project: world
@@ -35,3 +35,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 21:48 · game-designer · title: "Chapters 4–6: Cloud Library, Lantern Bridge, Moon Pool" → "Chapters 4–6: Cloud Library, Sea Glass Shore, Moon Pool"
