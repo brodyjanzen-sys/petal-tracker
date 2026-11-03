@@ -43,3 +43,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · blocked_by: +PTL-180
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 22:17 · claude · title: "Mist Lake + the cloud wall that waits for Christmas" → "Mist Lake: the third isle"
+- 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): no cloud wall — 'open it all'. The whole Road is available in the web app; drop the Christmas cloud-wall scope.
