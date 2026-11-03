@@ -42,3 +42,4 @@ _No plan yet._
 - 2026-11-02 21:41 · claude · comment: Brody (2026-11-02): "She's going to need a full tutorial, she'll have a lot of questions about how it works. also can you let her have an account with a name and profile pic?" Spec: docs/game-design/tutorial.md.
 - 2026-11-02 22:25 · claude · status: Todo → In Progress
 - 2026-11-02 22:25 · claude · branch: none → feat/ptl-171-tutorial-profile
+- 2026-11-02 22:25 · claude · comment: Brody (2026-11-02): 'start the tutorial and profile now'. Built in a separate worktree on feat/ptl-171-tutorial-profile (from dd3e92e) because the Rush (PTL-185) is concurrently editing web/ in the main checkout.
