@@ -4,7 +4,7 @@ title: "Design direction & Claude Design prompt pack"
 status: In Progress
 priority: high
 project: design-system
-milestone: Direction
+milestone: M0 Seedling
 labels: [design, docs]
 assignee: art-director
 estimate: 3
@@ -60,3 +60,4 @@ Girly and relaxing by construction: the brief is where those words become colour
 
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · art-director · plan written
+- 2026-11-02 19:46 · brody · milestone: Direction → M0 Seedling
