@@ -10,7 +10,7 @@ assignee: game-designer
 estimate: 5
 parent: null
 blocked_by: []
-branch: null
+branch: feat/ptl-191-gentler
 created: 2026-11-02
 updated: 2026-11-02
 ---
@@ -43,3 +43,4 @@ _No plan yet._
 
 - 2026-11-02 23:42 · claude · created in In Progress
 - 2026-11-02 23:42 · claude · comment: Brody (2026-11-02): 'it's to hard, it also lets the board get filled up with wrong answers which makes it impossible and frustrating'. Measured: bank Gentle 36 givens, Easy ~30, Medium+ 24–30; Journey reaches Easy at stone 4 and Medium in chapter 2.
+- 2026-11-02 23:42 · claude · branch: none → feat/ptl-191-gentler
