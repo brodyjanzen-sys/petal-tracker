@@ -4,7 +4,7 @@ title: "Puzzle engine core: grid, solver, uniqueness, seeded generator"
 status: In Progress
 priority: urgent
 project: engine
-milestone: Core engine
+milestone: M0 Seedling
 labels: [engine, feature]
 assignee: puzzle-engineer
 estimate: 5
@@ -63,3 +63,4 @@ Relaxing: a fair, unique puzzle every time means she never hits a dead end that 
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · puzzle-engineer · plan written
 - 2026-11-02 19:38 · puzzle-engineer · branch: none → feat/ptl-5-engine-core
+- 2026-11-02 19:46 · brody · milestone: Core engine → M0 Seedling
