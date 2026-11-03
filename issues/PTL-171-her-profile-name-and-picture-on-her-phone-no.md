@@ -1,7 +1,7 @@
 ---
 id: PTL-171
 title: "Her profile: name & picture (on her phone, no sign-up)"
-status: In Progress
+status: Done
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -47,3 +47,4 @@ _No plan yet._
 - 2026-11-02 22:48 · game-designer · comment: Built on feat/ptl-171-tutorial-profile (14e71cd, d06137e, 58d39d0). Name + photo (on-device crop → 256 px JPEG, ~6 KB) or six pastel avatars; her picture in every Bloom flower; time-aware greeting; '{name}'s garden'; 'For you, {name}'; Settings → You. Verified in Chrome: set name/photo/avatar, reload persists, backup restore round-trip keeps profile. 53/53 tests, typecheck clean.
 - 2026-11-02 22:51 · claude · comment: Combined on feat/web-batch-2 @ e5d7a3b (Rush + Android fit + tutorial/profile/guide; clean merge). Lead check: 71/71 tests, typecheck clean, build ok; phone-frame 290×640: document = viewport, tutorial hello renders. On the test link https://preview.petal-bloom-1g8.pages.dev. Her link untouched.
 - 2026-11-02 22:55 · claude · comment: Released in web v0.2.0 (Brody: 'release', 2026-11-02): staging a4b5944 → main 5108eee, tag v0.2.0, live at https://petal-bloom-1g8.pages.dev (verified: update arrives on second open, no console errors).
+- 2026-11-02 22:55 · claude · status: In Progress → Done
