@@ -41,3 +41,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 22:20 · claude · created in In Progress
+- 2026-11-02 22:20 · claude · comment: Brody (2026-11-02): explore the moment the board 'unlocks' — 'a beat starts picking up, animations/glow/shimmer/pulse more intense, and the environment becomes more active'. Spec: docs/game-design/momentum.md.
