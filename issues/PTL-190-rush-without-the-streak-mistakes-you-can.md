@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: fix/ptl-190-rush-streak-errors
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-03
 ---
 
 ## User story
@@ -42,3 +42,4 @@ _No plan yet._
 - 2026-11-02 23:37 · claude · comment: Brody (2026-11-02): 'the white streak across the board is too distracting on rush, and errors are not noticeable enough'.
 - 2026-11-02 23:37 · claude · branch: none → fix/ptl-190-rush-streak-errors
 - 2026-11-02 23:40 · claude · comment: Done on fix/ptl-190-rush-streak-errors @ 25f8d2b: sweep removed (aura beat instead), rose digit + ring + clash outline + clearer wobble. Verified in Chrome (Moonlight): wrong 3 + clashing given 3 outlined; Rush stage 2 with no streak; no console errors. 100/100 tests. On the test link; to ship with the WebKit soak fix as v0.2.2.
+- 2026-11-03 07:57 · claude · comment: Released in web v0.2.2 (Brody: 'release when done', 2026-11-03): main 7b91b8e, tag v0.2.2, live on her link + test link; second open verified, no console errors. Gate: tracker valid, tk 13/13, web 127/127, typecheck clean, engine ✓.
