@@ -42,3 +42,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 23:42 · claude · created in In Progress
+- 2026-11-02 23:42 · claude · comment: Brody (2026-11-02): 'it's to hard, it also lets the board get filled up with wrong answers which makes it impossible and frustrating'. Measured: bank Gentle 36 givens, Easy ~30, Medium+ 24–30; Journey reaches Easy at stone 4 and Medium in chapter 2.
