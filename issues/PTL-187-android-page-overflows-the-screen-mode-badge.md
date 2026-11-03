@@ -1,0 +1,41 @@
+---
+id: PTL-187
+title: "Android: page overflows the screen; mode badge off the board"
+status: In Progress
+priority: urgent
+project: web
+milestone: M0 Seedling
+labels: [bug, ui]
+assignee: ios-engineer
+estimate: 1
+parent: null
+blocked_by: []
+branch: feat/ptl-185-the-rush
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One (and Brody on Android), I want Petal to fit my screen exactly — nothing scrolls, everything centred.
+
+## Acceptance criteria
+
+- [x] Document never wider/taller than the viewport on any screen (decorative layers clipped at the root and per view)
+- [x] Android Chrome can't zoom out to fit overflow (`minimum-scale=1`)
+- [x] The "+petals" label never parks off-screen
+- [x] Mode badge moved from the board's corner to beside the title (Brody: "why is there a flower on the upper right of the board?")
+
+## QA test points
+
+- Phone-sized frames (290×640): document = viewport on start screen, Journey and game screen; start flower centred; badge beside title.
+- Brody re-tests on his Android via the test link.
+- Vibe: chill — it should just fit
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 22:50 · claude · created in In Progress
