@@ -4,7 +4,7 @@ title: "Logical solver, difficulty grader & hint steps"
 status: In Progress
 priority: urgent
 project: engine
-milestone: Human logic
+milestone: M0 Seedling
 labels: [engine, feature, parity]
 assignee: puzzle-engineer
 estimate: 8
@@ -62,3 +62,4 @@ Fun and chill: hints teach rather than tell, and difficulty labels are honest, s
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · puzzle-engineer · plan written
 - 2026-11-02 19:38 · puzzle-engineer · branch: none → feat/ptl-6-logic-grader
+- 2026-11-02 19:46 · brody · milestone: Human logic → M0 Seedling
