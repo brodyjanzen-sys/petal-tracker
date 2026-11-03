@@ -4,7 +4,7 @@ title: "QA gate & calm guard scripts"
 status: Todo
 priority: high
 project: foundations
-milestone: QA gate
+milestone: M0 Seedling
 labels: [infra]
 assignee: qa-playtester
 estimate: 3
@@ -61,3 +61,4 @@ Chill: the guard catches harsh words and stray colours so nothing stressful slip
 
 - 2026-11-02 19:38 · brody · created in Todo
 - 2026-11-02 19:38 · qa-playtester · plan written
+- 2026-11-02 19:46 · brody · milestone: QA gate → M0 Seedling
