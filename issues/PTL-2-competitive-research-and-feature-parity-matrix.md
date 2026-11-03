@@ -1,0 +1,44 @@
+---
+id: PTL-2
+title: "Competitive research & feature-parity matrix"
+status: In Progress
+priority: high
+project: foundations
+milestone: Research
+labels: [docs, parity]
+assignee: game-designer
+estimate: 3
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As the game designer, I want a clear picture of what the best sudoku apps do — and what they get wrong — so that Petal matches what players expect and spends its magic where no one else does.
+
+## Acceptance criteria
+
+- [ ] `docs/research/competitive-analysis.md` covers at least eight apps (for example Good Sudoku, Sudoku.com, NYT Games Sudoku, Logic Wiz, Cracking the Cryptic's apps, Brainium Sudoku, Sudoku Quest, Andoku) with strengths, weaknesses, monetisation and tone
+- [ ] `docs/research/feature-parity.md` is a features × apps matrix with Petal's call for each row (must / should / later / never) and the project it belongs to
+- [ ] `docs/research/inspiration.md` collects references beyond sudoku (Monument Valley, Alto's Odyssey, Neko Atsume, Animal Crossing, Tiny Glade, …) and what to borrow from each
+- [ ] Every "must" row maps to an existing project slug and, where actionable, a follow-up issue
+- [ ] Differentiators are called out explicitly, and their follow-up issues carry the `differentiator` label
+- [ ] The research respects the Calm Contract: no timers as pressure, no ads, no guilt mechanics in Petal's column
+
+## QA test points
+
+- Every project named in the parity matrix exists (`scripts/tk projects`).
+- Spot-check three claims about competitors against their App Store pages.
+- The "never" column reads as values, not just scope — Brody agrees with it.
+- Follow-up issues created with `scripts/tk new` pass `scripts/tk validate`.
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 19:38 · brody · created in In Progress
