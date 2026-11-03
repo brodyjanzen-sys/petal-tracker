@@ -1,7 +1,7 @@
 ---
 id: PTL-1
 title: "Bootstrap repo, dev workflow & local tracker"
-status: Todo
+status: In Progress
 priority: urgent
 project: foundations
 milestone: "Workflow & tracker"
@@ -65,3 +65,4 @@ Chill: Brody sees calm, readable progress without learning developer tools; the 
 
 - 2026-11-02 19:38 · brody · created in Todo
 - 2026-11-02 19:38 · ios-engineer · plan written
+- 2026-11-02 19:38 · ios-engineer · status: Todo → In Progress
