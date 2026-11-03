@@ -1,0 +1,41 @@
+---
+id: PTL-190
+title: "Rush without the streak; mistakes you can actually see"
+status: In Progress
+priority: urgent
+project: web
+milestone: M0 Seedling
+labels: [ui, ux, motion, playtest]
+assignee: art-director
+estimate: 2
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want the Rush to feel exciting without anything streaking across the numbers I'm reading — and I want to actually notice when I've put a wrong number in.
+
+## Acceptance criteria
+
+- [ ] No sweep/streak ever crosses the board's cells; Rush beat energy lives in the rim, aura and world instead
+- [ ] A wrong number (Gentle mode) is clearly noticeable: the digit turns a strong rose, a rose ring stays on the cell until fixed, a clearer wobble + the soft sigh
+- [ ] The digit it clashes with (row/column/box) gets a matching rose outline so she sees why (Gentle + Teacher)
+- [ ] Still calm: no harsh red, no buzzer, contrast ≥ 4.5:1 in Dawn and Moonlight; Reduce Motion → no wobble
+
+## QA test points
+
+- Chrome screenshots: Rush stage 2 (no streak over cells), a wrong digit + its clashing peer in both themes.
+- Brody/Player One on device: "would you notice this mistake at a glance?"
+- Vibe: relaxing · fun
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 23:37 · claude · created in In Progress
