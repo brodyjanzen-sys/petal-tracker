@@ -9,7 +9,7 @@ labels: [ux, docs, feature]
 assignee: game-designer
 estimate: 3
 parent: null
-blocked_by: []
+blocked_by: [PTL-172]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -38,3 +38,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:41 · claude · created in Todo
+- 2026-11-02 21:41 · claude · blocked_by: +PTL-172
