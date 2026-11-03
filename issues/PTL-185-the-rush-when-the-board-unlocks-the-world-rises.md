@@ -10,7 +10,7 @@ assignee: sound-designer
 estimate: 8
 parent: null
 blocked_by: []
-branch: null
+branch: feat/ptl-185-the-rush
 created: 2026-11-02
 updated: 2026-11-02
 ---
@@ -43,3 +43,4 @@ _No plan yet._
 - 2026-11-02 22:20 · claude · created in In Progress
 - 2026-11-02 22:20 · claude · comment: Brody (2026-11-02): explore the moment the board 'unlocks' — 'a beat starts picking up, animations/glow/shimmer/pulse more intense, and the environment becomes more active'. Spec: docs/game-design/momentum.md.
 - 2026-11-02 22:38 · sound-designer · comment: Built in web/ (uncommitted, not deployed). Engine: web/src/engine/momentum.ts — openness() (singles-only solvable, computed on givens + her correct digits), singlesAvailable(), a pure energy reducer (Searching→Opening→Rush→Final; Opening needs open + ≥8 empties + ≥30% progress; Rush needs a later placement with a run of ≥3 correct moves ≤12 s apart; Final at ≤6 empties; idle eases after 15 s, floor 0.2, Rush→Opening after 30 s still; a mistake ×0.8 and resets the run; hints neutral; release on solve/leave fades smoothly). 18 new tests (58/58 total), typecheck clean. Music: per-track rush blocks (Dawn: brushes kit, Lavender: lo-fi rain groove, Music Box: celesta waltz pulse + pizz bounce); lift = riser + brush roll + shimmer/kick/chord sparkle landing on the next downbeat; faster harmony from a bar line; walking bass; 16th arps; tempo glide (+4–6 BPM over ~4 bars); third-above placement voicing; sparkle tails; final-approach twinkles; master ≤ +1.9 dB; beat halves at 20 s still and rests at 45 s. Fixed a latent drift bug in reanchorTempo (anchored on a swung step). Visual: --energy aura/ring per mode, faster breathing, downbeat pearly sweep, bigger blooms, near-done pebbles glow; sky wind/petal gust/warm glow/night fireflies/more shooting stars; --wind speeds Isle flags/water/bob. Dev: Settings › Dev · Rush 0–3 (?dev) or __petal.rush(n). Verified in Chrome (Dawn + Moonlight, all four stages + a real Gentle play-through to the bloom). Needs Brody's ears; Reduce Motion checked by code only.
+- 2026-11-02 22:40 · claude · branch: none → feat/ptl-185-the-rush
