@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 20:03 · claude · comment: Superseded by the track system (PTL-157) and tracks (PTL-160, PTL-162, PTL-163): instruments now belong to tracks, not themes.
