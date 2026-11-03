@@ -10,7 +10,7 @@ assignee: game-designer
 estimate: 5
 parent: null
 blocked_by: [PTL-171, PTL-169, PTL-170]
-branch: null
+branch: feat/ptl-171-tutorial-profile
 created: 2026-11-02
 updated: 2026-11-02
 ---
@@ -42,3 +42,4 @@ _No plan yet._
 - 2026-11-02 21:41 · claude · blocked_by: +PTL-171 +PTL-169 +PTL-170
 - 2026-11-02 21:41 · claude · comment: Brody (2026-11-02): "She's going to need a full tutorial, she'll have a lot of questions about how it works. also can you let her have an account with a name and profile pic?" Spec: docs/game-design/tutorial.md.
 - 2026-11-02 22:25 · claude · status: Todo → In Progress
+- 2026-11-02 22:25 · claude · branch: none → feat/ptl-171-tutorial-profile
