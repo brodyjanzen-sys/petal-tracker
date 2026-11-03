@@ -39,8 +39,25 @@ As Brody, I want one command that tells me whether a change is safe to merge —
 
 ## Plan
 
-_No plan yet._
+### Approach
+Two small bash scripts with no dependencies beyond what's installed. `qa.sh` is an orchestrator: it runs each step, records ✓ / ✗ / skipped, prints a summary and exits non-zero if any step failed. `check-calm.sh` is a set of `grep -rnE` rules over `App/` and `Packages/` Swift sources and string catalogs, minus the design-system package for colour rules, with an allowlist (`scripts/calm-allowlist.txt`, one `path:line  # reason` per line).
+
+### Files / areas
+- `scripts/qa.sh`
+- `scripts/check-calm.sh`
+- `scripts/calm-allowlist.txt`
+- `scripts/env.sh` — reuse it to locate Xcode for the `xcodebuild` step
+
+### Branch
+`chore/ptl-7-qa-gate`
+
+### QA
+Walk the QA test points with scratch files on the branch (removed before merge); run both scripts on a clean tree; confirm the "skipped" path by hiding a tool from `PATH`.
+
+### Vibe check
+Chill: the guard catches harsh words and stray colours so nothing stressful slips into her app.
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in Todo
+- 2026-11-02 19:38 · qa-playtester · plan written
