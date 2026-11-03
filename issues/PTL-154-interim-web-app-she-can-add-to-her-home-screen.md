@@ -1,7 +1,7 @@
 ---
 id: PTL-154
 title: "Interim web app she can add to her home screen"
-status: QA
+status: Done
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -72,3 +72,4 @@ As Player One, I want to tap a Petal icon on my home screen and play a calm, bea
 - 2026-11-02 21:08 · claude · comment: Merged to staging as c417785 (Brody: 'commit and merge them all'). Gate after merge: web tests 36/36 ✓, build ✓. Not Done yet: playtest label — needs a device check after hosting (PTL-155).
 - 2026-11-02 21:08 · claude · status: In Progress → QA
 - 2026-11-02 22:55 · claude · comment: Released in web v0.2.0 (Brody: 'release', 2026-11-02): staging a4b5944 → main 5108eee, tag v0.2.0, live at https://petal-bloom-1g8.pages.dev (verified: update arrives on second open, no console errors).
+- 2026-11-02 22:55 · claude · status: QA → Done
