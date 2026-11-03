@@ -9,7 +9,7 @@ labels: [design, motion, delight, playtest]
 assignee: art-director
 estimate: 5
 parent: null
-blocked_by: []
+blocked_by: [PTL-169]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -41,3 +41,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:48 · game-designer · created in Backlog
+- 2026-11-02 21:48 · game-designer · blocked_by: +PTL-169
