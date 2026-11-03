@@ -1,6 +1,6 @@
 ---
 id: PTL-46
-title: "Digit notes & note-marks in the chapter's key"
+title: "Digit notes & note-marks in the current track's key and chord"
 status: Todo
 priority: urgent
 project: sound
@@ -39,3 +39,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 20:03 · claude · title: "Digit notes & note-marks in the chapter's key" → "Digit notes & note-marks in the current track's key and chord"
