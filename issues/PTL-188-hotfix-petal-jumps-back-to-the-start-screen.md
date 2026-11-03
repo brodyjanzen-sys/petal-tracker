@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-03
 ---
 
 ## User story
@@ -46,3 +46,4 @@ _No plan yet._
 - 2026-11-02 23:26 · claude · comment: Lead verification: 100/100 tests, typecheck clean, build ok. Independent 30 s stress (Rush forced, 98 placements): created 769 / disposed 742, live 25–38, peak 50 — bounded. Resume-on-reload confirmed (landed on the board). On the test link; awaiting Brody's 'release' (hotfix from main → v0.2.1).
 - 2026-11-02 23:27 · claude · comment: Released as v0.2.1 (Brody: 'release'): main ee13758, tag v0.2.1, her link serves app-gbiaw5q7.js; merged back into staging. Gate: tracker valid, tk 13/13, web 100/100, typecheck clean. Stays in QA until Player One plays ~20 min of Journey on her iPhone and App health shows 0 unexpected restarts.
 - 2026-11-02 23:27 · claude · status: In Progress → QA
+- 2026-11-03 02:31 · qa-playtester · comment: WebKit soak (Playwright WebKit 27.2, iPhone 15 Pro profile, automated Journey play) on v0.2.1: A full app 8 min — WebContent 238→492 MB (+18 MB/min, no plateau), CPU web 95% / GPU-proc 86%; B no audio +5.4 MB/min (CPU 81/90); C reduced motion + no sky/FX +17 MB/min but CPU 30/40; D Isle idle flat (+1.5, CPU 11%); F board w/o moves flat; micro: pure node churn with disposal flat (152 MB). Causes fixed on fix/ptl-188b-webkit-soak: (1) per-frame style churn — --breath on #play every frame (inherited prop → ~1,900-element recalc) driving an animated 22–86px blur aura + soft-light blend; getComputedStyle per frame/particle in the canvases; 60 fps full-screen canvases → composited opacity layers, cached colours, 30 fps canvases (A after: CPU web 28% / GPU 49%). (2) audio: light renditions for Rush arps/sparkles, shared panners, onended cleared. (3) an audio clock that stalls while 'running' makes every note leak (reproduced: 666 live sounds) → stall guard + 12 s wall-clock expiry for one-shots; verified live with a frozen clock (sounds bounded 5–14, 42 released). Memory still rises ~12–16 MB/min during active play in desktop WebKit even with no sounds (likely lazy GC on a 64 GB Mac; unproven) → App health 0.2.2 now records uptime, Rush stage, sounds, audio state, DOM/anims and moves at each heartbeat and logs the previous session's snapshot on an unexpected restart. Needs her iPhone to confirm.
