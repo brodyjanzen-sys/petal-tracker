@@ -10,7 +10,7 @@ assignee: puzzle-engineer
 estimate: 8
 parent: null
 blocked_by: [PTL-5]
-branch: null
+branch: feat/ptl-6-logic-grader
 created: 2026-11-02
 updated: 2026-11-02
 ---
@@ -61,3 +61,4 @@ Fun and chill: hints teach rather than tell, and difficulty labels are honest, s
 
 - 2026-11-02 19:38 · brody · created in In Progress
 - 2026-11-02 19:38 · puzzle-engineer · plan written
+- 2026-11-02 19:38 · puzzle-engineer · branch: none → feat/ptl-6-logic-grader
