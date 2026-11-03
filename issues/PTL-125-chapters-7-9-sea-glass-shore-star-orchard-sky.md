@@ -36,3 +36,4 @@ _Plan via /ticket-plan._
 
 - 2026-11-02 19:52 · claude · created in Backlog
 - 2026-11-02 21:48 · game-designer · title: "Chapters 7–9: Sea Glass Shore, Star Orchard, Sky Palace" → "Chapters 7–9: Lantern Bridge, Star Orchard, Sky Palace"
+- 2026-11-02 21:48 · game-designer · comment: Revised order (world bible): 7 Lantern Bridge (Strawberry Milk; the lantern-folk seed the cozy town), 8 Star Orchard (Starlight Lullaby), 9 Sky Palace (Sky Palace; the First Song).
