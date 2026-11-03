@@ -1,0 +1,42 @@
+---
+id: PTL-171
+title: "Her profile: name & picture (on her phone, no sign-up)"
+status: Todo
+priority: urgent
+project: web
+milestone: M0 Seedling
+labels: [feature, delight, playtest]
+assignee: ios-engineer
+estimate: 3
+parent: null
+blocked_by: []
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want Petal to know my name and show my picture, so it feels like mine.
+
+## Acceptance criteria
+
+- [ ] Name (≤ 20 chars) + photo from gallery/camera (square crop + zoom, downscaled to 256 px) or one of six illustrated avatars
+- [ ] Stored only on her phone (and in the backup file); no sign-up, password or upload
+- [ ] Her picture sits in the Bloom flower's centre; time-aware greeting on the Isle; "{name}'s garden"; "For you, {name}" on gifts
+- [ ] Editable from Settings → "You"
+- [ ] Works with no name/picture set (graceful defaults)
+
+## QA test points
+
+- Chrome (Android-sized): set name + photo, reload → persists; export/import backup round-trips the profile; greeting text at morning/evening/late night.
+- Brody tries the photo picker on his Android; Player One on her iPhone.
+- Vibe: girly · fun — it's hers
+
+## Plan
+
+_No plan yet._
+
+## Activity
+
+- 2026-11-02 21:41 · claude · created in Todo
