@@ -44,3 +44,4 @@ _No plan yet._
 - 2026-11-02 23:42 · claude · created in In Progress
 - 2026-11-02 23:42 · claude · comment: Brody (2026-11-02): 'it's to hard, it also lets the board get filled up with wrong answers which makes it impossible and frustrating'. Measured: bank Gentle 36 givens, Easy ~30, Medium+ 24–30; Journey reaches Easy at stone 4 and Medium in chapter 2.
 - 2026-11-02 23:42 · claude · branch: none → feat/ptl-191-gentler
+- 2026-11-02 23:42 · claude · comment: Brody (2026-11-02): 'journey should start off really easy and get harder gradually. there are a lot of levels so it can really take some time to ramp up' → per-stone curve across all 81 stones. Then: 'no gentler option. it has to BE gentle, gradually increasing.' → no 'something gentler' UI; adaptation stays invisible and only eases; too-hard in-progress Journey games are quietly replaced (kept + tidied if ≥50% done).
