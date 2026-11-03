@@ -9,7 +9,7 @@ labels: [delight]
 assignee: art-director
 estimate: 3
 parent: null
-blocked_by: []
+blocked_by: [PTL-117]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 19:52 · claude · blocked_by: +PTL-117
