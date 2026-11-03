@@ -38,3 +38,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 21:48 · game-designer · comment: World bible §3.1 defines Dawn Garden's 9 restore beats, impossible moment (arch turns; its shadow unrolls a bridge), inhabitants, secret hook, keepsake.
