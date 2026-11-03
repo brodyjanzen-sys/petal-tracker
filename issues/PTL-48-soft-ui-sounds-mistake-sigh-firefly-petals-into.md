@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 20:03 · claude · comment: All UI sounds go through the harmonizer (PTL-158): pitched to the current chord, quantized where decorative.
