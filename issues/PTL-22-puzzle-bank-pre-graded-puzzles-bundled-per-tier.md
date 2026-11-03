@@ -40,3 +40,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 20:34 · claude · comment: Engine ready to build the bank: generate(difficulty:) runs 4.6–17.9 ms per puzzle in release. The web app (PTL-154) currently ships a 700-puzzle bank graded by its JS engine — regenerate it from the Swift engine (sudoku-tool) for a single source of truth.
