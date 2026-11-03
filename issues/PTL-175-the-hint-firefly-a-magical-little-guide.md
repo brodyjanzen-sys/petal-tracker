@@ -39,3 +39,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:45 · claude · created in In Progress
+- 2026-11-02 21:45 · claude · comment: Brody (2026-11-02): 'make the hint firefly feel more magical too'. Folded into the PTL-169 builder's batch; same baseline sent to the world-bible pass so the guide character = the firefly.
