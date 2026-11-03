@@ -1,0 +1,6 @@
+# generated board (tk html)
+out/
+# tk's write lock
+.tk.lock
+.*.tmp
+.DS_Store

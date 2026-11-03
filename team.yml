@@ -1,0 +1,173 @@
+# Petal tracker — team vocabulary. Edited by hand; read by scripts/tk.
+# Statuses are ordered; type is one of backlog | unstarted | started | completed | canceled.
+name: Petal
+key: PTL
+description: >-
+  A calm, blooming sudoku for iPhone, made as a gift for one player. Soft, pastel and
+  girly, with a breathing board, music that answers her play, gentle progression and
+  secrets made just for her. Girly · chill · relaxing · fun.
+
+members:
+  - id: brody
+    name: Brody
+    role: Owner · Producer — approves plans, merges, releases
+    kind: human
+  - id: player-one
+    name: Player One
+    role: Playtester & muse — the person this is for
+    kind: human
+  - id: game-designer
+    name: Game Designer
+    role: Systems, progression, daily rhythm, delight & secrets
+    kind: agent
+  - id: puzzle-engineer
+    name: Puzzle Engineer
+    role: Engine, solver, grader, hints, generator, variants
+    kind: agent
+  - id: ios-engineer
+    name: iOS Engineer
+    role: SwiftUI app, platform, performance, build & release plumbing
+    kind: agent
+  - id: art-director
+    name: Art Director
+    role: Palettes, type, motion, shaders, Claude Design handoffs
+    kind: agent
+  - id: sound-designer
+    name: Sound Designer
+    role: Adaptive music, digit notes, ambience, mix
+    kind: agent
+  - id: qa-playtester
+    name: QA Playtester
+    role: QA gate, test points, calm-rule guard, playtest scripts
+    kind: agent
+
+statuses:
+  - name: Backlog
+    type: backlog
+    color: "#b9b2c4"
+  - name: Todo
+    type: unstarted
+    color: "#9d95ab"
+  - name: Awaiting Approval
+    type: unstarted
+    color: "#eda873"
+  - name: Ready for Development
+    type: unstarted
+    color: "#8fb3ea"
+  - name: In Progress
+    type: started
+    color: "#e9b949"
+  - name: QA
+    type: started
+    color: "#b294ea"
+  - name: In Review
+    type: started
+    color: "#6fc0b0"
+  - name: Ready to Merge
+    type: started
+    color: "#58b98a"
+  - name: Done
+    type: completed
+    color: "#e47fa2"
+  - name: Canceled
+    type: canceled
+    color: "#a9a3b1"
+
+priorities:
+  - name: urgent
+    color: "#e8657d"
+  - name: high
+    color: "#ef9b5c"
+  - name: medium
+    color: "#e2bb4f"
+  - name: low
+    color: "#8fb3ea"
+  - name: none
+    color: "#b9b2c4"
+
+labels:
+  - name: feature
+    color: "#b59cf0"
+    description: New player-facing capability
+  - name: bug
+    color: "#ee8c9f"
+    description: Something behaves incorrectly
+  - name: chore
+    color: "#b9b2c4"
+    description: Maintenance with no player-facing change
+  - name: spike
+    color: "#f2b880"
+    description: Time-boxed investigation or prototype
+  - name: docs
+    color: "#94bdeb"
+    description: Documentation, research and decision records
+  - name: infra
+    color: "#86c9bb"
+    description: Build, tooling, scripts, tracker
+  - name: design
+    color: "#f1a7c4"
+    description: Visual design and art direction
+  - name: ui
+    color: "#c1aaf2"
+    description: Interface implementation
+  - name: ux
+    color: "#a6c9f2"
+    description: Interaction and flow
+  - name: motion
+    color: "#eeb0d6"
+    description: Animation and transitions
+  - name: audio
+    color: "#8fd0c6"
+    description: Music and sound effects
+  - name: haptics
+    color: "#d7b4ee"
+    description: Haptic feedback
+  - name: engine
+    color: "#9cafee"
+    description: Puzzle engine — solver, grader, generator, hints
+  - name: a11y
+    color: "#8fcda6"
+    description: Accessibility
+  - name: perf
+    color: "#eac46a"
+    description: Performance and battery
+  - name: delight
+    color: "#f5a3b8"
+    description: Small moments of joy
+  - name: secret
+    color: "#9a86d6"
+    description: Spoiler — hidden on the HTML board unless spoilers are switched on
+  - name: human
+    color: "#f09d79"
+    description: Needs a human step (Brody or Player One)
+  - name: playtest
+    color: "#efb38e"
+    description: Needs Player One's feedback on a device
+  - name: parity
+    color: "#a9b6c6"
+    description: Competitor feature parity
+  - name: differentiator
+    color: "#e195c4"
+    description: Something no other sudoku does
+
+estimates: [1, 2, 3, 5, 8]
+
+initiatives:
+  - id: bloom-1
+    name: Bloom 1.0 — a sudoku she loves
+    description: >-
+      The first gift: a complete, polished sudoku with a breathing board, music, gentle
+      progression and a daily ritual — good enough that she reaches for it every day.
+    projects: [foundations, engine, board, design-system, sound, progression, daily, platform, ship]
+  - id: wonder
+    name: Wonder — world & secrets
+    description: >-
+      The world around the puzzles: floating isles that restore as she solves, secrets and
+      surprises made just for her, and new ways to play.
+    projects: [world, secrets, variants]
+  - id: horizons
+    name: Hybrid horizons
+    description: >-
+      Longer-term hybrids that turn Petal into a little place to live in: a cozy town that
+      grows from play, and a companion who keeps her company.
+    projects: [town, companions]
