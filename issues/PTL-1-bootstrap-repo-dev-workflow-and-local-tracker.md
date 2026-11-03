@@ -42,8 +42,26 @@ As Brody (the owner, not a developer), I want a tidy repo, a clear ticket workfl
 
 ## Plan
 
-_No plan yet._
+### Approach
+Keep the tracker boring and durable: markdown files with YAML frontmatter, one file per issue, a `team.yml` for the vocabulary, one file per project. `tk` is a single Bun/TypeScript CLI with no dependencies. Every write goes through one code path: take a lock, reload, change, append an Activity line, write the file atomically, commit inside `tracker/`. The board UI is generated from the same data, so files stay the source of truth.
+
+### Files / areas
+- `tools/tk/` — `tk.ts` (commands), `lib/` (model, YAML writer, markdown renderer, validation, HTML, serve), `ui/` (board HTML/CSS/JS), `tk.test.ts`
+- `scripts/tk` — bash wrapper (`exec bun tools/tk/tk.ts`)
+- `tracker/` — separate git repo: `team.yml`, `projects/`, `issues/`, `README.md`; `out/` ignored
+- `docs/adr/0002-local-tracker.md`
+- CLAUDE.md, `docs/TicketWorkflow.md`, `.claude/commands/ticket-*.md` (written alongside by the lead)
+
+### Branch
+`chore/ptl-1-bootstrap`
+
+### QA
+Run every `tk` command against the real tracker; `scripts/tk validate`; `bun test tools/tk`; generate the HTML and check it in headless Chrome (no console errors; board, drawer, list, roadmap, spoiler toggle, search); smoke-test `tk serve` with curl, including a drag-and-drop move against a scratch copy of the tracker.
+
+### Vibe check
+Chill: Brody sees calm, readable progress without learning developer tools; the board itself uses Petal's soft palette.
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in Todo
+- 2026-11-02 19:38 · ios-engineer · plan written
