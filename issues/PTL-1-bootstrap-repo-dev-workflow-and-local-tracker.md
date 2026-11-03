@@ -68,3 +68,4 @@ Chill: Brody sees calm, readable progress without learning developer tools; the 
 - 2026-11-02 19:38 · ios-engineer · status: Todo → In Progress
 - 2026-11-02 19:38 · ios-engineer · comment: Tracker is live: `scripts/tk init` created the team, 14 projects and README; seed issues PTL-1 to PTL-7 created with `tk new`. Board: `scripts/tk html` → tracker/out/index.html, or `scripts/tk serve`.
 - 2026-11-02 19:46 · brody · milestone: Workflow & tracker → M0 Seedling
+- 2026-11-02 21:08 · claude · comment: Merged to staging as 7c666e4 on Brody's 'commit and merge them all' (2026-11-02). Gate: tk validate ✓, tk tests 13/13 ✓, scripts syntax ✓.
