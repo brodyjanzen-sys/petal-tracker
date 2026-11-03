@@ -9,7 +9,7 @@ labels: [delight]
 assignee: game-designer
 estimate: 3
 parent: null
-blocked_by: [PTL-82]
+blocked_by: [PTL-82, PTL-122]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -36,3 +36,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 19:52 · claude · blocked_by: +PTL-122
