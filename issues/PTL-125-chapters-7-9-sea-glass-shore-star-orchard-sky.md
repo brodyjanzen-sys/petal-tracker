@@ -1,6 +1,6 @@
 ---
 id: PTL-125
-title: "Chapters 7–9: Sea Glass Shore, Star Orchard, Sky Palace"
+title: "Chapters 7–9: Lantern Bridge, Star Orchard, Sky Palace"
 status: Backlog
 priority: medium
 project: world
@@ -35,3 +35,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 21:48 · game-designer · title: "Chapters 7–9: Sea Glass Shore, Star Orchard, Sky Palace" → "Chapters 7–9: Lantern Bridge, Star Orchard, Sky Palace"
