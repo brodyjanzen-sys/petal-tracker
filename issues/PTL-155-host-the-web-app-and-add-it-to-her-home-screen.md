@@ -1,7 +1,7 @@
 ---
 id: PTL-155
 title: "Host the web app & add it to her home screen"
-status: Todo
+status: In Progress
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -42,3 +42,4 @@ _No plan yet._
 - 2026-11-02 19:55 · brody · blocked_by: +PTL-154
 - 2026-11-02 19:58 · brody · comment: Brody chose Cloudflare Pages (2026-11-02). Next: he creates a personal Cloudflare account and runs 'bunx wrangler login' once; then 'bunx wrangler pages deploy web/dist --project-name <name>' on his OK.
 - 2026-11-02 21:27 · claude · comment: Hosted 2026-11-02 on Brody's personal Cloudflare account (not the Spraggs work account): https://petal-bloom-1g8.pages.dev (classic Pages project 'petal-bloom', created with --force because wrangler 4.156 now delegates new Pages projects to Workers). Live check: loads, no console errors, service worker active + controlling, manifest standalone, apple-touch-icon present. Next: Brody tries it on his phone, then installs on hers. Redeploys only on his OK.
+- 2026-11-02 21:27 · claude · status: Todo → In Progress
