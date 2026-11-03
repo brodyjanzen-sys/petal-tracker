@@ -1,7 +1,7 @@
 ---
 id: PTL-154
 title: "Interim web app she can add to her home screen"
-status: In Progress
+status: QA
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -70,3 +70,4 @@ As Player One, I want to tap a Petal icon on my home screen and play a calm, bea
 - 2026-11-02 20:28 · ios-engineer · comment: Built & verified (web/). bun test 36/36 (engine soundness across 40 hard puzzles/2,311 steps; all 300 bank puzzles re-verified unique + graded; theory/tracks; Bloom levels; store sanitize/export/two-copy merge); strict tsc clean; build → web/dist/ (804 KB, 13 files). Chrome at 375×812 + 430×932: home/Isle, daily board, place/blush/peer/same-digit, hint ladder (mistake-first → nudge → 'Only spot' → place), column ripple, full bloom (+16 petals = 8+5+3), level-up gifts (Bloom 3 Lavender Rain, 4 Sakura, 5 Music Box Dreams) + track switch, music box picker, garden, settings, resume after reload, offline relaunch with server stopped; console clean. Fixed during QA: gift box class collision; two open copies clobbering progress (now rev + merge, never loses petals/days/games). Not verified: audio by ear, haptics on device → playtest via PTL-155.
 - 2026-11-02 20:29 · brody · comment: Lead check 2026-11-02: bun test 36/36, build 804 KB, no external network calls (only the SW caching its own files), Isle home + Today's Bloom board render cleanly in Moonlight, no console errors. Waiting on Brody to try it (after PTL-155 hosting).
 - 2026-11-02 21:08 · claude · comment: Merged to staging as c417785 (Brody: 'commit and merge them all'). Gate after merge: web tests 36/36 ✓, build ✓. Not Done yet: playtest label — needs a device check after hosting (PTL-155).
+- 2026-11-02 21:08 · claude · status: In Progress → QA
