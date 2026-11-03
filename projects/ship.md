@@ -8,12 +8,10 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: First install
-    description: "Signing set up and a build running on Brody's phone, then hers."
-  - name: TestFlight
-    description: TestFlight distribution so updates arrive without a cable.
-  - name: Release rituals
-    description: "Version names, release notes written as notes to her, and a moment to hand it over."
+  - name: "M1 First Bloom"
+    description: "First install: signing with Brody's Apple ID, a build on his phone, the Developer Program decision."
+  - name: "M2 The Gift"
+    description: "TestFlight, credits & dedication, and the release ritual that puts it on her phone."
 ---
 
 Getting the app into her hands: code signing, installing builds from Xcode, TestFlight for easy updates, and small release rituals — version names, release notes written to her, and a moment to hand the phone over.

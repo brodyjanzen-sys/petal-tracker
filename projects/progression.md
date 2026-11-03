@@ -8,12 +8,12 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: "Petals & journey"
-    description: Petals earned for solving and a journey of chapters that open with play.
-  - name: "Unlocks & collections"
-    description: "Unlock ceremonies for themes, music and variants; collections to browse."
-  - name: Gentle milestones
-    description: No-guilt streaks and milestone moments that celebrate how far she has come.
+  - name: "M1 First Bloom"
+    description: "The PetalProgression package: petals ledger, unlock graph and journey state as pure, tested Swift."
+  - name: "M2 The Gift"
+    description: "Petals & journey (chapters 1–3), unlock ceremonies & collections (album, mastery garden), gentle milestones (keepsakes, welcome-back gift, journal), adaptive difficulty."
+  - name: "M3 Wonder"
+    description: "Constellations and later collections."
 ---
 
 Gentle reasons to come back: petals earned for solving (never lost), a journey of chapters that open as she plays, unlock ceremonies for new themes, music and variants, collections to browse, and milestones that celebrate how far she has come.

@@ -8,14 +8,14 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: Persistence
-    description: "Autosave and restore of every game, settings and progress with SwiftData."
-  - name: Sync
-    description: iCloud sync between her devices.
-  - name: "Settings & onboarding"
-    description: A calm settings screen and wordless onboarding that teaches by doing.
-  - name: "Access & reach"
-    description: "VoiceOver, Dynamic Type, Reduce Motion, colour-blind-safe highlights, iPad and performance."
+  - name: "M1 First Bloom"
+    description: "Persistence (SwiftData, autosave, migrations) and the calm settings sheet with honest assist toggles."
+  - name: "M2 The Gift"
+    description: "Wordless onboarding, access & reach (VoiceOver, Dynamic Type, Reduce Motion), iPad, iCloud sync, performance & battery, privacy, custom puzzle entry."
+  - name: "M3 Wonder"
+    description: "Camera import and puzzle-sharing links."
+  - name: "M4 Horizons"
+    description: "Shared-board co-op."
 ---
 
 The quality layer that makes Petal feel native and trustworthy: robust persistence and autosave, iCloud sync, a calm settings screen, wordless onboarding that teaches through play, and full accessibility — VoiceOver, Dynamic Type, Reduce Motion and colour-blind-safe highlights.

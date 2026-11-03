@@ -8,12 +8,12 @@ initiative: wonder
 horizon: next
 target: null
 milestones:
-  - name: Isle prototype
-    description: "One floating isle rendered in the Monument Valley–inspired style."
-  - name: Chapters as places
-    description: "Each journey chapter is a place that restores colour, water and life as she solves."
-  - name: Living sky
-    description: "Real-time sky and lighting, and seasons that follow the calendar."
+  - name: "M1 First Bloom"
+    description: "Isle prototype: the renderer spike that picks how the Monument Valley look is drawn."
+  - name: "M2 The Gift"
+    description: "The Isle home and chapters 1–3 as places that restore as she solves, with an impossible moment per finale and little tap delights."
+  - name: "M3 Wonder"
+    description: "Living sky (real time, seasons, weather) and chapters 4–9 with the Sky Palace."
 ---
 
 A Monument Valley–style world of small floating isles. Each chapter of the journey is a place that starts faded and quiet and restores — colour, water, plants, light — as she solves. The sky follows the real time of day and the seasons follow the calendar.

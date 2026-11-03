@@ -8,14 +8,14 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: Core engine
-    description: "Grid geometry, bitmask candidates, MRV solver, solution counting, seeded generator, sudoku-tool."
-  - name: Human logic
-    description: "Logical solver with human techniques, steps as data, hints and the six-tier grader."
-  - name: "Puzzle bank & daily seeds"
-    description: "A curated, pre-graded bank and deterministic seeds for the daily puzzle."
-  - name: Variant constraints
-    description: Extra houses and constraint types that power the variants project.
+  - name: "M0 Seedling"
+    description: "Core engine (geometry, bitmask candidates, MRV solver, uniqueness, seeded generator, sudoku-tool) and human logic (techniques as data, six-tier grader)."
+  - name: "M1 First Bloom"
+    description: "Puzzle bank & daily seeds, the hint-ladder and notes APIs, extended techniques so a logical step always exists, golden tests, no-repeat ledger, device performance."
+  - name: "M2 The Gift"
+    description: "Picture puzzles (shaped givens), 4×4/6×6 geometry, technique practice positions."
+  - name: "M3 Wonder"
+    description: "Variant constraints (extra houses, cages, lines) and melody puzzles."
 ---
 
 A pure-Swift package (`Packages/SudokuEngine`) with no UI dependencies: houses-as-data grid geometry, bitmask candidates, a fast MRV backtracking solver with solution counting, and a seeded generator that removes clues symmetrically while keeping exactly one solution.

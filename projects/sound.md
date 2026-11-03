@@ -8,12 +8,12 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: Sound palette
-    description: "Scale-locked digit notes, soft UI sounds and ambience beds."
-  - name: Adaptive music
-    description: Layered stems that grow with progress through a puzzle.
-  - name: "Mix & settings"
-    description: "Levels, fades, silent-switch behaviour and independent volume controls."
+  - name: "M1 First Bloom"
+    description: "Sound palette: the audio engine, synth voices, scale-locked digit notes, house arpeggios, soft UI sounds, mix & settings."
+  - name: "M2 The Gift"
+    description: "Adaptive music: layered stems that grow with the board, chapter motifs and the bloom cadence, ambience beds."
+  - name: "M3 Wonder"
+    description: "Instrument packs per theme."
 ---
 
 Music and sound that make solving feel like playing an instrument: adaptive layered music that grows with progress, digit placements that play scale-locked notes so any sequence sounds pleasant, soft ambience, and a careful mix that never competes with her thoughts.

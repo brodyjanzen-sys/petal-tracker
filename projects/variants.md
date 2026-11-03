@@ -8,14 +8,10 @@ initiative: wonder
 horizon: next
 target: null
 milestones:
-  - name: Mini grids
-    description: "4×4 and 6×6 puzzles for quick, cozy breaks."
-  - name: Classic variants
-    description: "Killer, diagonal and jigsaw."
-  - name: "Line & dot variants"
-    description: "Thermo, arrow, kropki and German whispers."
-  - name: Unlock path
-    description: How variants are introduced and unlocked through the journey.
+  - name: "M2 The Gift"
+    description: "Mini 4×4 and 6×6 grids for quick, cozy breaks."
+  - name: "M3 Wonder"
+    description: "Classic variants (killer, diagonal, jigsaw), line & dot variants (thermo, arrow, kropki, whispers), variant-aware hints and the unlock path through the journey."
 ---
 
 New ways to play, unlocked through the journey: mini 4×4 and 6×6 grids for quick breaks; killer, diagonal and jigsaw; and line-and-dot variants — thermo, arrow, kropki and German whispers.

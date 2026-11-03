@@ -8,16 +8,10 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: "Workflow & tracker"
-    description: "Repo skeleton, ticket workflow, slash commands and the local tracker."
-  - name: Research
-    description: Competitive research and the feature-parity matrix that seeds the backlog.
-  - name: Toolchain
-    description: "Xcode, simulator runtime, XcodeGen, SwiftLint and SwiftFormat on Brody's Mac."
-  - name: App shell
-    description: "XcodeGen project and a SwiftUI app that boots to a calm, empty screen with the packages wired in."
-  - name: QA gate
-    description: "One command that says whether a change is safe to merge, including the calm-rule guard."
+  - name: "M0 Seedling"
+    description: "Workflow & tracker, research, toolchain (Xcode 27, MCP connectors), the app shell and the QA gate — everything that makes the rest possible."
+  - name: "M1 First Bloom"
+    description: "Player One discovery, the app's real name, the feel-prototype playtest and optional backups."
 ---
 
 Everything that makes the rest possible: the repository layout, the ticket workflow the agents follow, the toolchain on Brody's Mac, an empty-but-real app shell, and the QA gate every change has to pass. None of it is visible to Player One, but all of it shows up later as calm, reliable progress.

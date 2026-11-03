@@ -8,14 +8,12 @@ initiative: bloom-1
 horizon: now
 target: null
 milestones:
-  - name: Playable grid
-    description: "A responsive grid with selection and digit input, cell-first and digit-first."
-  - name: "Notes & highlights"
-    description: "Pencil marks, optional auto-notes, peer and same-digit highlights."
-  - name: Gentle play
-    description: "Unlimited undo, soft mistakes, and hints shown as animated steps."
-  - name: Victory bloom
-    description: "The finishing ceremony: the board blossoms into petals."
+  - name: "M1 First Bloom"
+    description: "Playable grid (cell-first and Number Painting), notes & highlights, gentle play (undo, soft mistakes, animated hints), save/resume and the first Quiet Play loop."
+  - name: "M2 The Gift"
+    description: "The victory bloom into the Isle, rewind-to-last-solvable, multi-select, colouring, keyboard and layout options."
+  - name: "M3 Wonder"
+    description: "Gesture shortcuts and power-user polish."
 ---
 
 The board is the heart of the app and where she will spend nearly all her time: a responsive grid that breathes gently, effortless input, notes, soft highlights for peers and matching digits, unlimited undo, and mistakes that blush instead of scold.
