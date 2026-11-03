@@ -1,0 +1,38 @@
+---
+id: PTL-119
+title: "Restore beats: Petal Steps & Mist Lake"
+status: Backlog
+priority: high
+project: world
+milestone: M2 The Gift
+labels: [feature]
+assignee: art-director
+estimate: 5
+parent: null
+blocked_by: [PTL-118]
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want the next places to be just as lovely to bring back to life.
+
+## Acceptance criteria
+
+- [ ] Chapters 2–3 places with 9 beats each
+
+## QA test points
+
+- Snapshots of each place at 0 and 9.
+- Parity: PM-07
+- Vibe: fun
+
+## Plan
+
+_Plan via /ticket-plan._
+
+## Activity
+
+- 2026-11-02 19:52 · claude · created in Backlog
