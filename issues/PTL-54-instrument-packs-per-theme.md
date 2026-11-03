@@ -1,7 +1,7 @@
 ---
 id: PTL-54
 title: "Instrument packs per theme"
-status: Backlog
+status: Canceled
 priority: low
 project: sound
 milestone: M3 Wonder
@@ -38,3 +38,4 @@ _Plan via /ticket-plan._
 
 - 2026-11-02 19:52 · claude · created in Backlog
 - 2026-11-02 20:03 · claude · comment: Superseded by the track system (PTL-157) and tracks (PTL-160, PTL-162, PTL-163): instruments now belong to tracks, not themes.
+- 2026-11-02 20:03 · claude · status: Backlog → Canceled
