@@ -44,3 +44,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · blocked_by: +PTL-169
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 21:57 · art-director · comment: v0 mockups: Claude Design 'Petal — World' https://claude.ai/artifact/TfM8mXc4vpcJTfiFqgdoxY (handoff design/handoffs/2026-11-02-petal-world-v0/, exploration — not yet approved).
+- 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): the guide's name is Petal.
