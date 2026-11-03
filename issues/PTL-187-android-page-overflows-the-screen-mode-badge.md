@@ -40,3 +40,4 @@ _No plan yet._
 
 - 2026-11-02 22:50 · claude · created in In Progress
 - 2026-11-02 22:50 · claude · comment: Brody on Android (2026-11-02): 'it takes up more than one screen, scrolls vertical and horizontal. the start button isn't centred' + the seal question. Root cause: decorative layers (.lightwash, .wisps, mist, .rays, .gain) extended ~50px past the viewport; Android Chrome zooms out to fit overflow. Fixed + verified in 290×640 frames (doc = viewport).
+- 2026-11-02 22:51 · claude · comment: Combined on feat/web-batch-2 @ e5d7a3b (Rush + Android fit + tutorial/profile/guide; clean merge). Lead check: 71/71 tests, typecheck clean, build ok; phone-frame 290×640: document = viewport, tutorial hello renders. On the test link https://preview.petal-bloom-1g8.pages.dev. Her link untouched.
