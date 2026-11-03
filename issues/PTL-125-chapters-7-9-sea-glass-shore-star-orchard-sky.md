@@ -1,0 +1,37 @@
+---
+id: PTL-125
+title: "Chapters 7–9: Sea Glass Shore, Star Orchard, Sky Palace"
+status: Backlog
+priority: medium
+project: world
+milestone: M3 Wonder
+labels: [feature]
+assignee: art-director
+estimate: 5
+parent: null
+blocked_by: [PTL-124]
+branch: null
+created: 2026-11-02
+updated: 2026-11-02
+---
+
+## User story
+
+As Player One, I want the journey to end somewhere unforgettable.
+
+## Acceptance criteria
+
+- [ ] Three places incl. the Sky Palace finale
+
+## QA test points
+
+- Snapshots.
+- Vibe: fun
+
+## Plan
+
+_Plan via /ticket-plan._
+
+## Activity
+
+- 2026-11-02 19:52 · claude · created in Backlog
