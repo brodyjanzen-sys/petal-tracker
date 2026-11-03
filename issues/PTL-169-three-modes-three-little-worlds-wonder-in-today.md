@@ -40,3 +40,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 21:35 · claude · created in In Progress
+- 2026-11-02 21:35 · claude · comment: Brody (2026-11-02): 'make it more intuitive the difference between the two buttons/modes. explore a sense of wonder and artistic excitement' — after noticing Today's Bloom and Journey felt identical.
