@@ -9,7 +9,7 @@ labels: [infra, human]
 assignee: ios-engineer
 estimate: 5
 parent: null
-blocked_by: [PTL-55]
+blocked_by: [PTL-55, PTL-112]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -38,3 +38,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Backlog
+- 2026-11-02 19:52 · claude · blocked_by: +PTL-112
