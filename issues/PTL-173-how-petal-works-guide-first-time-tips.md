@@ -43,3 +43,4 @@ _No plan yet._
 - 2026-11-02 22:25 · claude · status: Todo → In Progress
 - 2026-11-02 22:25 · claude · branch: none → feat/ptl-171-tutorial-profile
 - 2026-11-02 22:25 · claude · comment: Brody (2026-11-02): 'start the tutorial and profile now'. Built in a separate worktree on feat/ptl-171-tutorial-profile (from dd3e92e) because the Rush (PTL-185) is concurrently editing web/ in the main checkout.
+- 2026-11-02 22:48 · game-designer · comment: Built on feat/ptl-171-tutorial-profile. 'How Petal works': 15 illustrated cards + Replay the tutorial; once-only tips (journey, notes, tier, gift, levelup, garden), queued one at a time, never during the tutorial. Verified each card renders and each tip fires once.
