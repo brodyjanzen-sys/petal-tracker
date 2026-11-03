@@ -40,8 +40,25 @@ As the puzzle engineer, I want a fast, well-tested core engine that can represen
 
 ## Plan
 
-_No plan yet._
+### Approach
+Model the grid as 81 cells with houses-as-data (`[[Int]]`), so classic rules and future variants share one code path. Candidates are `UInt16` bitmasks with peers precomputed per geometry. The solver is constraint propagation (singles) plus MRV backtracking; `countSolutions(limit:)` reuses it and stops early. A SplitMix64 RNG drives a randomised solve to produce a full grid, then a symmetric clue-removal pass checks uniqueness after each removed pair and restores the pair when uniqueness breaks.
+
+### Files / areas
+- `Packages/SudokuEngine/Package.swift`
+- `Sources/SudokuEngine/` — `Geometry.swift`, `Grid.swift`, `Candidates.swift`, `Solver.swift`, `RNG.swift`, `Generator.swift`
+- `Sources/sudoku-tool/` — CLI with `solve`, `count`, `generate`
+- `Tests/SudokuEngineTests/` — Swift Testing suites (geometry, solver, uniqueness, determinism, symmetry)
+
+### Branch
+`feat/ptl-5-engine-core`
+
+### QA
+`bash scripts/swift-test.sh SudokuEngine`; the 1,000-seed uniqueness and determinism tests; a timing check on a hard-puzzle set in a release build (`swift test -c release --filter Benchmark`).
+
+### Vibe check
+Relaxing: a fair, unique puzzle every time means she never hits a dead end that isn't her own.
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in In Progress
+- 2026-11-02 19:38 · puzzle-engineer · plan written
