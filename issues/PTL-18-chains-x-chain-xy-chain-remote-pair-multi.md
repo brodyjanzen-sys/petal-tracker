@@ -40,3 +40,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-11-02 20:34 · claude · comment: Partly delivered early in PTL-6: X-Chain and XY-Chain implemented. Remaining: remote pair, multi-colouring, AIC / nice loops, ALS — target is cutting the 14.5% beyond-logic share so a logical next step always exists.
