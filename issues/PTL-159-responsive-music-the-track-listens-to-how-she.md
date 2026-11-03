@@ -9,7 +9,7 @@ labels: [audio, delight, differentiator, playtest]
 assignee: sound-designer
 estimate: 5
 parent: null
-blocked_by: []
+blocked_by: [PTL-157, PTL-50]
 branch: null
 created: 2026-11-02
 updated: 2026-11-02
@@ -40,3 +40,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 20:03 · claude · created in Todo
+- 2026-11-02 20:03 · claude · blocked_by: +PTL-157 +PTL-50
