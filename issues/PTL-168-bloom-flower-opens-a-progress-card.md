@@ -1,7 +1,7 @@
 ---
 id: PTL-168
 title: "Bloom flower opens a progress card"
-status: In Progress
+status: Done
 priority: high
 project: web
 milestone: M0 Seedling
@@ -41,3 +41,4 @@ _No plan yet._
 - 2026-11-02 21:35 · claude · comment: Brody (2026-11-02): 'the flower with the one in the game screen' doesn't do anything — it only bumped. Fixed: opens the Bloom card everywhere. Verified in Chrome (local build). Uncommitted, unpublished.
 - 2026-11-02 22:22 · claude · comment: Committed (Brody: 'yes') as dd3e92e on feat/ptl-169-world-modes (40/40 tests in a clean copy). On the private test link https://preview.petal-bloom-1g8.pages.dev for Brody's Android; production untouched. Next: Brody tries it → merge to staging → release.
 - 2026-11-02 22:55 · claude · comment: Released in web v0.2.0 (Brody: 'release', 2026-11-02): staging a4b5944 → main 5108eee, tag v0.2.0, live at https://petal-bloom-1g8.pages.dev (verified: update arrives on second open, no console errors).
+- 2026-11-02 22:55 · claude · status: In Progress → Done
