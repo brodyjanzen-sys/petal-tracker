@@ -1,7 +1,7 @@
 ---
 id: PTL-171
 title: "Her profile: name & picture (on her phone, no sign-up)"
-status: Todo
+status: In Progress
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -41,3 +41,4 @@ _No plan yet._
 
 - 2026-11-02 21:41 · claude · created in Todo
 - 2026-11-02 21:41 · claude · comment: Brody (2026-11-02): "She's going to need a full tutorial, she'll have a lot of questions about how it works. also can you let her have an account with a name and profile pic?" Spec: docs/game-design/tutorial.md.
+- 2026-11-02 22:25 · claude · status: Todo → In Progress
