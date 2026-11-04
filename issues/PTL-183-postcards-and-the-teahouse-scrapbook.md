@@ -5,7 +5,7 @@ status: Awaiting Approval
 priority: medium
 project: web
 milestone: M1 First Bloom
-labels: [feature, delight]
+labels: [feature, delight, playtest]
 assignee: game-designer
 estimate: 3
 parent: null
@@ -219,3 +219,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): Quiet Play's place is the Teahouse.
 - 2026-11-03 22:47 · claude · plan written
 - 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
+- 2026-11-03 22:47 · claude · labels: +playtest
