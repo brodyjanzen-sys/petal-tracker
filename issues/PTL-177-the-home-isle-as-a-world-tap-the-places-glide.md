@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-169]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-03
 ---
 
 ## User story
@@ -35,7 +35,87 @@ _Plan via /ticket-plan._
 
 ## Plan
 
-_No plan yet._
+### Approach
+Home becomes a little world she taps around: every feature is a place on the Isle. Tap a place →
+Petal (PTL-176) flies ahead → the camera glides in → she arrives. We keep the three-island
+composition she already knows and fill it with places.
+
+1. **Places on the Isle** (`world.ts`, drawn in the World artboards' style and palette):
+   - **Left island — the Sunlit Spot** (Today): today's bud in its sunbeam (exists).
+   - **Right island — the Teahouse** (Quiet Play): round pavilion, lilac roof, lantern; the
+     **music box** on its pedestal by the door; the **Garden** terraces stepping down its side, one
+     flower per day played this month (existing garden data + `flowers.ts`). Replaces the meadow sprig.
+   - **Main island**: the Road leaves through the **Gate** (exists); the **Heart Bloom** at the centre
+     as a simple bud (PTL-178 grows it and adds her picture); **Petal's notebook** on a small lectern
+     at the front, by the first stone.
+   - Each place: an invisible ≥ 44 pt tap area and a VoiceOver label.
+2. **One shared glide** (generalise `Home.focus()`): Petal flies ahead, camera glides in (< 1 s,
+   eased), arrival:
+   | Place | Arrival |
+   |---|---|
+   | Sunlit Spot | **Today close-up** (SunlitSpot artboard): "Today · a new flower is waiting"; the bud glows; tapping it opens it into today's puzzle (the existing bud-open sweep). Solved today → the open flower, nothing to do. |
+   | Teahouse | **Teahouse close-up** (Teahouse artboard): five vases on the windowsill = the five tiers (replaces the `openTiers` sheet); a "still warm" cup when an unfinished Quiet Play game exists; Petal on the teapot; the scrapbook drawn but inert until PTL-183. |
+   | Gate / Road | The Journey (existing camera move, unchanged). |
+   | Garden | Glide to the terraces → the existing garden screen. |
+   | Music box | Glide, the lid lifts → the existing track picker. |
+   | Heart Bloom | Glide → the Bloom card (PTL-168). |
+   | Notebook | Glide, pages flutter → Settings (with "How Petal works"). |
+   Back glides out to the whole Isle; the two close-ups enter and leave with a soft watercolour
+   dissolve. Never a hard cut.
+3. **Buttons stay**: the dock of three (sun · road · **teacup** — the leaf becomes a teacup) and the
+   top icons (garden, music box, settings, Bloom flower) trigger the same glides.
+4. **Petal**: flies ahead to each place; naps on the notebook 23:00–05:00 (closes PTL-176's deviation).
+5. **Reduce Motion**: no glides — cross-fades.
+6. **Performance** (PTL-188 rules): the camera stays one transform on one layer; close-ups are
+   `display:none` when not shown; no per-frame custom properties, no animated blur.
+
+Trade-off, stated: Today gains one tap (Sunlit Spot → tap the bud) — the bud opening becomes the
+day's moment.
+
+### Files / areas
+- `web/src/ui/world.ts` — Teahouse, music box, Garden terraces, Heart Bloom bud, notebook lectern; place coordinates + hit areas
+- `web/src/ui/home.ts` — place router, shared glide in/out with Petal ahead; dock + top icons share it
+- `web/src/ui/vignettes.ts` (new) — Sunlit Spot and Teahouse close-ups
+- `web/src/main.ts` — Quiet Play from the Teahouse vases instead of `openTiers`
+- `web/src/styles.css` — place art, glide, dissolve, Reduce Motion
+- `web/src/strings.ts` — place labels (VoiceOver), close-up titles
+- `web/test/places.test.ts` (new)
+
+### Design source
+`design/handoffs/2026-11-02-petal-world-v0/SunlitSpot.dc.html` and `Teahouse.dc.html` + world-bible §4.
+Approving this plan approves those two artboards as the source.
+**Deviations:** (1) the bible puts every place on one Home Isle; we keep the three islands she
+already knows. (2) The Garden terraces, music box, notebook and Heart Bloom bud on the Isle overview
+have no mockup — drawn in the World style; Brody sees them at the try-it stop.
+
+### Non-code steps
+Brody: try it on the preview link (on his Android too — "smooth on mid-range Android"), then Player
+One plays it (playtest). Her link only on "release".
+
+### Branch
+`feat/ptl-177-home-isle-world`, from `staging` after PTL-176 lands; squash-merged back into `staging`.
+Blocked by PTL-176 (Petal flies ahead; notebook nap).
+
+### QA
+- **Unit (`bun test`)**: each of the 7 places routes to the right destination; garden terraces match
+  days played; vases map to the five tiers; the "still warm" cup only when an unsolved Quiet Play
+  game exists.
+- **Gate**: `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`, engine tests.
+- **Screenshots (Chrome, 375×812 and 430×932, each Read and compared with the artboards)**: whole
+  Isle in Dawn + Moonlight; each of the 7 arrivals; dock and top icons doing the same glides; the
+  Teahouse with and without the warm cup; Today before and after solving; Reduce Motion cross-fades;
+  no console errors.
+- **WebKit soak** (`web/scripts/soak.ts`, iPhone 15 Pro profile): idle Isle + 20 glides in/out —
+  CPU and memory no worse than v0.2.2.
+- **Playtest**: Brody on the preview link (iPhone-less: his Android), then Player One —
+  "does home feel like a little world?"
+
+### Vibe check
+- **Girly**: a teahouse, little vases, a music box.
+- **Relaxing**: slow glides, never a hard cut.
+- **Fun**: tap around and discover.
+- **Calm risk**: more travelling could feel slow — glides under a second, the dock always the direct
+  route, nothing on the Isle ever calls for attention (no badges, no dots).
 
 ## Activity
 
@@ -43,3 +123,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · blocked_by: +PTL-169
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 21:57 · art-director · comment: v0 mockups: Claude Design 'Petal — World' https://claude.ai/artifact/TfM8mXc4vpcJTfiFqgdoxY (handoff design/handoffs/2026-11-02-petal-world-v0/, exploration — not yet approved).
+- 2026-11-03 19:17 · claude · plan written
