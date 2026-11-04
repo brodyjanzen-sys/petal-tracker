@@ -1,7 +1,7 @@
 ---
 id: PTL-176
 title: "Petal, the guide: one friend for tutorial, hints and the Road"
-status: Ready for Development
+status: In Progress
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -127,3 +127,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
 - 2026-11-03 19:17 · brody · comment: Brody (2026-11-03): 'approve both' — plan approved, incl. the World v0 artboards it names as design source.
 - 2026-11-03 19:17 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-03 19:17 · claude · branch: none → feat/ptl-176-petal-the-guide
+- 2026-11-03 19:17 · claude · status: Ready for Development → In Progress
