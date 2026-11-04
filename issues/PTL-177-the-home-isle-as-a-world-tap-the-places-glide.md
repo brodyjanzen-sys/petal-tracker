@@ -10,7 +10,7 @@ assignee: ios-engineer
 estimate: 5
 parent: null
 blocked_by: [PTL-169, PTL-176]
-branch: null
+branch: feat/ptl-177-home-isle-world
 created: 2026-11-02
 updated: 2026-11-03
 ---
@@ -128,3 +128,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
 - 2026-11-03 19:17 · claude · status: Backlog → Awaiting Approval
 - 2026-11-03 19:17 · brody · comment: Brody (2026-11-03): 'approve both' — plan approved, incl. the World v0 artboards it names as design source.
 - 2026-11-03 19:17 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-03 20:15 · claude · branch: none → feat/ptl-177-home-isle-world
