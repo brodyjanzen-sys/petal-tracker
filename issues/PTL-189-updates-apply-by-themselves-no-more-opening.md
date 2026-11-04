@@ -1,7 +1,7 @@
 ---
 id: PTL-189
 title: "Updates apply by themselves (no more opening twice)"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -251,3 +251,4 @@ None. There's no new art.
 - 2026-11-03 22:47 · claude · labels: +playtest
 - 2026-11-03 22:47 · claude · blocked_by: +PTL-177
 - 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
+- 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
