@@ -1,7 +1,7 @@
 ---
 id: PTL-179
 title: "Colour & music return as she restores a place"
-status: Backlog
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -237,3 +237,4 @@ for each beat (native, Christmas).
 - 2026-11-02 21:48 · game-designer · blocked_by: +PTL-169
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-03 22:47 · claude · plan written
+- 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
