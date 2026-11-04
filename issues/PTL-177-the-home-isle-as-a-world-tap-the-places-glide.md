@@ -135,3 +135,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
 - 2026-11-03 22:45 · claude · comment: Correction to the comment above: the try-it fix is commit 905ff1a.
 - 2026-11-03 23:06 · claude · comment: M1 round 1 (building the batch with PTL-192): a Petal line showing on the Isle stayed visible over a close-up after a glide. Fixed in cdecc9a: hushTips() as a glide starts. Verified in Chrome: line on → glide into the Teahouse → gone. Web 150/150.
 - 2026-11-03 23:40 · claude · status: In Progress → QA
+- 2026-11-03 23:42 · claude · comment: QA gate (M1 round 2, rebased onto staging ab19667): tracker valid · tk 13/13 · web 150/150 · typecheck clean · build clean · engine 92/92. Every place re-shot at 375×812 on the rebased tip (Today, Teahouse, Garden, music box, Heart Bloom, notebook, back on the Isle) — no console errors.
