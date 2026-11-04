@@ -5,7 +5,7 @@ status: Awaiting Approval
 priority: low
 project: web
 milestone: M1 First Bloom
-labels: [design, motion, delight]
+labels: [design, motion, delight, playtest]
 assignee: art-director
 estimate: 2
 parent: null
@@ -187,3 +187,4 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
 - 2026-11-03 20:02 · claude · created in Backlog
 - 2026-11-03 22:47 · claude · plan written
 - 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
+- 2026-11-03 22:47 · claude · labels: +playtest
