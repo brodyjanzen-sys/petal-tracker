@@ -10,9 +10,9 @@ assignee: art-director
 estimate: 3
 parent: null
 blocked_by: [PTL-171, PTL-177]
-branch: null
+branch: feat/ptl-178-heart-bloom
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-11-04
 ---
 
 ## User story
@@ -241,3 +241,4 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
 - 2026-11-03 23:40 · claude · labels: +playtest +motion
 - 2026-11-03 23:40 · brody · comment: Brody (2026-11-03): '178 approved' — plan approved in chat (recommended answers: full-screen growth moment before the gift ceremony; golden-heart default; something grows every level; corner flower keeps its progress petals; night = Moonlight sky; no Claude Design pass first).
 - 2026-11-03 23:40 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-04 12:57 · claude · branch: none → feat/ptl-178-heart-bloom
