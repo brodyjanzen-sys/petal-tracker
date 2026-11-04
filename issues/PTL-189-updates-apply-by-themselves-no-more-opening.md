@@ -5,7 +5,7 @@ status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
-labels: [ux, infra]
+labels: [ux, infra, playtest]
 assignee: ios-engineer
 estimate: 2
 parent: null
@@ -248,3 +248,4 @@ None. There's no new art.
 - 2026-11-02 23:27 · claude · comment: Brody (2026-11-02): 'open twice?' — the service worker serves the cached shell first; updates land on the second open. Now that resume-on-restart exists (PTL-188), an automatic switch at a safe moment can be seamless.
 - 2026-11-03 22:47 · claude · plan written
 - 2026-11-03 22:47 · claude · status: Todo → Awaiting Approval
+- 2026-11-03 22:47 · claude · labels: +playtest
