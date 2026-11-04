@@ -1,7 +1,7 @@
 ---
 id: PTL-183
 title: "Postcards & the Teahouse scrapbook"
-status: Backlog
+status: Awaiting Approval
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -218,3 +218,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): Quiet Play's place is the Teahouse.
 - 2026-11-03 22:47 · claude · plan written
+- 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
