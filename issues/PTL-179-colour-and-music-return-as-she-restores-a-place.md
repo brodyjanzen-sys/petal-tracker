@@ -243,3 +243,4 @@ for each beat (native, Christmas).
 - 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-03 23:51 · claude · branch: none → feat/ptl-179-colour-music-return
+- 2026-11-03 23:51 · claude · comment: M1 round 2: build started (worktree builder, branch feat/ptl-179-colour-music-return off staging c82fccb).
