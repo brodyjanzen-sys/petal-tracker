@@ -10,7 +10,7 @@ assignee: art-director
 estimate: 5
 parent: null
 blocked_by: [PTL-169]
-branch: null
+branch: feat/ptl-176-petal-the-guide
 created: 2026-11-02
 updated: 2026-11-03
 ---
@@ -126,3 +126,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
 - 2026-11-03 19:14 · claude · status: Backlog → Awaiting Approval
 - 2026-11-03 19:17 · brody · comment: Brody (2026-11-03): 'approve both' — plan approved, incl. the World v0 artboards it names as design source.
 - 2026-11-03 19:17 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-03 19:17 · claude · branch: none → feat/ptl-176-petal-the-guide
