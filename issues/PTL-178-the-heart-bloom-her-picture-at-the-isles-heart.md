@@ -1,7 +1,7 @@
 ---
 id: PTL-178
 title: "The Heart Bloom: her picture at the Isle's heart"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -240,3 +240,4 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
 - 2026-11-03 23:40 · claude · status: Backlog → Awaiting Approval
 - 2026-11-03 23:40 · claude · labels: +playtest +motion
 - 2026-11-03 23:40 · brody · comment: Brody (2026-11-03): '178 approved' — plan approved in chat (recommended answers: full-screen growth moment before the gift ceremony; golden-heart default; something grows every level; corner flower keeps its progress petals; night = Moonlight sky; no Claude Design pass first).
+- 2026-11-03 23:40 · brody · status: Awaiting Approval → Ready for Development
