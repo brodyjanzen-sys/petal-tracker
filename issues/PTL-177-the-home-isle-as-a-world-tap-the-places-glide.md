@@ -1,7 +1,7 @@
 ---
 id: PTL-177
 title: "The Home Isle as a world: tap the places, glide the camera"
-status: Ready to Merge
+status: Done
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -143,3 +143,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
   Vibe check: girly · relaxing · fun — a teahouse, vases, a music box, slow glides; Calm Contract intact (no badges, Reduce Motion cross-fades, every word in strings.ts).
 - 2026-11-03 23:44 · claude · status: In Review → Ready to Merge
 - 2026-11-03 23:45 · claude · comment: merged to staging as a87f2f4 (Brody's 'happy', M1 round 2). Player One feels it at the next release (her link only on 'release').
+- 2026-11-03 23:45 · claude · status: Ready to Merge → Done
