@@ -1,7 +1,7 @@
 ---
 id: PTL-176
 title: "Petal, the guide: one friend for tutorial, hints and the Road"
-status: In Review
+status: Ready to Merge
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -138,3 +138,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
   [LOW] web/src/styles.css:340 — the wing rim is a raw `stroke:#fff` in feature styles, not a theme token (Design Values). Fix: --ff-rim token in :root (Dawn + Moonlight) and use var(--ff-rim).
   Vibe check: girly · chill · fun — a small friend who looks, winks and naps; words rare, never on the board, the voice always in key; the night nap is cozy and nothing reads as "go to bed".
 - 2026-11-03 20:02 · claude · comment: branch-review findings fixed in 4257c46: Moonlight halo now grows in the hint button too (--ff-hs, verified close-up Dawn vs Moonlight), wing rim from the --ff-rim token. Gate re-run: web 138/138, typecheck clean, build ok. Acceptance ticked; bedtime line updated to what shipped (naps on its stone until PTL-177's notebook). Test link refreshed to the final branch; her link unchanged (v0.2.2). Out-of-scope idea filed: PTL-192 (Petal is born from the start-screen bud, Backlog).
+- 2026-11-03 20:02 · claude · status: In Review → Ready to Merge
