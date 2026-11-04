@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-169, PTL-177]
 branch: feat/ptl-179-colour-music-return
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-11-04
 ---
 
 ## User story
@@ -244,3 +244,4 @@ for each beat (native, Christmas).
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-03 23:51 · claude · branch: none → feat/ptl-179-colour-music-return
 - 2026-11-03 23:51 · claude · comment: M1 round 2: build started (worktree builder, branch feat/ptl-179-colour-music-return off staging c82fccb).
+- 2026-11-04 11:51 · claude · comment: Implemented on feat/ptl-179-colour-music-return (eff612b…21aa654): Dawn Garden starts pale + hushed (a very soft pad); each stone washes one region back to colour (2.4 s) and adds one voice on the next bar (pad warms → fountain → kalimba → bass → bells → piano → melody → finches → full song); beats data in audio/places/dawn-garden.json; nothing new saved (from Journey progress). Web 194/194 (39 new). Loudness beat 0 −36.8 → beat 9 −20.0 dBFS (today's home −19.5). WebKit soak: idle restored Isle 11%/25% vs staging 15%/38%; arrivals loop within noise (+4 pts WebContent, richer music). Deviations: mist veil thinner (.78→.62 home, 1→.75 Road) for readable colour; bass joins softly; a latent finale-mist specificity bug fixed; bird calls always scale tones; ambience detail waits while the audio clock is stopped; isleBase() made pure + tested. /code-review running.
