@@ -22,7 +22,7 @@ As Player One, I want new versions of Petal to just appear — without having to
 ## Acceptance criteria
 
 - [ ] When a new version has downloaded, Petal switches to it at a gentle moment (on the Isle, or right after a bloom — never mid-thought on a board), preserving her exact place via the resume-on-restart logic
-- [ ] Optional soft cue from Petal the guide ("something new bloomed") — no blocking dialog
+- [ ] A soft cue from Petal the guide ("Something new arrived!", once, on the Isle) — no blocking dialog
 - [ ] Works offline (no update → nothing happens); never loops
 
 ## QA test points
