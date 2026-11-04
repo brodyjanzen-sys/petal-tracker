@@ -1,7 +1,7 @@
 ---
 id: PTL-189
 title: "Updates apply by themselves (no more opening twice)"
-status: Ready for Development
+status: In Progress
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -256,3 +256,4 @@ None. There's no new art.
 - 2026-11-03 23:51 · claude · comment: M1 round 2: build started (worktree builder, branch feat/ptl-189-updates-apply-themselves off staging c82fccb).
 - 2026-11-04 08:19 · claude · comment: Implemented on feat/ptl-189-updates-apply-themselves (5112bf4…7978acd): the new version downloads fully, waits, and takes over at a quiet moment (never on a board, a glide, a sheet, a close-up or a bubble); the sky wash + 1 s music fade; resume puts her back exactly; 'Something new arrived!' once; no loops (first install never reloads, one reload per page, one switch per 10 min, 4 s fail-safe); fixes: each version serves only its own copy, the version follows every file. Web 204/204; update-check harness 19/19 in Chromium and WebKit. /code-review (high, once): 8 findings (2 HIGH: taps through the wash while the switch is committed; a hide-time switch on a suspended iPhone page) — being fixed now; full text in scratchpad review-PTL-189.md.
 - 2026-11-04 12:33 · claude · comment: Code-review fixes (901f0d7): all 7 fixed — once the switch commits the wash holds every touch/click/key and the reload re-checks where she is (on a board or a sheet → no reload, the wash falls, it waits for the next quiet moment); the handoff note is keyed to the build that reads it (survives a suspended iPhone), skip-waiting is re-asked on return with a 1.5 s fail-safe; the worker keeps older copies until no open page runs them (an old page never loses its files); 'Something new arrived!' stays owed until actually shown; one long-lived fader node is the only writer of the fade; the head script's rules are injected from updates.ts; dead afterOpen removed. Web 231/231; each fix's tests fail with that fix reverted. update-check harness 31/31 in Chromium and WebKit (new: held, heldboard, suspend, resume, late). Plan deviation to record at merge: 'Something new arrived!' now waits for her next Isle moment instead of being let go if she has moved on.
+- 2026-11-04 12:33 · claude · status: Ready for Development → In Progress
