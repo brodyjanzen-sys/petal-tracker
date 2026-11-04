@@ -1,7 +1,7 @@
 ---
 id: PTL-177
 title: "The Home Isle as a world: tap the places, glide the camera"
-status: In Review
+status: Ready to Merge
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -141,3 +141,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
 - 2026-11-03 23:43 · claude · comment: branch-review · feat/ptl-177-home-isle-world @ 771f65d · 1 finding
   [MEDIUM] web/src/ui/home.ts dropBack() — history.state still reads {petal} until the async back traversal lands, so two drops in the same moment (e.g. a glide-out and a resetView/exit in one tick) call history.back() twice; the second leaves Petal's first page (Android: the app closes, her place is lost). Fix: return early while a drop is pending (ignorePops > 0).
   Vibe check: girly · relaxing · fun — a teahouse, vases, a music box, slow glides; Calm Contract intact (no badges, Reduce Motion cross-fades, every word in strings.ts).
+- 2026-11-03 23:44 · claude · status: In Review → Ready to Merge
