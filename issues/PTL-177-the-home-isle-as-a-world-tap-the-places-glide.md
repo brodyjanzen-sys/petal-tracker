@@ -142,3 +142,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
   [MEDIUM] web/src/ui/home.ts dropBack() — history.state still reads {petal} until the async back traversal lands, so two drops in the same moment (e.g. a glide-out and a resetView/exit in one tick) call history.back() twice; the second leaves Petal's first page (Android: the app closes, her place is lost). Fix: return early while a drop is pending (ignorePops > 0).
   Vibe check: girly · relaxing · fun — a teahouse, vases, a music box, slow glides; Calm Contract intact (no badges, Reduce Motion cross-fades, every word in strings.ts).
 - 2026-11-03 23:44 · claude · status: In Review → Ready to Merge
+- 2026-11-03 23:45 · claude · comment: merged to staging as a87f2f4 (Brody's 'happy', M1 round 2). Player One feels it at the next release (her link only on 'release').
