@@ -253,3 +253,4 @@ None. There's no new art.
 - 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-03 23:51 · claude · branch: none → feat/ptl-189-updates-apply-themselves
+- 2026-11-03 23:51 · claude · comment: M1 round 2: build started (worktree builder, branch feat/ptl-189-updates-apply-themselves off staging c82fccb).
