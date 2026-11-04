@@ -10,9 +10,9 @@ assignee: game-designer
 estimate: 3
 parent: null
 blocked_by: [PTL-177]
-branch: null
+branch: feat/ptl-183-postcards-scrapbook
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-11-04
 ---
 
 ## User story
@@ -223,3 +223,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-03 22:47 · claude · blocked_by: +PTL-177
 - 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-04 11:51 · claude · branch: none → feat/ptl-183-postcards-scrapbook
