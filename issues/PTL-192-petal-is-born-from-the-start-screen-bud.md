@@ -1,7 +1,7 @@
 ---
 id: PTL-192
 title: "Petal is born from the start-screen bud"
-status: QA
+status: In Review
 priority: low
 project: web
 milestone: M1 First Bloom
@@ -195,3 +195,4 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
 - 2026-11-03 23:11 · claude · status: Ready for Development → In Progress
 - 2026-11-03 23:45 · claude · status: In Progress → QA
 - 2026-11-03 23:48 · claude · comment: QA gate (M1 round 2, rebased onto staging a87f2f4 = PTL-177 merged): tracker valid · tk 13/13 · web 155/155 · typecheck clean · build clean · engine 92/92. Birth re-shot on the rebased build: asleep, eyes + blush, landed in the tutorial (fresh), landed on its stone on the new Isle by day and night with 'Hi, I'm Petal.', Reduce Motion in WebKit — no console errors; animations back below pre-birth counts.
+- 2026-11-03 23:48 · claude · status: QA → In Review
