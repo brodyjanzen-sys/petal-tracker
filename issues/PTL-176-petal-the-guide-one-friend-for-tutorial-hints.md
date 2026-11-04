@@ -124,3 +124,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
 - 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): the guide's name is Petal.
 - 2026-11-03 19:14 · claude · plan written
 - 2026-11-03 19:14 · claude · status: Backlog → Awaiting Approval
+- 2026-11-03 19:17 · brody · comment: Brody (2026-11-03): 'approve both' — plan approved, incl. the World v0 artboards it names as design source.
