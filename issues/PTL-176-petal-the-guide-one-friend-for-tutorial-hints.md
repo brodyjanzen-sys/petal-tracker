@@ -21,11 +21,11 @@ As Player One, I want one little friend — Petal — who greets me, helps me wh
 
 ## Acceptance criteria
 
-- [ ] Petal per world-bible §2: orb + petal-wings + curled petal-tuft, asymmetric wing flutter, plum glance-dots, wink, blush; gold at dawn, brighter at night
-- [ ] The same creature is the hint firefly (builds on PTL-169's firefly — restyle, don't rebuild), the tutorial voice (PTL-172) and the Road companion (hops ahead stone to stone, glances back, waits)
-- [ ] One-liners (≤ 6 words, skippable) on arrival, finale, return after days away, bedtime; voice = two harmonized notes
-- [ ] Bedtime: after 11 pm it naps on the notebook; a tap wakes it with a yawn of motes
-- [ ] Reduce Motion: fades instead of flies
+- [x] Petal per world-bible §2: orb + petal-wings + curled petal-tuft, asymmetric wing flutter, plum glance-dots, wink, blush; gold at dawn, brighter at night
+- [x] The same creature is the hint firefly (builds on PTL-169's firefly — restyle, don't rebuild), the tutorial voice (PTL-172) and the Road companion (hops ahead stone to stone, glances back, waits)
+- [x] One-liners (≤ 6 words, skippable; at most one per Isle visit, never over a board) on arrival ("Shall we go on?"), finale ("Oh — it's singing!"), return after 2+ days away ("You're back!"), bedtime ("Goodnight, {name}." once a night, after a late bloom); voice = two harmonized notes
+- [x] Bedtime: 23:00–05:00 it naps on the Isle — on its stone until PTL-177 adds the notebook, then on the notebook; a tap wakes it with a yawn of motes (the hint button's Petal never sleeps)
+- [x] Reduce Motion: fades instead of flies
 
 ## QA test points
 
