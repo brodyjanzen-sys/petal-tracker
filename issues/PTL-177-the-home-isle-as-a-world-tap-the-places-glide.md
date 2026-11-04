@@ -1,7 +1,7 @@
 ---
 id: PTL-177
 title: "The Home Isle as a world: tap the places, glide the camera"
-status: In Progress
+status: QA
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -134,3 +134,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
 - 2026-11-03 22:45 · claude · comment: Try-it feedback (Brody): 'on the today island there's no way to get back'. Cause: the close-up's light back arrow vanished into the sunbeam in the night sky (and was faint by day); Android's back gesture closed Petal (no history step). Fix (approved in chat: 'go ahead, and yes to the above', incl. the Journey): the back sits on a soft round pebble that reads by day and night; every place and the Journey's path is a history step — Android back glides back to the Isle (sheets close first, the Garden returns); leaving by a button drops the step. Verified (Pixel 7 emulation): Android back from today/teahouse/garden/musicbox/heart/notebook/journey → back on the Isle, still in Petal; no stale step after the on-screen back or when a board opens; pebble screenshots dawn+moon read. Web 150/150, typecheck + build clean. Commit 0c… on the branch; test link updated.
 - 2026-11-03 22:45 · claude · comment: Correction to the comment above: the try-it fix is commit 905ff1a.
 - 2026-11-03 23:06 · claude · comment: M1 round 1 (building the batch with PTL-192): a Petal line showing on the Isle stayed visible over a close-up after a glide. Fixed in cdecc9a: hushTips() as a glide starts. Verified in Chrome: line on → glide into the Teahouse → gone. Web 150/150.
+- 2026-11-03 23:40 · claude · status: In Progress → QA
