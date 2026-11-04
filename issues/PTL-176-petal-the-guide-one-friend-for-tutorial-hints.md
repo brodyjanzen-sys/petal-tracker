@@ -1,7 +1,7 @@
 ---
 id: PTL-176
 title: "Petal, the guide: one friend for tutorial, hints and the Road"
-status: Ready to Merge
+status: Done
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -140,3 +140,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
 - 2026-11-03 20:02 · claude · comment: branch-review findings fixed in 4257c46: Moonlight halo now grows in the hint button too (--ff-hs, verified close-up Dawn vs Moonlight), wing rim from the --ff-rim token. Gate re-run: web 138/138, typecheck clean, build ok. Acceptance ticked; bedtime line updated to what shipped (naps on its stone until PTL-177's notebook). Test link refreshed to the final branch; her link unchanged (v0.2.2). Out-of-scope idea filed: PTL-192 (Petal is born from the start-screen bud, Backlog).
 - 2026-11-03 20:02 · claude · status: In Review → Ready to Merge
 - 2026-11-03 20:10 · claude · comment: merged to staging as 5ec47c3 (squash of 8c4d69a, ed93a5e, 23f5892, 4257c46); gate re-run on the tip green: tracker valid · tk 13/13 · web 138/138 · typecheck clean · build ok · SudokuEngine 92/92. Playtest: Brody tried it on the test link (standing in); Player One meets Petal at the next release. Branch deleted.
+- 2026-11-03 20:10 · claude · status: Ready to Merge → Done
