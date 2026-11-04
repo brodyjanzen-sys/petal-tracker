@@ -1,7 +1,7 @@
 ---
 id: PTL-176
 title: "Petal, the guide: one friend for tutorial, hints and the Road"
-status: In Progress
+status: QA
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -130,3 +130,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
 - 2026-11-03 19:17 · claude · status: Ready for Development → In Progress
 - 2026-11-03 19:47 · claude · comment: Built on feat/ptl-176-petal-the-guide: 8c4d69a (Petal body from Guide.dc.html, expressions, hints/tutorial/Road/tips, rare lines, bedtime nap, two-note voice, additive save field) + ed93a5e (review fixes). /code-review (medium): 10 findings, all fixed — (1) Petal's tap circle covered the current stone's top half → awake-Petal taps now play the stone, only a sleepy Petal takes the tap; (2) a dropped line used up the visit + lost Goodnight → dropped lines release the visit, Goodnight scoped to the same night; (3) iOS restore straight onto a board lost 'You're back!' → decided at launch, said on first Isle visit; (4) tutorial stacked an extra petal note → voice only; (5) hint look could stick when Petal never left the button; (6) journey/finale lines could land on the zoomed-out Isle → path-only; (7) quick app switches reset the once-per-visit limit → only 10+ min away is a new visit, lastSeen saved immediately on hide; (8) three always-on SVG peek animations → one 14 s timer toggling short classes; (9/10) duplicated line/arrived logic → speakLine()/wentOn() helpers. Verified in Chrome: stone tap opens the board; restored launch → 'You're back!' on return to the Isle; late bloom → 'Goodnight, Rose.' once (memory goodnight=2026-11-03); finale 'Oh — it's singing!'; nap/yawn/wake; Reduce Motion fades; no console errors. web tests 138/138, typecheck clean. Full review text: scratchpad review/ptl-176-code-review.txt.
 - 2026-11-03 19:55 · claude · comment: Soak (WebKit, iPhone 15 Pro profile, 3 min Journey play, back to back on the same machine): v0.2.2 webCPU 34% / gpuCPU 68%, memory 188→415 MB; PTL-176 33% / 64%, 188→422 MB — no regression (memory growth is the known open issue from PTL-188). Isle idle: 11% / 27%, flat. Published to the test link only (https://preview.petal-bloom-1g8.pages.dev, app-vj20hnua.js); her link unchanged (v0.2.2, app-3vl7oaiw.js). Waiting for Brody to try it.
+- 2026-11-03 19:59 · claude · status: In Progress → QA
