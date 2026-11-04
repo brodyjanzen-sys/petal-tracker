@@ -224,3 +224,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-04 11:51 · claude · branch: none → feat/ptl-183-postcards-scrapbook
+- 2026-11-04 11:51 · claude · comment: M1 round 2: build started (worktree builder, branch feat/ptl-183-postcards-scrapbook off staging c82fccb). PTL-178 builds after it (they share home.ts/play.ts).
