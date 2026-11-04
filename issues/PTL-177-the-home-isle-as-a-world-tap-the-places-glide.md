@@ -21,10 +21,11 @@ As Player One, I want the home screen to be a little world I can tap around — 
 
 ## Acceptance criteria
 
-- [ ] The Home Isle (Dawn Garden) shows world-bible §4's places: Sunlit Spot (Today), the Gate/Road (Journey), the Teahouse (Quiet Play), the Garden, the music box, the Heart Bloom, Petal's notebook (settings/help)
-- [ ] Tapping a place glides the camera to it (vignette) with Petal flying ahead; back glides out; never a hard cut
-- [ ] The dock of three (sun · road · teacup) stays for clarity and triggers the same glides
-- [ ] Reduce Motion: cross-fades; smooth on mid-range Android and iPhone
+- [x] The Home Isle (Dawn Garden) shows world-bible §4's places: Sunlit Spot (Today), the Gate/Road (Journey), the Teahouse (Quiet Play), the Garden, the music box, the Heart Bloom, Petal's notebook (settings/help)
+- [x] Tapping a place glides the camera to it (vignette) with Petal flying ahead; back glides out; never a hard cut
+- [x] The dock of three (sun · road · teacup) stays for clarity and triggers the same glides
+- [x] Reduce Motion: cross-fades; smooth on mid-range Android and iPhone
+- [x] The back button reads by day and night, and Android's back gesture glides back out of every place (Brody's try-it feedback)
 
 ## QA test points
 
