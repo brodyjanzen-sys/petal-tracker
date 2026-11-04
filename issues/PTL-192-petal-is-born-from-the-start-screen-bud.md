@@ -1,7 +1,7 @@
 ---
 id: PTL-192
 title: "Petal is born from the start-screen bud"
-status: In Review
+status: Ready to Merge
 priority: low
 project: web
 milestone: M1 First Bloom
@@ -200,3 +200,4 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
 - 2026-11-03 23:48 · claude · comment: branch-review · feat/ptl-192-petal-birth @ 2219249 · 1 finding
   [MEDIUM] web/src/ui/birth.ts hatch() — the safety net calls finish() but never takeoff(): if anything at the take-off beat throws (target(), tutorial.start()), the start screen stays up 'open' (pointer-events:none) and the tutorial never opens — she's stuck on an opened bud, against the plan's 'never stuck'. Fix: take-off runs exactly once, guarded, and finish() makes sure it has run.
   Vibe check: girly · fun — a flower-spirit hatching from the bud and blushing at her; ~3 s, once, Reduce Motion fades only.
+- 2026-11-03 23:49 · claude · status: In Review → Ready to Merge
