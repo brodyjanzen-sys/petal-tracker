@@ -137,3 +137,6 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
 - 2026-11-03 23:40 · claude · status: In Progress → QA
 - 2026-11-03 23:42 · claude · comment: QA gate (M1 round 2, rebased onto staging ab19667): tracker valid · tk 13/13 · web 150/150 · typecheck clean · build clean · engine 92/92. Every place re-shot at 375×812 on the rebased tip (Today, Teahouse, Garden, music box, Heart Bloom, notebook, back on the Isle) — no console errors.
 - 2026-11-03 23:42 · claude · status: QA → In Review
+- 2026-11-03 23:43 · claude · comment: branch-review · feat/ptl-177-home-isle-world @ 771f65d · 1 finding
+  [MEDIUM] web/src/ui/home.ts dropBack() — history.state still reads {petal} until the async back traversal lands, so two drops in the same moment (e.g. a glide-out and a resetView/exit in one tick) call history.back() twice; the second leaves Petal's first page (Android: the app closes, her place is lost). Fix: return early while a drop is pending (ignorePops > 0).
+  Vibe check: girly · relaxing · fun — a teahouse, vases, a music box, slow glides; Calm Contract intact (no badges, Reduce Motion cross-fades, every word in strings.ts).
