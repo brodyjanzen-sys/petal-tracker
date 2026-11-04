@@ -1,7 +1,7 @@
 ---
 id: PTL-192
 title: "Petal is born from the start-screen bud"
-status: Ready for Development
+status: In Progress
 priority: low
 project: web
 milestone: M1 First Bloom
@@ -192,3 +192,4 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-03 22:57 · claude · branch: none → feat/ptl-192-petal-birth
 - 2026-11-03 23:11 · claude · comment: Implemented on feat/ptl-192-petal-birth (18172bf + fixes 240d7d0). /code-review (high, once): 10 findings, all fixed (the big ones: the 'hide the gold heart' rule hid Petal's own body/eyes in the bud; the newborn flew under the fading veil on a fresh phone; a quick reopen skipped her birth). Full text: scratchpad review-PTL-192.md. Web 143/143 (5 new birth tests: the plan table, born save/merge, her v0.2.2 save intact, beat timings incl. Reduce Motion order, slow motion). Screenshots read (slow motion ×4): asleep in the bud dawn/moon, bloom, unfurl, eyes + blush, flight above the veil, landed in the tutorial; her path (tutorial done) → lands on its stone with 'Hi, I'm Petal.'; second launch bud = staging's, same 1.89 s to the Isle; replay from How Petal works; Reduce Motion in WebKit (iPhone 15 Pro) fades only. Health: no console errors, animations back below pre-birth counts. Combined with PTL-177 on the test link (M1 round 1).
+- 2026-11-03 23:11 · claude · status: Ready for Development → In Progress
