@@ -9,7 +9,7 @@ labels: [feature, delight, playtest]
 assignee: game-designer
 estimate: 3
 parent: null
-blocked_by: []
+blocked_by: [PTL-177]
 branch: null
 created: 2026-11-02
 updated: 2026-11-03
@@ -220,3 +220,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-03 22:47 · claude · plan written
 - 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
 - 2026-11-03 22:47 · claude · labels: +playtest
+- 2026-11-03 22:47 · claude · blocked_by: +PTL-177
