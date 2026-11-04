@@ -1,7 +1,7 @@
 ---
 id: PTL-192
 title: "Petal is born from the start-screen bud"
-status: Backlog
+status: Awaiting Approval
 priority: low
 project: web
 milestone: M1 First Bloom
@@ -186,3 +186,4 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
 
 - 2026-11-03 20:02 · claude · created in Backlog
 - 2026-11-03 22:47 · claude · plan written
+- 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
