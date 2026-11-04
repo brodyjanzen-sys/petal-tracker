@@ -10,7 +10,7 @@ assignee: ios-engineer
 estimate: 2
 parent: null
 blocked_by: [PTL-177]
-branch: null
+branch: feat/ptl-189-updates-apply-themselves
 created: 2026-11-02
 updated: 2026-11-03
 ---
@@ -252,3 +252,4 @@ None. There's no new art.
 - 2026-11-03 22:47 · claude · blocked_by: +PTL-177
 - 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-03 23:51 · claude · branch: none → feat/ptl-189-updates-apply-themselves
