@@ -196,3 +196,6 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
 - 2026-11-03 23:45 · claude · status: In Progress → QA
 - 2026-11-03 23:48 · claude · comment: QA gate (M1 round 2, rebased onto staging a87f2f4 = PTL-177 merged): tracker valid · tk 13/13 · web 155/155 · typecheck clean · build clean · engine 92/92. Birth re-shot on the rebased build: asleep, eyes + blush, landed in the tutorial (fresh), landed on its stone on the new Isle by day and night with 'Hi, I'm Petal.', Reduce Motion in WebKit — no console errors; animations back below pre-birth counts.
 - 2026-11-03 23:48 · claude · status: QA → In Review
+- 2026-11-03 23:48 · claude · comment: branch-review · feat/ptl-192-petal-birth @ 2219249 · 1 finding
+  [MEDIUM] web/src/ui/birth.ts hatch() — the safety net calls finish() but never takeoff(): if anything at the take-off beat throws (target(), tutorial.start()), the start screen stays up 'open' (pointer-events:none) and the tutorial never opens — she's stuck on an opened bud, against the plan's 'never stuck'. Fix: take-off runs exactly once, guarded, and finish() makes sure it has run.
+  Vibe check: girly · fun — a flower-spirit hatching from the bud and blushing at her; ~3 s, once, Reduce Motion fades only.
