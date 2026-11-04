@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-169]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-03
 ---
 
 ## User story
@@ -36,7 +36,84 @@ _Plan via /ticket-plan._
 
 ## Plan
 
-_No plan yet._
+### Approach
+The firefly she already knows grows into **Petal**, the character on the "Petal — World" guide
+sheet — one friend who helps on the board, speaks in the tutorial and travels the Road with her.
+A **restyle, not a rebuild**: `fireflyBody()` is the single drawing used in six places (hint button,
+tutorial, Isle path, help cards, tip bubbles, Journey badge), so redrawing it updates them all.
+
+1. **The body** (per Guide.dc.html): radial-gradient core (warm white centre → petal-gold) inside a
+   lavender halo; two translucent petal wings (blush → peach, 1 px light rim), left a touch larger;
+   the curled pink petal-tuft on top so it reads as a flower-spirit down to 16 px. Gradients live
+   once in a shared `<defs>` in `index.html` with stop colours from CSS variables, so Dawn/Moonlight
+   switch automatically (night: brighter core, larger lilac halo, moonlit wings).
+2. **Expressions as classes** on the body: `look` (two plum dots fade in, then out), `wink`, `blush`,
+   `cheer` (one loop-de-loop), `sleepy` (drifts lower, dims, closed-eye arcs, slow motes). Wings
+   flutter in short bursts, then glide; slow bob. CSS animations only — no per-frame custom
+   properties, no animated blur (PTL-188 lessons).
+3. **Hints** keep today's choreography (nudge circle → constellation threads → answer dip, or a bow
+   on "let me try"); Petal now `look`s at the cells it shows and `blush`es when the answer blooms.
+   During play Petal stays in its button unless asked — it cheers only at the puzzle's bloom.
+4. **Road companion** (`world.ts`/`home.ts`): hops to the next stone (chime in the current chord, as
+   now), turns and glances back at her, waits bobbing; cheers when a place is restored.
+5. **Words, rarely** — ≤ 6 words, one at a time, tap to dismiss (the existing tip bubble), only on the
+   Isle, never over the board or a sheet, at most one per Isle visit:
+   - back after ≥ 2 calendar days away → "You're back!"
+   - a place restored (chapter finale) → "Oh — it's singing!"
+   - the next place named → "Shall we go on?"
+   - after her first bloom between 23:00 and 05:00 → "Goodnight, {name}." (once a night)
+6. **Bedtime**: 23:00–05:00 Petal naps on its stone on the Isle; a tap wakes it with a yawn of motes
+   and it stays awake for the visit. No line on opening late — never a "go to bed" nag. The hint
+   button's Petal never sleeps (help is always there).
+7. **Voice**: two soft `texture` notes from the current chord via the harmonizer — a rising pair for
+   hello/look, a falling pair for goodnight. Never words in audio.
+8. **Reduce Motion**: no flight — fades out and in at the target (Isle hops included); cheer becomes
+   a soft glow pulse; sleepy is static.
+
+### Files / areas
+- `web/src/ui/firefly.ts` — new body markup + expression API (look/wink/blush/cheer/sleepy)
+- `web/src/index.html` — shared gradient `<defs>`
+- `web/src/styles.css` — body, wing burst/glide, expressions, Dawn/Moonlight `--ff-*` colours (world-bible §2), Reduce Motion
+- `web/src/ui/world.ts`, `web/src/ui/home.ts` — glance-back, place-restored cheer, nap/wake, the lines
+- `web/src/ui/play.ts`, `web/src/ui/tutorial.ts`, `web/src/ui/guide.ts` — hints, tutorial lines and tips use the expressions + voice
+- `web/src/audio/engine.ts` — `petalVoice('up' | 'down')`, two chord tones on the texture instrument
+- `web/src/strings.ts` — Petal's lines
+- `web/src/store.ts` — additive `lastOpened` + `petalSaid` (once-a-night bookkeeping); sanitize defaults them so existing saves load untouched
+- `web/test/petal.test.ts` — new
+
+### Design source
+`design/handoffs/2026-11-02-petal-world-v0/Guide.dc.html` (+ world-bible §2). Approving this plan
+approves that artboard as the source. **Deviation:** the sheet has Petal napping on its notebook;
+the notebook arrives with PTL-177, so until then it naps on its stone and moves to the notebook there.
+**Out of scope:** cheering per house/digit during play (Brody found the Rush streak distracting);
+Petal hatching from the start-screen bud (possible new ticket); the full arrival vignette (PTL-180/181).
+
+### Non-code steps
+Brody: try it on the preview link, then Player One plays it (playtest). Her link only on "release".
+
+### Branch
+`feat/ptl-176-petal-the-guide`, from `staging`, squash-merged back into `staging`.
+
+### QA
+- **Unit (`bun test`)**: every Petal line ≤ 6 words; line picker (≥ 2 days away; 23:00–05:00 window;
+  goodnight once a night; max one per visit); `petalVoice` notes are tones of the current chord;
+  store sanitize keeps a v0.2.2 save intact and defaults the new fields.
+- **Gate**: `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`, engine tests.
+- **Screenshots (Chrome, 375×812, each Read and compared with Guide.dc.html)**: idle in the hint
+  button (Dawn + Moonlight); flying with trail; nudge circle; constellation threads with `look`;
+  answer hover; bow; cheer at the bloom; glance-back on the Road; napping (clock faked to 23:30) and
+  waking; each line's bubble; the 16 px Journey badge and tip bubble; Reduce Motion fades.
+- **WebKit soak** (`web/scripts/soak.ts`, iPhone 15 Pro profile): CPU and memory no worse than the
+  v0.2.2 baseline (web 32% / GPU 45%).
+- **Playtest** (label set): Brody on his phone via the preview link, then Player One —
+  "does Petal feel like a little friend?"
+
+### Vibe check
+- **Fun · girly**: a friend, not an icon.
+- **Chill**: words rare, never over the board, never blocking.
+- **Relaxing**: the night nap is cozy.
+- **Calm risk**: a sleepy Petal must never read as "go to bed" — no line on a late open, only one
+  goodnight after a late bloom; the hint Petal never sleeps.
 
 ## Activity
 
@@ -45,3 +122,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 21:57 · art-director · comment: v0 mockups: Claude Design 'Petal — World' https://claude.ai/artifact/TfM8mXc4vpcJTfiFqgdoxY (handoff design/handoffs/2026-11-02-petal-world-v0/, exploration — not yet approved).
 - 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): the guide's name is Petal.
+- 2026-11-03 19:14 · claude · plan written
