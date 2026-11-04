@@ -1,7 +1,7 @@
 ---
 id: PTL-176
 title: "Petal, the guide: one friend for tutorial, hints and the Road"
-status: QA
+status: In Review
 priority: urgent
 project: web
 milestone: M1 First Bloom
@@ -132,3 +132,4 @@ Brody: try it on the preview link, then Player One plays it (playtest). Her link
 - 2026-11-03 19:55 · claude · comment: Soak (WebKit, iPhone 15 Pro profile, 3 min Journey play, back to back on the same machine): v0.2.2 webCPU 34% / gpuCPU 68%, memory 188→415 MB; PTL-176 33% / 64%, 188→422 MB — no regression (memory growth is the known open issue from PTL-188). Isle idle: 11% / 27%, flat. Published to the test link only (https://preview.petal-bloom-1g8.pages.dev, app-vj20hnua.js); her link unchanged (v0.2.2, app-3vl7oaiw.js). Waiting for Brody to try it.
 - 2026-11-03 19:59 · claude · status: In Progress → QA
 - 2026-11-03 20:00 · claude · comment: QA gate (2026-11-03) green on feat/ptl-176-petal-the-guide @ 23f5892: tracker valid · tk tests 13/13 · web 138/138 · typecheck clean · build ok · SudokuEngine 92/92 (check-calm.sh not yet present — PTL-7). QA points: Chrome screenshots read for idle in button (Dawn + Moonlight), flying with trail, nudge circle, constellation threads with look, answer dip/blush, bow, bloom cheer, Road glance-back, finale line, nap → yawn → awake, each line bubble, 16 px badge, Reduce Motion fade; no console errors. Brody tried it on the test link (re-ran /ticket-work).
+- 2026-11-03 20:00 · claude · status: QA → In Review
