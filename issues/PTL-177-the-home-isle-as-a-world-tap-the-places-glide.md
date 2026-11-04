@@ -126,3 +126,4 @@ Blocked by PTL-176 (Petal flies ahead; notebook nap).
 - 2026-11-03 19:17 · claude · plan written
 - 2026-11-03 19:17 · claude · blocked_by: +PTL-176
 - 2026-11-03 19:17 · claude · status: Backlog → Awaiting Approval
+- 2026-11-03 19:17 · brody · comment: Brody (2026-11-03): 'approve both' — plan approved, incl. the World v0 artboards it names as design source.
