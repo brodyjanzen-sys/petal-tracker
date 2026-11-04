@@ -5,7 +5,7 @@ status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
-labels: [motion, audio, delight]
+labels: [motion, audio, delight, playtest]
 assignee: sound-designer
 estimate: 3
 parent: null
@@ -238,3 +238,4 @@ for each beat (native, Christmas).
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-03 22:47 · claude · plan written
 - 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
+- 2026-11-03 22:47 · claude · labels: +playtest
