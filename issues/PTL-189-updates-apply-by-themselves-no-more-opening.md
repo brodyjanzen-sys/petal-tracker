@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-177]
 branch: feat/ptl-189-updates-apply-themselves
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-11-04
 ---
 
 ## User story
@@ -254,3 +254,4 @@ None. There's no new art.
 - 2026-11-03 22:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-03 23:51 · claude · branch: none → feat/ptl-189-updates-apply-themselves
 - 2026-11-03 23:51 · claude · comment: M1 round 2: build started (worktree builder, branch feat/ptl-189-updates-apply-themselves off staging c82fccb).
+- 2026-11-04 08:19 · claude · comment: Implemented on feat/ptl-189-updates-apply-themselves (5112bf4…7978acd): the new version downloads fully, waits, and takes over at a quiet moment (never on a board, a glide, a sheet, a close-up or a bubble); the sky wash + 1 s music fade; resume puts her back exactly; 'Something new arrived!' once; no loops (first install never reloads, one reload per page, one switch per 10 min, 4 s fail-safe); fixes: each version serves only its own copy, the version follows every file. Web 204/204; update-check harness 19/19 in Chromium and WebKit. /code-review (high, once): 8 findings (2 HIGH: taps through the wash while the switch is committed; a hide-time switch on a suspended iPhone page) — being fixed now; full text in scratchpad review-PTL-189.md.
