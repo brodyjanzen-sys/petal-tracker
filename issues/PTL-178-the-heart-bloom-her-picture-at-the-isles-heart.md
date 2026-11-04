@@ -1,7 +1,7 @@
 ---
 id: PTL-178
 title: "The Heart Bloom: her picture at the Isle's heart"
-status: Backlog
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -237,3 +237,4 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 21:57 · art-director · comment: v0 mockups: Claude Design 'Petal — World' https://claude.ai/artifact/TfM8mXc4vpcJTfiFqgdoxY (handoff design/handoffs/2026-11-02-petal-world-v0/, exploration — not yet approved).
 - 2026-11-03 23:40 · claude · plan written
+- 2026-11-03 23:40 · claude · status: Backlog → Awaiting Approval
