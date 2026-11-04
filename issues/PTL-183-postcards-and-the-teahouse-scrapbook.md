@@ -221,3 +221,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-03 22:47 · claude · status: Backlog → Awaiting Approval
 - 2026-11-03 22:47 · claude · labels: +playtest
 - 2026-11-03 22:47 · claude · blocked_by: +PTL-177
+- 2026-11-03 22:49 · brody · comment: Brody (2026-11-03): 'approve all four' — plan approved in chat.
