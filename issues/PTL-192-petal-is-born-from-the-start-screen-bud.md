@@ -1,7 +1,7 @@
 ---
 id: PTL-192
 title: "Petal is born from the start-screen bud"
-status: Ready to Merge
+status: Done
 priority: low
 project: web
 milestone: M1 First Bloom
@@ -202,3 +202,4 @@ also touches `main.ts`/`styles.css` but in different places, and this ticket onl
   Vibe check: girly · fun — a flower-spirit hatching from the bud and blushing at her; ~3 s, once, Reduce Motion fades only.
 - 2026-11-03 23:49 · claude · status: In Review → Ready to Merge
 - 2026-11-03 23:50 · claude · comment: merged to staging as c82fccb (Brody's 'happy', M1 round 2). playtest: Brody felt it on his phone via the test link (standing in); Player One sees it once at the next release.
+- 2026-11-03 23:50 · claude · status: Ready to Merge → Done
