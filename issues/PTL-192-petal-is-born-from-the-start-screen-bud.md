@@ -21,9 +21,10 @@ As Player One, I want to see Petal being born the first time I touch the bud, so
 
 ## Acceptance criteria
 
-- [ ] world-bible §2 "Origin (shown, not told)": the start screen's closed bud opens on her first "touch to bloom" and Petal flies out of it to its place (the hint button / the Isle)
-- [ ] Only the very first time (and on "Begin again" from the tutorial); every later launch stays as it is
-- [ ] Reduce Motion: Petal fades in where the bud was, then at its place
+- [x] world-bible §2 "Origin (shown, not told)": the start screen's closed bud opens on her first "touch to bloom" and Petal flies out of it to its place (the hint button / the Isle)
+- [x] Only the very first time (and on "Begin again" from the tutorial); every later launch stays as it is
+- [x] Reduce Motion: Petal fades in where the bud was, then at its place
+- [x] A save from before births (her phone) sees it once, on the first open after the update — Petal lands on its Isle stone and says "Hi, I'm Petal." (Brody's decision)
 
 ## QA test points
 
