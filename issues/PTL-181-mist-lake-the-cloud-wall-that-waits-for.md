@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-180]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-05
 ---
 
 ## User story
@@ -44,3 +44,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 22:17 · claude · title: "Mist Lake + the cloud wall that waits for Christmas" → "Mist Lake: the third isle"
 - 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): no cloud wall — 'open it all'. The whole Road is available in the web app; drop the Christmas cloud-wall scope.
+- 2026-11-05 07:52 · claude · comment: Acceptance updated (Brody, 2026-11-04): Mist Lake's finale has no illusion (the 'Mirror' that reflects a different isle is out); see the world bible's new Mist Lake finale.
