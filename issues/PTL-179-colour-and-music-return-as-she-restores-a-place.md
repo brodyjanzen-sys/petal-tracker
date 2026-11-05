@@ -1,7 +1,7 @@
 ---
 id: PTL-179
 title: "Colour & music return as she restores a place"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -252,3 +252,4 @@ for each beat (native, Christmas).
 - 2026-11-04 22:54 · brody · comment: Brody (try-it, 2026-11-04): 'i checked preview, its approved' — the M1 round-2 batch on the test link approved (= happy: finish and merge). Open choices kept as built.
 - 2026-11-04 22:54 · claude · status: In Progress → QA
 - 2026-11-04 22:56 · claude · comment: QA gate (M1 round 3, rebased onto staging 4d43989): tracker valid · tk 13/13 · web 203/203 · typecheck · build · engine 92/92. Dawn Garden at stones 0 and 8 re-shot on the rebased build (pale → colour + magic), no page errors.
+- 2026-11-04 22:56 · claude · status: QA → In Review
