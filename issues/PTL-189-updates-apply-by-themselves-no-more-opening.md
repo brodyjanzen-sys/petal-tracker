@@ -261,3 +261,4 @@ None. There's no new art.
 - 2026-11-04 22:54 · brody · comment: Brody (try-it, 2026-11-04): 'i checked preview, its approved' — the M1 round-2 batch on the test link approved (= happy: finish and merge). Open choices kept as built.
 - 2026-11-04 23:01 · claude · status: In Progress → QA
 - 2026-11-04 23:02 · claude · plan revised
+- 2026-11-04 23:02 · claude · comment: Plan rewritten in place (as built): 'Something new arrived!' stays owed until shown and comes at her next Isle moment, instead of being let go if she has moved on (code-review finding 4).
