@@ -1,7 +1,7 @@
 ---
 id: PTL-189
 title: "Updates apply by themselves (no more opening twice)"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -267,3 +267,4 @@ None. There's no new art.
   branch-review · feat/ptl-189-updates-apply-themselves @ 22b9ea6 · no findings (21 files; no raw hex, no debug output, every word from S; the one reload is an injected, guarded dependency).
   Vibe check: chill — updates just appear, never mid-puzzle, under a soft sky wash with one line from Petal.
 - 2026-11-04 23:10 · claude · status: QA → In Review
+- 2026-11-04 23:10 · claude · status: In Review → Ready to Merge
