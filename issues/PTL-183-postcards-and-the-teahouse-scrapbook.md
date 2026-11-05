@@ -238,3 +238,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-04 23:00 · claude · comment: branch-review · feat/ptl-183-postcards-scrapbook @ d6b178d · no findings (20 files; no raw hex, no debug output; store.ts changes are additive — a sanitized + back-filled scrapbook, merge keeps every card from both copies; existing save fields untouched).
   Vibe check: girly · fun — a stamped postcard and a keepsake per place, a washi-tape scrapbook; no counts, slots or outlines (no checklist, no FOMO).
 - 2026-11-04 23:00 · claude · status: In Review → Ready to Merge
+- 2026-11-04 23:01 · claude · comment: merged to staging as 9e701ef (Brody's approval, M1 round 3). playtest: Brody felt it on the test link (standing in); Player One sees it at the next release.
