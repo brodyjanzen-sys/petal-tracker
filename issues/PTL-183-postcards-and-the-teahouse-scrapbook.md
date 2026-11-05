@@ -1,7 +1,7 @@
 ---
 id: PTL-183
 title: "Postcards & the Teahouse scrapbook"
-status: Ready for Development
+status: In Progress
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -228,3 +228,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-04 12:57 · claude · comment: Implemented on feat/ptl-183-postcards-scrapbook (…d72ee34): a scrapbook part of her save (one postcard per place — id, date, stamp, seen; pure logic in keepsakes.ts; written in the same save that moves the Journey on); back-filled heart postcards for places finished before this ships; the finale moment (card rises, stamp presses, postmark inks, slides off to the Teahouse, ~3.9 s, a tap hurries it); the Teahouse scrapbook (a peeking corner for an unseen card, one page per place, flip for Petal's line, keepsakes that wiggle and chime); six stamps + nine keepsakes in theme tokens, Moonlight versions; a How Petal works question. Web 180/180 (25 new); backup round-trip via Settings intact; merges cleanly with PTL-179 (merged tree 228/228); WebKit soak flat (DOM/listeners/animations), memory ~+1.6 MB per open then plateaus. Deviations: stamp on the picture side (visible press), finale ~3.9 s (Petal's line gets 0.5 s), a flip fallback for WebKit's backface quirk, soak variant kept in scratch. /code-review running.
 - 2026-11-04 13:01 · claude · comment: /code-review (high, once): 10 findings, no crash/data-loss (focus lost on page turn; a close-animation race; the moon stamp ignoring the Sky setting; a hue-rotate filter on animated postcards; duplicates/cleanups). All being fixed on the branch now; full text in scratchpad review-PTL-183.md.
 - 2026-11-04 17:31 · claude · comment: Code-review fixes (9f9edef): all 10 fixed — focus stays in the book across page turns (keyboard + VoiceOver); a pure bookLife() makes a closing book count as still there (back/Escape taken by the book; a close-up close finishes it first; it only un-inerts what it inerted); the moon stamp follows the sky she sees (skyFor/skyNow passed in, keepsakes stays pure); VoiceOver names the stamp, back-filled cards read 'with love'; no filters on animated cards (per-place tint classes from theme tokens; Isle art's brightness() faces → color-mix); ROAD_PLACES is the one Road order (index-by-index test); one esc/wait/play in dom.ts; Moonlight tokens from theme tokens; the page's postcard is a div role=button. Web 186/186 (keepsakes 31). Merges cleanly with PTL-179 (merged tree 234/234). Open design call for Brody: the Moonlight *theme* alone doesn't force the moon stamp (only the moonlit sky does), so she keeps all six stamps if she lives in Moonlight.
+- 2026-11-04 17:31 · claude · status: Ready for Development → In Progress
