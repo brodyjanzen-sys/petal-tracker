@@ -21,7 +21,7 @@ As Player One, I want Mist Lake to feel like a quiet, magical pause — my notes
 
 ## Acceptance criteria
 
-- [ ] Mist Lake isle per world-bible §3.3: the hush (track thins to pad + chimes), her notes echo back a beat later, 9 restore beats, the Mirror impossible moment, keepsake
+- [ ] Mist Lake isle per world-bible §3.3: the hush (track thins to pad + chimes), her notes echo back a beat later, 9 restore beats, its finale moment (no illusions — the world bible's new Mist Lake finale), keepsake
 - [ ] After the finale, the Road ends at a soft wall of clouds tied with a ribbon (no text, no date); Journey shows the restored places to revisit; Today's Bloom and Quiet Play stay unlimited
 - [ ] The pearly egg in the reeds appears only in the native app (Christmas) — not on the web
 - [ ] Brody approves the web Road ending at chapter 3 (world-bible "Decisions" #2)

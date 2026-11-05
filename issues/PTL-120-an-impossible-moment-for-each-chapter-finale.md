@@ -1,6 +1,6 @@
 ---
 id: PTL-120
-title: "An impossible moment for each chapter finale"
+title: "A finale moment for each chapter (music made visible, no illusions)"
 status: Backlog
 priority: medium
 project: world
@@ -17,11 +17,11 @@ updated: 2026-11-02
 
 ## User story
 
-As Player One, I want each finished chapter to end with a breathtaking 'that can't be possible' moment.
+As Player One, I want each finished chapter to end with a breathtaking moment of its own — the place's song made visible — so finishing a place feels magical.
 
 ## Acceptance criteria
 
-- [ ] Geometry rotation/unfold per finale (chapters 1–3)
+- [ ] Each place's finale moment per world-bible §3 (e.g. Petal Steps' Chime Tree): magic from music, petals, light and Petal the guide — never impossible-geometry illusions (no rotating/unfolding architecture, Penrose stairs or perspective tricks; Brody, 2026-11-04)
 - [ ] Synced to the motif
 - [ ] Reduce Motion fallback
 
