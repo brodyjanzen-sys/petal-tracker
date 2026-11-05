@@ -262,3 +262,6 @@ None. There's no new art.
 - 2026-11-04 23:01 · claude · status: In Progress → QA
 - 2026-11-04 23:02 · claude · plan revised
 - 2026-11-04 23:02 · claude · comment: Plan rewritten in place (as built): 'Something new arrived!' stays owed until shown and comes at her next Isle moment, instead of being let go if she has moved on (code-review finding 4).
+- 2026-11-04 23:10 · claude · comment: QA gate (M1 round 3; staging merged into the branch once — 22b9ea6 — so the sound-code overlap with PTL-179 resolved against final code; two small clashes: main.ts imports, App health labels): tracker valid · tk 13/13 · web 310/310 · typecheck · build · engine 92/92 · update check 31/31 (Chromium) on this tip.
+  branch-review · feat/ptl-189-updates-apply-themselves @ 22b9ea6 · no findings (21 files; no raw hex, no debug output, every word from S; the one reload is an injected, guarded dependency).
+  Vibe check: chill — updates just appear, never mid-puzzle, under a soft sky wash with one line from Petal.
