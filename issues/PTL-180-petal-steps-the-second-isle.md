@@ -1,7 +1,7 @@
 ---
 id: PTL-180
 title: "Petal Steps: the second isle"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -395,3 +395,4 @@ squash-merged back into `staging`. PTL-195 branches from `staging` after this on
 - 2026-11-04 22:44 · claude · labels: +playtest
 - 2026-11-04 22:44 · claude · status: Backlog → Awaiting Approval
 - 2026-11-04 22:44 · brody · comment: Brody (2026-11-04): 'approve 180 and split it' — plan approved in chat with the recommended answers (split into PTL-180 the place + PTL-195 the arrival & Endless Stair, released together; a Claude Design pass first; Lavender Rain switch once only from the default track; the arrival stays pale; distant isle visible from home; Dawn Garden's impossible moment → PTL-196; the night secret stays native).
+- 2026-11-04 22:44 · brody · status: Awaiting Approval → Ready for Development
