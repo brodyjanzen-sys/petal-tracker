@@ -17,7 +17,7 @@ updated: 2026-11-04
 
 ## User story
 
-As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and wake it up — blossoms, lanterns, doves and a staircase that loops into itself.
+As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and wake it up — blossoms, lanterns, doves and a great sakura that sings — the Chime Tree.
 
 ## Acceptance criteria
 
@@ -25,7 +25,7 @@ As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and 
 - [ ] The crossing from Dawn Garden through the Gate on every visit (under ~1.5 s; Reduce Motion cross-fade); Dawn Garden's drawing unchanged
 - [ ] Postcard on finale (with PTL-183's scrapbook); after the finale she stays on the restored Petal Steps with the Road running on into the mist
 - [ ] Petal Steps seen in the distance from the Home Isle, waking with her (not tappable until PTL-182)
-- [ ] Split (Brody, 2026-11-04): the arrival vignette and the Endless Stair are PTL-195; both reach her in one release
+- [ ] Split (Brody, 2026-11-04): the arrival vignette and the Chime Tree's finale are PTL-195; both reach her in one release
 
 ## QA test points
 
@@ -37,13 +37,13 @@ As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and 
 ### Approach
 Today every chapter after Dawn Garden borrows the Home Isle's path with its colours shifted. With
 this ticket, Chapter 2 becomes a real place: **Petal Steps**, a cliff of blossom terraces with stone
-lanterns, a stream, wind chimes and a staircase that loops into itself. She crosses from Dawn Garden
+lanterns, a stream, wind chimes and a great sakura hung with chimes — the Chime Tree. She crosses from Dawn Garden
 through the Gate and the mist parts. She finds the place pale and quiet, then wakes it one stone at
-a time to Lavender Rain, soft rain on leaves and wind chimes, until the Endless Stair at the finale.
+a time to Lavender Rain, soft rain on leaves and wind chimes, until the Chime Tree sings at the finale.
 
 **Split (Brody, 2026-11-04).** This ticket is **Petal Steps, the place** (parts 1–6 below, estimate 5).
-**PTL-195 · Arriving at Petal Steps & the Endless Stair** (parts 7–8 of the original plan, estimate 3) is
-blocked by this one. The arrival and the Endless Stair happen only once each, so she must never reach
+**PTL-195 · Arriving at Petal Steps & the Chime Tree** (parts 7–8 of the original plan, estimate 3) is
+blocked by this one. The arrival and the Chime Tree's song happen only once each, so she must never reach
 Petal Steps on a build that has the place but not its ceremony: the two reach her **together, in one release**.
 
 **1. Places become real: one Road, a world for each place.**
@@ -87,13 +87,13 @@ very first visit plays the full arrival instead (part 7).
 - Round blossom trees: a big one front-left, one on the middle terrace, and small ones at the back.
 - A stream from a spring by the high arch, running beside the stairs down to a little pool.
 - A waterfall of petals spilling off the right-hand cliff into the clouds.
-- On the top terrace, on its own plinth, **the Endless Stair**: 15 steps in four flights around a
-  square, always climbing (a Penrose stair). It's drawn by a small generator from data, so the
-  illusion stays exact.
+- On the top terrace, **the Chime Tree**: a great sakura with wind chimes hanging from its seven
+  branches — the place's centrepiece (Brody, 2026-11-04: no impossible-geometry illusions; the Endless
+  Stair is gone). Drawn from data so PTL-195 can open its branches one by one.
 
 The Road arrives at the bottom left, from Dawn Garden. Its nine stones climb the stairs, and the
-ninth waits at the foot of the Endless Stair. Plenty of sky stays open around the cliff, like a
-print. The Endless Stair is the focal point in the upper-right third, and the petal-fall leads the
+ninth waits at the foot of the Chime Tree. Plenty of sky stays open around the cliff, like a
+print. The Chime Tree is the focal point in the upper-right third, and the petal-fall leads the
 eye back down to the path.
 
 *Light:* **late morning, from the upper right.** Dawn Garden's sun is low and comes from the left.
@@ -131,7 +131,7 @@ like this place: wind chimes and doves.
 | 6 | two white doves return to the low arch | the middle terrace and the second tree | birds, *dove* flavour: a soft, low two-note coo on scale tones |
 | 7 | moss greens the terraces, and two sparrows hop in it | every terrace top and the moss | piano answers (Rhodes in Lavender Rain) |
 | 8 | the petal-rain falls **upward** for a breath: the sky's petals and the petal-fall rise for about 3 s, then settle | the upper cliff, the far trees and the high terrace | the melody: the track's motif comes back |
-| 9 | the Endless Stair | the Endless Stair and its plinth, then the last mist lifts → **full colour** | the full track |
+| 9 | the Chime Tree | the Chime Tree on the top terrace, then the last mist lifts → **full colour** | the full track |
 
 - **The inhabitants** are the doves (⑥) and the sparrows (⑦). They're small and simple and never
   ask for anything.
@@ -166,16 +166,16 @@ like this place: wind chimes and doves.
 
 **6. The finale and the postcard** (with PTL-183). At stone 9:
 1. The stone blooms and the path sings (as now).
-2. The Endless Stair washes into colour, the last mist lifts, and the full track comes in on the
+2. The Chime Tree washes into colour (its song is PTL-195's), the last mist lifts, and the full track comes in on the
    downbeat (PTL-179).
 3. Petal cheers and says "Oh — it's singing!".
 4. **Petal Steps' postcard** slides in, using PTL-183's moment. Its picture is the restored Petal
-   Steps from the same drawing, cropped to the Endless Stair and the blossom trees under a
+   Steps from the same drawing, cropped to the Chime Tree and the blossom trees under a
    late-morning sky. It goes in PTL-183's list of postcard pictures.
 5. Mist Lake's name appears.
 
 **New:** after the finale she stays on Petal Steps, now restored. Petal waits at the foot of the
-stair, and the golden trail runs off the top terrace into the mist, so the Road visibly continues
+Chime Tree, and the golden trail runs off the top terrace into the mist, so the Road visibly continues
 from here. Her next stone opens Mist Lake's first puzzle.
 
 Until PTL-195 lands, this finale has no climb. That's why the two release
@@ -186,7 +186,7 @@ together.
   in `secrets.md`).
 - **The once-per-place lore line** found in the world.
 - **Doves visiting the Home Isle.** That's PTL-179's "friends return" follow-up.
-- **Dawn Garden's own impossible moment** (the arch turning into a bridge). It isn't built for the
+- **Dawn Garden's arch-into-a-bridge moment** — dropped (Brody: no illusions; PTL-196 canceled). It isn't built for the
   web yet, so it becomes a new Backlog ticket.
 - **Mist Lake** (PTL-181) and **the Sky Chart** (PTL-182). This ticket builds the per-place Road
   both of them reuse, and doesn't do their work.
@@ -207,7 +207,7 @@ together.
   distant isle on the Home Isle.
 - `web/src/ui/petalSteps.ts` (new): the drawing.
   - Terraces, stairs, arches, lanterns, trees, stream, petal-fall, moss, chime, doves and sparrows.
-  - The Endless Stair generator.
+  - The Chime Tree (seven branches with their chimes, from data).
   - Every scenery shape is tagged with its beat (`data-rg`).
   - `petalStepsMini()` draws the distant isle and `petalStepsPicture()` the postcard picture.
 - `web/src/ui/home.ts`:
@@ -239,12 +239,12 @@ together.
 - `design/handoffs/2026-11-02-petal-world-v0/Arrival.dc.html` is the four-beat arrival, set at
   Petal Steps. It's the source for part 7, and approving PTL-179 already made it the reference for
   pale versus colour.
-- `Main.dc.html` (the Sky Chart) shows Petal Steps in miniature: its outline, pink stone and stair
+- `Main.dc.html` (the Sky Chart) shows Petal Steps in miniature: its outline, pink stone and blossom
   slabs. It's the source for the distant isle.
 - World-bible §3.2 gives the content.
 
-**What's missing:** Petal Steps up close (the Road view), its night look, the Endless Stair and the
-crossing. The handoff README lists the impossible moments under "Not made yet".
+**What's missing:** Petal Steps up close (the Road view), its night look, the Chime Tree and the
+crossing. The handoff README listed the places' finale moments under "Not made yet".
 
 **Recommendation: a Claude Design pass first, done by me (art director) while PTL-179 and PTL-183
 are being built.** This ticket has to wait for them anyway, so the pass costs no calendar time.
@@ -252,7 +252,7 @@ are being built.** This ticket has to wait for them anyway, so the pass costs no
 Artboards:
 - **(a)** the Road view at beats 0, 5 and 9 at dawn;
 - **(b)** beats 0 and 9 in Moonlight;
-- **(c)** the Endless Stair in four frames;
+- **(c)** the Chime Tree in four frames (PTL-195's finale);
 - **(d)** the Home Isle with Petal Steps in the distance, pale and restored;
 - **(e)** the postcard crop.
 
@@ -260,7 +260,7 @@ The prompt goes in `design/prompts/09-petal-steps.md`, built on the World v0 can
 Design System. The handoff goes in `design/handoffs/<date>-petal-steps/`. Brody looks at it once
 and approves it. That bundle, plus Arrival and Main, becomes the design source.
 
-Why: this is the biggest new piece of art since the Isle, a Penrose stair is fiddly to get right,
+Why: this is the biggest new piece of art since the Isle, the Chime Tree is the place's centrepiece,
 and changing a mockup is cheaper than rounds of code at the try-it stop. The fallback, if Brody
 would rather skip it: draw in the World style from the colours above and judge it at the try-it
 stop, the way PTL-177 and PTL-183 did.
@@ -288,8 +288,6 @@ stop, the way PTL-177 and PTL-183 did.
   - His Android is fine; an iPhone too if he can borrow one.
 - **Player One feels both tickets after "release"** (`playtest` label). Her link only changes on
   "release", with both tickets together.
-  PTL-180, labels `design, motion, delight, playtest`), along with a Backlog ticket for Dawn
-  Garden's impossible moment.
 
 ### Branch
 `feat/ptl-180-petal-steps`, branched from `staging` after **PTL-179 and PTL-183 are merged**, and
@@ -311,10 +309,10 @@ squash-merged back into `staging`. PTL-195 branches from `staging` after this on
     - there's no raw hex in `petalSteps.ts`;
     - the stones and Petal are never tagged.
   - **Road data:** there are 9 stones, all inside the outline, spaced so their 44 pt tap areas never
-    overlap, and stone 9 sits at the Endless Stair's foot. The mist clearings are inside the
+    overlap, and stone 9 sits at the Chime Tree's foot. The mist clearings are inside the
     outline.
-  - **The Endless Stair drawing:** 15 steps in four flights, each step with a top and two shaded
-    sides.
+  - **The Chime Tree drawing:** seven branches, each with its chime, all on the top terrace; nothing
+    moves until PTL-195's finale.
   - **Dawn Garden unchanged:** the Home Isle's drawing is identical to before the refactor.
   - **Budget:** Petal Steps uses no more shapes, and no more animated shapes at beat 9, than the
     Home Isle.
@@ -337,9 +335,7 @@ squash-merged back into `staging`. PTL-195 branches from `staging` after this on
   - The Home Isle with the distant isle at (1, 0), (1, 5) and Chapter 3 (in code: 2), at dawn and
     at night.
   - Petal Steps' postcard in the finale and on its scrapbook page.
-  - The end of the finale: Petal at the stair's foot and Mist Lake named.
-    Motion; the Endless Stair at the foot, mid-climb, back at the start laughing, and with the
-    landing open; the stair with Reduce Motion.
+  - The end of the finale: Petal at the Chime Tree's foot and Mist Lake named.
   - **WebKit** (Playwright) at beats 0 and 9, to prove the pale colours render in Safari's engine.
   - No console errors.
 - **Listen check:** beats 0–9 at Petal Steps, in Lavender Rain and in Dawn Garden's track. I check
@@ -353,19 +349,18 @@ squash-merged back into `staging`. PTL-195 branches from `staging` after this on
     under about 30.
     where it started, and live sounds stay bounded.
 - **Playtest** (`playtest` label): Brody on the test link, then Player One after the release. "Did
-  it feel like arriving somewhere new? Did the stair make you smile?"
+  it feel like arriving somewhere new? Did the Chime Tree make you smile?"
 
 ### Vibe check
 - **Girly:** sakura blossom, white doves, pink arches, wind chimes, a pressed blossom bookmark.
 - **Chill:** soft rain on leaves under lo-fi Lavender Rain, with petals always drifting.
 - **Relaxing:** slow colour washes, a crossing of about a second and a half, and every voice fading
   in on the bar. Nothing loud.
-- **Fun:** a whole new place to wake. Petal-rain falls upward. A staircase loops into itself, sounds
-  endless, and Petal laughs about it.
+- **Fun:** a whole new place to wake. Petal-rain falls upward. The Chime Tree on the top terrace, waiting to sing.
 - **Calm risks and how they're handled:**
   - **Travel could feel slow.** The crossing stays under about 1.5 s, the road button is still the
     direct route, and Reduce Motion cross-fades.
-  - **The finale ceremony gets long.** The stair, the postcard and the next name add up to about
+  - **The finale ceremony gets long.** The Chime Tree, the postcard and the next name add up to about
     15 s, once every few days, and a tap always moves things along.
   - **Pale has to feel dreamy, not grey.** It uses PTL-179's pearl-pale treatment, and her stones
     and Petal are always in colour.
@@ -374,14 +369,14 @@ squash-merged back into `staging`. PTL-195 branches from `staging` after this on
   - **No new words** apart from Petal's one line, and no counts or badges.
 
 ### Decisions (Brody, 2026-11-04: "approve 180 and split it" — the recommended answers)
-- **Split:** this ticket is the place (parts 1–6, estimate 5); **PTL-195** is the arrival and the Endless Stair
+- **Split:** this ticket is the place (parts 1–6, estimate 5); **PTL-195** is the arrival and the Chime Tree
   (parts 7–8, estimate 3, blocked by this one). They reach her **together, in one release**.
 - **Design source:** an art-director **Claude Design pass first** (the Road view at beats 0/5/9, Moonlight,
-  the Endless Stair in four frames, the distant isle, the postcard crop); Brody approves it with one look
+  the Chime Tree in four frames, the distant isle, the postcard crop); Brody approves it with one look
   before building. Mockups stay off her phone.
 - **The Home Isle's title** stays "Dawn Garden"; the Road shows the place she's travelling.
 - **Petal Steps in the distance from home:** yes, waking with her; not tappable until the Sky Chart (PTL-182).
-- **Dawn Garden's own impossible moment:** a separate Backlog ticket (**PTL-196**).
+- **Dawn Garden's arch-into-a-bridge moment:** dropped with the other illusions (PTL-196 canceled, Brody 2026-11-04).
 - **Petal Steps' night secret** stays native, for Christmas (by key only).
 - Labels: `playtest`.
 
