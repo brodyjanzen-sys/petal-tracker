@@ -20,17 +20,15 @@ updated: 2026-11-02
 As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and wake it up — blossoms, lanterns, doves and a staircase that loops into itself.
 
 ## Acceptance criteria
-
-- [ ] Petal Steps isle per world-bible §3.2: look, palette, Lavender Rain + ambience, 9 restore beats, inhabitants, keepsake
-- [ ] Arrival vignette (4 beats) and the Endless Stair impossible moment at the finale
-- [ ] Postcard on finale (with the scrapbook ticket)
+- [ ] Petal Steps isle per world-bible §3.2: look, palette, Lavender Rain + ambience, 9 restore beats (PTL-179's beats file), inhabitants, keepsake
+- [ ] The crossing from Dawn Garden through the Gate on every visit (under ~1.5 s; Reduce Motion cross-fade); Dawn Garden's drawing unchanged
+- [ ] Postcard on finale (with PTL-183's scrapbook); after the finale she stays on the restored Petal Steps with the Road running on into the mist
+- [ ] Petal Steps seen in the distance from the Home Isle, waking with her (not tappable until PTL-182)
+- [ ] Split (Brody, 2026-11-04): the arrival vignette and the Endless Stair are PTL-195; both reach her in one release
 
 ## QA test points
-
-- Screenshots: arrival frames, beats 0/5/9, the impossible moment; no console errors.
+- Screenshots: beats 0/5/9 (dawn + Moonlight), the crossing there and back, the distant isle from home, the finale postcard; WebKit beats 0/9; no console errors.
 - Vibe: girly · fun
-
-_Plan via /ticket-plan._
 
 ## Plan
 
