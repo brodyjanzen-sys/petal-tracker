@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-05
 ---
 
 ## User story
@@ -38,3 +38,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-04 22:43 · claude · created in Backlog
+- 2026-11-05 07:52 · brody · comment: Canceled — Brody (2026-11-04): 'no illusions/endless stairs like that' — Monument Valley is a mood and music reference only; an arch that rotates into a bridge is exactly the kind of illusion to avoid. Dawn Garden's finale moment is rewritten in the world bible without illusions.
