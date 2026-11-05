@@ -1,7 +1,7 @@
 ---
 id: PTL-189
 title: "Updates apply by themselves (no more opening twice)"
-status: Ready to Merge
+status: Done
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -269,3 +269,4 @@ None. There's no new art.
 - 2026-11-04 23:10 · claude · status: QA → In Review
 - 2026-11-04 23:10 · claude · status: In Review → Ready to Merge
 - 2026-11-04 23:10 · claude · comment: merged to staging as 775f70a (Brody's approval, M1 round 3). Release note: the release that carries this still arrives the old way once; after that updates apply themselves. playtest: Brody stands in via the test link; the real test is her iPhone at the release after next.
+- 2026-11-04 23:10 · claude · status: Ready to Merge → Done
