@@ -234,3 +234,5 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-04 22:57 · claude · status: In Progress → QA
 - 2026-11-04 23:00 · claude · comment: QA gate (M1 round 3, rebased onto staging 8a6b8b8 = PTL-179 merged; import clash in home.ts resolved): tracker valid · tk 13/13 · web 234/234 · typecheck · build · engine 92/92. Re-shot on the rebased build: the Dawn Garden finale postcard → Petal Steps named; the Teahouse; the scrapbook opening on the dated card (star stamp, postmark) + seed pouch — no console errors.
 - 2026-11-04 23:00 · claude · status: QA → In Review
+- 2026-11-04 23:00 · claude · comment: branch-review · feat/ptl-183-postcards-scrapbook @ d6b178d · no findings (20 files; no raw hex, no debug output; store.ts changes are additive — a sanitized + back-filled scrapbook, merge keeps every card from both copies; existing save fields untouched).
+  Vibe check: girly · fun — a stamped postcard and a keepsake per place, a washi-tape scrapbook; no counts, slots or outlines (no checklist, no FOMO).
