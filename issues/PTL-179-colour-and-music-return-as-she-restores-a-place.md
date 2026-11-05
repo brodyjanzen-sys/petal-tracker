@@ -253,3 +253,5 @@ for each beat (native, Christmas).
 - 2026-11-04 22:54 · claude · status: In Progress → QA
 - 2026-11-04 22:56 · claude · comment: QA gate (M1 round 3, rebased onto staging 4d43989): tracker valid · tk 13/13 · web 203/203 · typecheck · build · engine 92/92. Dawn Garden at stones 0 and 8 re-shot on the rebased build (pale → colour + magic), no page errors.
 - 2026-11-04 22:56 · claude · status: QA → In Review
+- 2026-11-04 22:57 · claude · comment: branch-review · feat/ptl-179-colour-music-return @ 2bf3581 · no findings (diff 19 files: no raw hex outside token blocks, no debug output, Reduce Motion paths present, no hard-coded copy; worldBeat QA hook is preview-only and the Dev · Isle row is ?dev-only — neither touches her save).
+  Vibe check: relaxing · fun — magic coming back as pale pearl warming into colour, one voice at a time; nothing loud (beat 9 ≈ today's level).
