@@ -252,3 +252,5 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
 - 2026-11-04 23:10 · claude · status: In Progress → QA
 - 2026-11-04 23:13 · claude · comment: QA gate (M1 round 3; staging merged into the branch — eebcec9, clean): tracker valid · tk 13/13 · web 339/339 (×3) · typecheck · build (byte-identical bundle to the round-2 test-link batch Brody approved) · engine 92/92. Re-shot on the merged build: the Isle at Bloom 1 / 12 (dawn) / 20 (Moonlight glow), the 11→12 moment — no console errors.
 - 2026-11-04 23:13 · claude · status: QA → In Review
+- 2026-11-04 23:13 · claude · comment: branch-review · feat/ptl-178-heart-bloom @ eebcec9 · no findings (17 files; no raw hex, no debug output; the only petals write is devBloom → devBloomSave(), which returns null unless dev === true, so her petals can't go down; giftsSeen only rises).
+  Vibe check: girly · fun — her picture in a flower that grows with her, butterflies at 12, a night glow at 20; the moment is ~2 s and a tap skips it.
