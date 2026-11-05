@@ -1,7 +1,7 @@
 ---
 id: PTL-178
 title: "The Heart Bloom: her picture at the Isle's heart"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -255,3 +255,4 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
 - 2026-11-04 23:13 · claude · status: QA → In Review
 - 2026-11-04 23:13 · claude · comment: branch-review · feat/ptl-178-heart-bloom @ eebcec9 · no findings (17 files; no raw hex, no debug output; the only petals write is devBloom → devBloomSave(), which returns null unless dev === true, so her petals can't go down; giftsSeen only rises).
   Vibe check: girly · fun — her picture in a flower that grows with her, butterflies at 12, a night glow at 20; the moment is ~2 s and a tap skips it.
+- 2026-11-04 23:13 · claude · status: In Review → Ready to Merge
