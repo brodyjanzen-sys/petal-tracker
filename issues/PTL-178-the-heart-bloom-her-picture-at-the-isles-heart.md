@@ -1,7 +1,7 @@
 ---
 id: PTL-178
 title: "The Heart Bloom: her picture at the Isle's heart"
-status: Ready to Merge
+status: Done
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -257,3 +257,4 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
   Vibe check: girly · fun — her picture in a flower that grows with her, butterflies at 12, a night glow at 20; the moment is ~2 s and a tap skips it.
 - 2026-11-04 23:13 · claude · status: In Review → Ready to Merge
 - 2026-11-04 23:13 · claude · comment: merged to staging as 7ab3806 (Brody's approval, M1 round 3). playtest: Brody felt it on the test link (standing in); Player One sees it at the next release.
+- 2026-11-04 23:13 · claude · status: Ready to Merge → Done
