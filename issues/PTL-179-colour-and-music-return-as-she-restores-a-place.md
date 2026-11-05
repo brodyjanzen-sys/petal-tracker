@@ -21,10 +21,10 @@ As Player One, I want each place to start pale and hushed and come back to colou
 
 ## Acceptance criteria
 
-- [ ] A place starts at ~25% saturation with only its ambience bed; each restore beat returns hue to one region and adds one voice to the soundscape (world-bible §3, §5)
-- [ ] The finale is full colour and the full signature track; restored places stay restored forever
-- [ ] Implemented for Dawn Garden first, data-driven for the next places
-- [ ] Performance: colour changes via CSS variables/filters on groups, not per-frame filters
+- [x] A place starts at ~25% saturation with its ambience bed and a very soft pad (Brody's decision); each restore beat returns hue to one region and adds one voice to the soundscape (world-bible §3, §5)
+- [x] The finale is full colour and the full signature track; restored places stay restored forever
+- [x] Implemented for Dawn Garden first, data-driven for the next places
+- [x] Performance: colour changes via CSS variables/filters on groups, not per-frame filters
 
 ## QA test points
 
