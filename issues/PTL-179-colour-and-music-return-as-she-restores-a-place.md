@@ -1,7 +1,7 @@
 ---
 id: PTL-179
 title: "Colour & music return as she restores a place"
-status: Ready to Merge
+status: Done
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -257,3 +257,4 @@ for each beat (native, Christmas).
   Vibe check: relaxing · fun — magic coming back as pale pearl warming into colour, one voice at a time; nothing loud (beat 9 ≈ today's level).
 - 2026-11-04 22:57 · claude · status: In Review → Ready to Merge
 - 2026-11-04 22:57 · claude · comment: merged to staging as 8a6b8b8 (Brody's approval, M1 round 3). playtest: Brody felt it on the test link (standing in); Player One hears it at the next release.
+- 2026-11-04 22:57 · claude · status: Ready to Merge → Done
