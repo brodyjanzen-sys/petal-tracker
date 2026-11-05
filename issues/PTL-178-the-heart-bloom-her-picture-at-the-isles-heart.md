@@ -1,7 +1,7 @@
 ---
 id: PTL-178
 title: "The Heart Bloom: her picture at the Isle's heart"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -251,3 +251,4 @@ butterfly · the native Heart Bloom (SwiftUI Canvas) for Christmas.
 - 2026-11-04 22:54 · brody · comment: Brody (try-it, 2026-11-04): 'i checked preview, its approved' — the M1 round-2 batch on the test link approved (= happy: finish and merge). Open choices kept as built.
 - 2026-11-04 23:10 · claude · status: In Progress → QA
 - 2026-11-04 23:13 · claude · comment: QA gate (M1 round 3; staging merged into the branch — eebcec9, clean): tracker valid · tk 13/13 · web 339/339 (×3) · typecheck · build (byte-identical bundle to the round-2 test-link batch Brody approved) · engine 92/92. Re-shot on the merged build: the Isle at Bloom 1 / 12 (dawn) / 20 (Moonlight glow), the 11→12 moment — no console errors.
+- 2026-11-04 23:13 · claude · status: QA → In Review
