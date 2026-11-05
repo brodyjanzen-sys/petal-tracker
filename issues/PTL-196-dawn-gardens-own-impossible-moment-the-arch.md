@@ -1,7 +1,7 @@
 ---
 id: PTL-196
 title: "Dawn Garden's own impossible moment: the arch turns into a bridge"
-status: Backlog
+status: Canceled
 priority: low
 project: world
 milestone: null
@@ -39,3 +39,4 @@ _No plan yet._
 
 - 2026-11-04 22:43 · claude · created in Backlog
 - 2026-11-05 07:52 · brody · comment: Canceled — Brody (2026-11-04): 'no illusions/endless stairs like that' — Monument Valley is a mood and music reference only; an arch that rotates into a bridge is exactly the kind of illusion to avoid. Dawn Garden's finale moment is rewritten in the world bible without illusions.
+- 2026-11-05 07:52 · brody · status: Backlog → Canceled
