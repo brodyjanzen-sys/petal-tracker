@@ -1,7 +1,7 @@
 ---
 id: PTL-195
 title: "Arriving at Petal Steps & the Endless Stair"
-status: Backlog
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -177,3 +177,4 @@ back into `staging`.
 
 - 2026-11-04 22:43 · claude · created in Backlog
 - 2026-11-04 22:44 · claude · plan written
+- 2026-11-04 22:44 · claude · status: Backlog → Awaiting Approval
