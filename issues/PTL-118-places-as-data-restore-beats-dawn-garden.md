@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-116]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-05
 ---
 
 ## User story
@@ -39,3 +39,4 @@ _Plan via /ticket-plan._
 
 - 2026-11-02 19:52 · claude · created in Backlog
 - 2026-11-02 21:48 · game-designer · comment: World bible §3.1 defines Dawn Garden's 9 restore beats, impossible moment (arch turns; its shadow unrolls a bridge), inhabitants, secret hook, keepsake.
+- 2026-11-05 07:52 · claude · comment: Note (Brody, 2026-11-04): no Monument Valley illusions — the world bible's 'impossible moments' are now 'finale moments' (music made visible, no impossible geometry); Petal Steps' Endless Stair became the Chime Tree; Dawn Garden's arch-into-bridge is dropped.
