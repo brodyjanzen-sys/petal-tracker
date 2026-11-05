@@ -1,6 +1,6 @@
 ---
 id: PTL-195
-title: "Arriving at Petal Steps & the Endless Stair"
+title: "Arriving at Petal Steps & the Chime Tree"
 status: Ready for Development
 priority: high
 project: web
@@ -17,17 +17,17 @@ updated: 2026-11-04
 
 ## User story
 
-As Player One, I want arriving at Petal Steps to feel like a moment — the Road gliding on, the mist parting, Petal's "Oh — listen…" — and its finale to end on the Endless Stair, a staircase that loops into itself, so a new place feels magical.
+As Player One, I want arriving at Petal Steps to feel like a moment — the Road gliding on, the mist parting, Petal's "Oh — listen…" — and its finale to end with the Chime Tree singing — a great sakura whose branches open one by one, each ringing a note of the place's melody — so a new place feels magical.
 
 ## Acceptance criteria
 
 - [ ] The arrival vignette in four beats (Arrival.dc.html): the Road glides on, the mist parts, Petal's one line and the name, her stone glows — once per place, never for a place she has passed
-- [ ] The Endless Stair, Petal Steps' impossible moment at its finale: Petal climbs 15 steps round four flights to a climb that sounds endless and loops to its first note, laughs, and a hidden landing slides out
+- [ ] The Chime Tree sings, Petal Steps' finale moment: its branches open one by one, each wind chime ringing a note of the place's melody (in key, resolving on the tonic); Petal's loop of joy; the petals lift and drift down the Road toward Mist Lake — no impossible-geometry illusions (Brody, 2026-11-04)
 - [ ] Reduce Motion paths for both; it reaches her together with PTL-180 (one release)
 
 ## QA test points
 
-- Screenshots: arrival frames 1–4 (dawn + Moonlight), the stair at the foot / mid-climb / laughing / landing open; Reduce Motion; no console errors.
+- Screenshots: arrival frames 1–4 (dawn + Moonlight), the Chime Tree in colour / branches opening / full bloom with Petal's loop / petals drifting down the Road; Reduce Motion; no console errors.
 - Vibe: girly · fun — wonder
 
 Split from PTL-180 (Brody, 2026-11-04: "approve 180 and split it").
@@ -37,7 +37,7 @@ Split from PTL-180 (Brody, 2026-11-04: "approve 180 and split it").
 ### Approach
 **Split from PTL-180 (Brody, 2026-11-04).** PTL-180 builds Petal Steps itself — the place, its nine beats,
 the crossing from Dawn Garden and its finale postcard. This ticket adds the two moments that happen only
-once: **the arrival** the first time she reaches Petal Steps, and **the Endless Stair** at its finale. It
+once: **the arrival** the first time she reaches Petal Steps, and **the Chime Tree** singing at its finale. It
 branches after PTL-180 merges and the two reach her **together, in one release**.
 
 **7. The arrival, in four beats** (*the second ticket, if split*). It comes from the Arrival
@@ -71,63 +71,54 @@ and nothing moves. The road layer is built for the arrival and removed afterward
   she's seen. It merges to the highest and is kept in her backup. A place she has already passed
   never gets an arrival.
 
-**8. The Endless Stair, Petal Steps' impossible moment** (*the second ticket, if split*). This
-happens at the finale, after the stair washes into colour and before "Oh — it's singing!":
-1. The camera eases in on the top terrace.
-2. **Petal hops up the stair** one step at a time, all the way round the four flights. That's 15
-   hops on the beat, about 6 s.
-   - Each step lights softly as Petal lands on it.
-   - Each hop plays the next note up the scale, on two quiet voices an octave apart that fade into
-     each other as they climb.
-   - So the tune keeps rising and yet arrives back where it began: the stair *sounds* endless too.
-     (This is a Shepard climb. 15 steps is three times round the five-note scale, so the last note
-     is the first one again.)
-   - It's in key, on the beat, on the track's bell voice.
-3. **Petal arrives at the bottom, which is the top.** It stops, looks at her and laughs: a
-   loop-de-loop, a puff of light motes, its little rising "look!" notes, and a blush.
-4. **A hidden landing slides out** of the stair's side: three slabs with a soft spring. Then the
-   golden trail draws itself from the landing off into the mist, toward the next isle.
+**8. The Chime Tree sings — Petal Steps' finale moment** (Brody, 2026-11-04: no impossible-geometry
+illusions; Monument Valley is a mood and music reference only. The Endless Stair is gone.) At stone 9, after
+the tree washes into colour and before "Oh — it's singing!":
+1. The camera eases in on the top terrace, where the great sakura — **the Chime Tree** — stands with wind
+   chimes hanging from its branches.
+2. **The branches open one by one** (seven branches, about 5 s). Each unfurls its blossom, and its chime
+   rings one note of Petal Steps' melody: the place's motif, in key, on the beat, on the track's bell voice,
+   every note a chord tone so the phrase always resolves.
+3. **Full bloom.** The last branch completes the phrase on the tonic; Petal does its little loop of joy at
+   the tree's foot (a puff of light motes, its rising "look!" notes, a blush).
+4. **The petals lift** off the tree and drift down the Road into the mist toward Mist Lake — the way on;
+   the golden trail follows them.
 
-It takes about 9 s, and a tap moves it along. It stays cheap on an iPhone:
-- one small flight using Petal's existing movement;
-- 15 step-lights switched on in time with the notes;
-- three slabs that move once, and one line that draws itself;
-- no work every frame and no blur.
-
-About 30 light notes play over 6 s, with roughly 5 sounding at once, and each cleans itself up.
-With Reduce Motion the steps light up in turn and Petal fades from the foot to the top, with the
-same sound.
+It takes about 8 s, and a tap moves it along. It stays cheap on an iPhone: seven one-off branch blooms
+(transform/opacity on a few groups), about 7 chime notes with soft harmonies (roughly 5 sounding at once,
+each cleaning itself up), petals on the shared FX canvas; no work every frame and no blur. With Reduce
+Motion the branches cross-fade into bloom in turn, with the same chimes, and the petals fade along the Road.
 
 ### Files / areas
 - `web/src/ui/arrival.ts` (new): the four beats, the road layer (built, then removed), skipping,
   Reduce Motion.
-- `web/src/ui/moments.ts` (new): each place's impossible moment; `endlessStair()`.
-- `web/src/ui/petalSteps.ts`: the stair's 15 perches and the hidden landing.
+- `web/src/ui/moments.ts` (new): each place's finale moment; `chimeTree()`.
+- `web/src/ui/petalSteps.ts`: the Chime Tree's seven branches and chimes (drawn by PTL-180), their bloom states and Petal's perch at the tree's foot.
 - `web/src/petal.ts`: the `arrivals` memory (cleaning and merging, inside the existing Petal save)
   and the `listen` line.
-- `web/src/audio/engine.ts`: `endlessClimb()`, the Shepard climb on light voices.
+- `web/src/audio/engine.ts`: `chimePhrase()`, the place's motif on the bell voice, one chord-tone note per branch, resolving on the tonic.
 - `web/src/ui/home.ts`: when the arrival plays; Lavender Rain on arrival; the finale calling the
-  Endless Stair.
+  Chime Tree.
 - `web/src/strings.ts`: `S.petal.listen` ("Oh — listen…").
-- `web/src/main.ts` and `web/src/ui/sheets.ts`: `__petal.arrival()` and `__petal.stair()`, plus Dev
+- `web/src/main.ts` and `web/src/ui/sheets.ts`: `__petal.arrival()` and `__petal.chimeTree()`, plus Dev
   replay rows. Neither touches the save.
-- `web/src/styles.css`; `web/scripts/soak.ts` (arrival and stair replayed 10 times);
+- `web/src/styles.css`; `web/scripts/soak.ts` (arrival and the Chime Tree replayed 10 times);
   `web/test/moments.test.ts` (new); `web/test/petal.test.ts` and `web/test/audio-lifetime.test.ts`
   (extended).
 
 ### Design source
 The Claude Design pass made for PTL-180 (`design/handoffs/<date>-petal-steps/`): the Arrival
-artboard (`design/handoffs/2026-11-02-petal-world-v0/Arrival.dc.html`, refined) and the Endless Stair in four frames.
+artboard (`design/handoffs/2026-11-02-petal-world-v0/Arrival.dc.html`, refined) and the Chime Tree in four frames (Chime1–4).
 **Deviations:** arrival beat 4's tree stays pale (decided below); blurred clouds become soft gradient clouds (no blur on iPhone).
 
 ### Non-code steps
-- **Try-it** on the test link with `?dev`: use the Dev rows to replay the arrival and the Endless Stair; his
+- **Try-it** on the test link with `?dev`: use the Dev rows to replay the arrival and the Chime Tree; his
   Android is fine, an iPhone too if he can borrow one.
 - **Player One feels it after "release"** (`playtest`), together with PTL-180 — her link only changes on
   "release", with both tickets in it.
 
 ### Branch
-`feat/ptl-195-arrival-endless-stair`, branched from `staging` after **PTL-180 merges**; squash-merged
+`feat/ptl-195-arrival-chime-tree`, branched from `staging` after **PTL-180 merges**; squash-merged
 back into `staging`.
 
 ### QA
@@ -135,30 +126,26 @@ back into `staging`.
   - **`arrivals`:** the arrival plays once per place, never for a place she has passed, and merges
     to the highest. Cleaning a damaged save never breaks it.
   - **"Oh — listen…"** is 6 words or fewer.
-  - **The climb:** 15 notes, each one scale step higher than the last. Every note is a scale tone,
-    the last note is the first again, and the blended pitch never steps down.
-  - **Within limits:** the climb stays inside the voice limit and cleans itself up.
-  - **The stair's perches** form a closed loop.
+  - **The chimes:** 7 notes from the place's motif, every one a chord tone in key, the last on the tonic.
+  - **Within limits:** the chimes stay inside the voice limit and clean themselves up; the branches open in order and the bloom is reached once.
   - **The Lavender Rain switch** happens only from the default track, and only when it's unlocked.
 - **Gate:** `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`,
   engine tests.
 - **Screenshots** (Chrome at 375×812 and 430×932, each opened and compared with the handoff): arrival
-  frames 1–4 at dawn; frame 3 in Moonlight; the arrival with Reduce Motion; the Endless Stair at the foot,
-  mid-climb, back at the start laughing, and with the landing open; the stair with Reduce Motion. No
+  frames 1–4 at dawn; frame 3 in Moonlight; the arrival with Reduce Motion; the Chime Tree in colour with Petal at its foot, the branches opening, full bloom with Petal's loop, the petals drifting down the Road; the Chime Tree with Reduce Motion. No
   console errors.
-- **Listen check:** the climb sounds endless and gentle; every note in key; Lavender Rain arrives only by
+- **Listen check:** the chimes play the place's melody and resolve gently; every note in key; Lavender Rain arrives only by
   the rule above.
-- **WebKit soak** (`web/scripts/soak.ts`, iPhone 15 Pro profile): the arrival and the stair replayed 10
-  times — the page's element count comes back to where it started, and live sounds stay bounded.
+- **WebKit soak** (`web/scripts/soak.ts`, iPhone 15 Pro profile): the arrival and the Chime Tree replayed 10 times — the page's element count comes back to where it started, and live sounds stay bounded.
 - **Playtest** (`playtest` label): Brody on the test link, then Player One after the release. "Did it
-  feel like arriving somewhere new? Did the stair make you smile?"
+  feel like arriving somewhere new? Did the Chime Tree make you smile?"
 
 ### Vibe check
 - **Girly:** a pink-arched place revealed through parting mist; Petal's soft "Oh — listen…".
-- **Fun:** a staircase that loops into itself, sounds endless, and Petal laughs about it; a hidden landing.
+- **Fun:** a tree that sings its place's song as it blooms, and Petal's little loop of joy.
 - **Relaxing:** slow reveals, every sound in key and faded in; a tap always moves things along.
-- **Calm risks:** the finale gets long (stair + postcard + next name ≈ 15 s, once every few days; a tap moves it
-  on); Reduce Motion: the steps light in turn and Petal fades foot → top, same sound.
+- **Calm risks:** the finale gets long (the Chime Tree + postcard + next name ≈ 15 s, once every few days; a tap moves it
+  on); Reduce Motion: the branches cross-fade into bloom in turn, same chimes.
 
 ### Decisions (Brody, 2026-11-04: "approve 180 and split it" — the recommended answers)
 - **Lavender Rain on arrival:** switch once, only if she's still on the default track (Dawn Garden) and Lavender
@@ -170,7 +157,7 @@ back into `staging`.
   the distant isle).
 - **Two lines in a row** at Dawn Garden's finale and the arrival: skip "Oh — it's singing!" when the arrival
   follows, so "Oh — listen…" is that visit's one line.
-- Design source: the same Claude Design pass as PTL-180 (the Arrival artboard + the Endless Stair frames).
+- Design source: the same Claude Design pass as PTL-180 (the Arrival artboard + the Chime Tree frames).
 - Labels: `playtest`.
 
 ## Activity
