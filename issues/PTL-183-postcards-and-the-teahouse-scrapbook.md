@@ -21,9 +21,10 @@ As Player One, I want a postcard and a little keepsake from every place I restor
 
 ## Acceptance criteria
 
-- [ ] Each finale slides a postcard (the restored place, a stamp, the date) into the scrapbook; keepsakes per world-bible §3 (seed pouch, blossom bookmark, mist pearl…)
-- [ ] Scrapbook in the Teahouse: washi-tape pages, postcards + keepsakes, pressed flowers later
-- [ ] Included in the backup file
+- [x] Each finale slides a postcard (the restored place, a stamp, the date) into the scrapbook; keepsakes per world-bible §3 (seed pouch, blossom bookmark, mist pearl…)
+- [x] Scrapbook in the Teahouse: washi-tape pages, postcards + keepsakes, pressed flowers later
+- [x] Included in the backup file
+- [x] Places finished before this shipped get a back-filled postcard with a heart where the date would be (Brody's decision); pressed flowers stay a follow-up
 
 ## QA test points
 
