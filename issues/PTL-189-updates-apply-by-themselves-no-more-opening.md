@@ -77,7 +77,7 @@ was, now on the new version. There's nothing to tap and no message, and it never
    pause, and why the music fades out instead of cutting.
 7. **Optional cue from Petal.** At her first Isle moment after a switch, Petal says **"Something new
    arrived!"** (3 words). It follows Petal's rarity rules: only on the Isle, it is that visit's one
-   line, it's let go if she has already moved on, there's nothing at bedtime, and "You're back!"
+   line, if she has already moved on it stays owed and comes at her next Isle moment (as built: a dropped line is never lost), there's nothing at bedtime, and "You're back!"
    wins if both are due. It also explains the quiet: a touch brings the music back.
 8. **No loops and no getting stuck.**
    - The page reloads only when the new version took over *because we asked* (or another tab did),
@@ -260,3 +260,4 @@ None. There's no new art.
 - 2026-11-04 21:51 · claude · comment: M1 round 2: on the private test link with PTL-178/179/183/189 combined (throwaway try branch; 339/339 web tests ×6 runs after fixing a cross-file test leak — fade.test.ts left engine ambience running, fixed on PTL-189 f6e09ec; PTL-189's update check 31/31 on the combined build). https://preview.petal-bloom-1g8.pages.dev — her link unchanged (v0.2.2). Waiting for Brody's try-it.
 - 2026-11-04 22:54 · brody · comment: Brody (try-it, 2026-11-04): 'i checked preview, its approved' — the M1 round-2 batch on the test link approved (= happy: finish and merge). Open choices kept as built.
 - 2026-11-04 23:01 · claude · status: In Progress → QA
+- 2026-11-04 23:02 · claude · plan revised
