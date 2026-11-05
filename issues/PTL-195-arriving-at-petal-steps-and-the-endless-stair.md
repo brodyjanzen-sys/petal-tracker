@@ -178,3 +178,4 @@ back into `staging`.
 - 2026-11-04 22:43 · claude · created in Backlog
 - 2026-11-04 22:44 · claude · plan written
 - 2026-11-04 22:44 · claude · status: Backlog → Awaiting Approval
+- 2026-11-04 22:44 · brody · comment: Brody (2026-11-04): 'approve 180 and split it' — plan approved in chat with the recommended answers (split into PTL-180 the place + PTL-195 the arrival & Endless Stair, released together; a Claude Design pass first; Lavender Rain switch once only from the default track; the arrival stays pale; distant isle visible from home; Dawn Garden's impossible moment → PTL-196; the night secret stays native).
