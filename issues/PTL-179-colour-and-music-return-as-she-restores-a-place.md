@@ -256,3 +256,4 @@ for each beat (native, Christmas).
 - 2026-11-04 22:57 · claude · comment: branch-review · feat/ptl-179-colour-music-return @ 2bf3581 · no findings (diff 19 files: no raw hex outside token blocks, no debug output, Reduce Motion paths present, no hard-coded copy; worldBeat QA hook is preview-only and the Dev · Isle row is ?dev-only — neither touches her save).
   Vibe check: relaxing · fun — magic coming back as pale pearl warming into colour, one voice at a time; nothing loud (beat 9 ≈ today's level).
 - 2026-11-04 22:57 · claude · status: In Review → Ready to Merge
+- 2026-11-04 22:57 · claude · comment: merged to staging as 8a6b8b8 (Brody's approval, M1 round 3). playtest: Brody felt it on the test link (standing in); Player One hears it at the next release.
