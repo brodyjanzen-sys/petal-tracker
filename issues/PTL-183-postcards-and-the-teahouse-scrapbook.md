@@ -1,7 +1,7 @@
 ---
 id: PTL-183
 title: "Postcards & the Teahouse scrapbook"
-status: QA
+status: In Review
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -233,3 +233,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-04 22:54 · brody · comment: Brody (try-it, 2026-11-04): 'i checked preview, its approved' — the M1 round-2 batch on the test link approved (= happy: finish and merge). Open choices kept as built.
 - 2026-11-04 22:57 · claude · status: In Progress → QA
 - 2026-11-04 23:00 · claude · comment: QA gate (M1 round 3, rebased onto staging 8a6b8b8 = PTL-179 merged; import clash in home.ts resolved): tracker valid · tk 13/13 · web 234/234 · typecheck · build · engine 92/92. Re-shot on the rebased build: the Dawn Garden finale postcard → Petal Steps named; the Teahouse; the scrapbook opening on the dated card (star stamp, postmark) + seed pouch — no console errors.
+- 2026-11-04 23:00 · claude · status: QA → In Review
