@@ -1,7 +1,7 @@
 ---
 id: PTL-183
 title: "Postcards & the Teahouse scrapbook"
-status: Ready to Merge
+status: Done
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -239,3 +239,4 @@ PTL-180 stays blocked by this ticket.
   Vibe check: girly · fun — a stamped postcard and a keepsake per place, a washi-tape scrapbook; no counts, slots or outlines (no checklist, no FOMO).
 - 2026-11-04 23:00 · claude · status: In Review → Ready to Merge
 - 2026-11-04 23:01 · claude · comment: merged to staging as 9e701ef (Brody's approval, M1 round 3). playtest: Brody felt it on the test link (standing in); Player One sees it at the next release.
+- 2026-11-04 23:01 · claude · status: Ready to Merge → Done
