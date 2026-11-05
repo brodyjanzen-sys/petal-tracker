@@ -21,9 +21,10 @@ As Player One, I want new versions of Petal to just appear — without having to
 
 ## Acceptance criteria
 
-- [ ] When a new version has downloaded, Petal switches to it at a gentle moment (on the Isle, or right after a bloom — never mid-thought on a board), preserving her exact place via the resume-on-restart logic
-- [ ] A soft cue from Petal the guide ("Something new arrived!", once, on the Isle) — no blocking dialog
-- [ ] Works offline (no update → nothing happens); never loops
+- [x] When a new version has downloaded, Petal switches to it at a gentle moment (on the Isle, or right after a bloom — never mid-thought on a board), preserving her exact place via the resume-on-restart logic
+- [x] A soft cue from Petal the guide ("Something new arrived!", once, on the Isle) — no blocking dialog
+- [x] Works offline (no update → nothing happens); never loops
+- [x] As built: taps are held while the switch is committed; a switch never reloads over a board or a sheet; the handoff survives a suspended iPhone; old pages keep their files until no page runs them; a missed 'Something new arrived!' waits for her next Isle moment
 
 ## QA test points
 
