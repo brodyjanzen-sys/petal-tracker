@@ -1,7 +1,7 @@
 ---
 id: PTL-183
 title: "Postcards & the Teahouse scrapbook"
-status: In Progress
+status: QA
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -231,3 +231,4 @@ PTL-180 stays blocked by this ticket.
 - 2026-11-04 17:31 · claude · status: Ready for Development → In Progress
 - 2026-11-04 21:51 · claude · comment: M1 round 2: on the private test link with PTL-178/179/183/189 combined (throwaway try branch; 339/339 web tests ×6 runs after fixing a cross-file test leak — fade.test.ts left engine ambience running, fixed on PTL-189 f6e09ec; PTL-189's update check 31/31 on the combined build). https://preview.petal-bloom-1g8.pages.dev — her link unchanged (v0.2.2). Waiting for Brody's try-it.
 - 2026-11-04 22:54 · brody · comment: Brody (try-it, 2026-11-04): 'i checked preview, its approved' — the M1 round-2 batch on the test link approved (= happy: finish and merge). Open choices kept as built.
+- 2026-11-04 22:57 · claude · status: In Progress → QA
