@@ -21,10 +21,11 @@ As Player One, I want a great flower at the heart of my Isle with my picture in 
 
 ## Acceptance criteria
 
-- [ ] Heart Bloom per world-bible §4: Bloom 1 closed bud with her picture peeking; Bloom 5 half-open with leaves; Bloom 12 full bloom with butterflies and drifting petals; Bloom 20 glows at night
-- [ ] Her picture from her profile (PTL-171) in its golden centre; a lovely default without one
-- [ ] Tapping it opens the Bloom card (PTL-168); the corner flower is its miniature
-- [ ] Level-up plays a short growth animation on the Heart Bloom before the gift ceremony
+- [x] Heart Bloom per world-bible §4: Bloom 1 closed bud with her picture peeking; Bloom 5 half-open with leaves; Bloom 12 full bloom with butterflies and drifting petals; Bloom 20 glows at night
+- [x] Her picture from her profile (PTL-171) in its golden centre; a lovely default without one
+- [x] Tapping it opens the Bloom card (PTL-168); the corner flower is its miniature
+- [x] Level-up plays a short growth animation on the Heart Bloom before the gift ceremony
+- [x] As built: the growth plays as a full-screen moment that opens every gift ceremony (Brody's decision); something grows at every level; ceremonies wait until no sheet is open
 
 ## QA test points
 
