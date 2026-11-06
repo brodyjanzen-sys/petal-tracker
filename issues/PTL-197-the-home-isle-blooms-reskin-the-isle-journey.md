@@ -1,7 +1,7 @@
 ---
 id: PTL-197
 title: "The Home Isle blooms: reskin the Isle, Journey, close-ups and dock in the Blossom Isles look"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -423,3 +423,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-05 22:02 · claude · status: Todo → Awaiting Approval
 - 2026-11-05 22:11 · claude · plan revised
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve'), with the recommended answers to all six questions — recorded in the plan's Decisions.
+- 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
