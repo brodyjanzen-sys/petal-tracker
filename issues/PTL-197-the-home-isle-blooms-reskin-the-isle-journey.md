@@ -406,13 +406,14 @@ Approving this plan approves these boards as the source; Brody approved the look
 ### Estimate
 8 is right. It would be about 13 with PTL-180's per-place Road, which is one reason that stays there. The two real risks — the shape budget and fading gradient colours in Safari — are both checked first.
 
-### Open questions for Brody (recommended answers)
-1. **Themes.** Should the world screens wear Blossom in every theme, with Sakura, Peach, Mint and Strawberry still changing the board and sheets? Today the Isle's sky follows her theme. **Recommended: yes** — Blossom is one look. If she misses it, "themed Blossom skies" can be a follow-up.
-2. **Beat 6.** Should the leaf bridge's beat also bring back the colour of the two leaf islets on the stem and the stream's banks? **Recommended: yes.**
-3. **Seed-stone colour.** Should the stones stay gold in every chapter (dropping the colour shift from chapter 3 on, which is a filter)? **Recommended: yes.**
-4. **Dawn Garden's postcard.** Redraw it in Blossom, so her card upgrades? **Recommended: yes** — otherwise the scrapbook keeps the old blocks.
-5. **The level-up moment's backdrop.** Should it take the Blossom sky? **Recommended: yes.**
-6. **PNG renders in the handoff** (about 3–4 MB), so you can look without Claude Design? **Recommended: yes.**
+### Decisions (Brody, 2026-11-05: "approve" — the recommended answers)
+1. **Themes:** the world screens wear Blossom in every theme; her theme (Sakura, Peach, Mint, Strawberry…) still
+   colours the board and sheets. "Themed Blossom skies" can be a follow-up if she misses it.
+2. **Beat 6:** the leaf bridge's beat also brings back the two leaf islets on the stem and the stream's banks.
+3. **Seed-stones** stay gold in every chapter (the chapter-3-on colour-shift filter goes).
+4. **Dawn Garden's postcard** is redrawn in Blossom, so her card upgrades.
+5. **The level-up moment's backdrop** takes the Blossom sky.
+6. **PNG renders** go in the handoff (about 3–4 MB).
 
 ## Activity
 
@@ -420,3 +421,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-05 21:37 · brody · comment: Brody approved the Blossom Isles mockups in chat (2026-11-05): canvas 'Petal — Blossom Isles' https://claude.ai/artifact/TNJREWSML1PZSiYZ8tZAdX (v2) and Petal Steps in Blossom https://claude.ai/artifact/MTx61uQDVSwW6GPpDdwYbP (v9), plus the five reskin calls: Journey dots count the current place's stones; the puzzle board and its sky stay unchanged; the Road onward shows on Home once Dawn Garden's Gate opens; keep today's growing Heart Bloom, moved to the golden heart and recoloured; no picture → a golden heart, never a silhouette. Also the winding-trail Journey icon.
 - 2026-11-05 22:02 · claude · plan written
 - 2026-11-05 22:02 · claude · status: Todo → Awaiting Approval
+- 2026-11-05 22:11 · claude · plan revised
