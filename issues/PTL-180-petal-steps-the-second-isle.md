@@ -1,7 +1,7 @@
 ---
 id: PTL-180
 title: "Petal Steps: the second isle"
-status: Ready for Development
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -394,3 +394,4 @@ squash-merged back into `staging`. PTL-195 branches from `staging` after this on
 - 2026-11-04 22:47 · claude · comment: Design pass started (Brody, 2026-11-04: 'yes, start the design pass'): Claude Design canvas 'Petal — Petal Steps' https://claude.ai/artifact/MTx61uQDVSwW6GPpDdwYbP (private to Brody's account; built on the Petal design system) — artboards: beat 0/5/9 Dawn, beat 9 Moonlight, the Endless Stair ×4, the distant isle from home, the postcard, the arrival storyboard (PTL-195). Brody approves it with one look before PTL-180 builds; the handoff goes into design/handoffs/<date>-petal-steps/ on the ticket's branch.
 - 2026-11-05 07:51 · brody · comment: Brody (2026-11-04): no Monument Valley illusions ('no illusions/endless stairs like that'); chose 'The Chime Tree sings' and 'Yes, all of it'. Description and plan rewritten in place: the top terrace's centrepiece is the Chime Tree (a great sakura hung with chimes; stone 9 at its foot; beat 9 wakes it); its song is PTL-195's finale. Dawn Garden's arch-into-a-bridge moment dropped (PTL-196 canceled). Mockups being redrawn on the Petal Steps canvas; plan approval stands.
 - 2026-11-05 21:37 · claude · blocked_by: +PTL-197
+- 2026-11-05 21:37 · claude · status: Ready for Development → Awaiting Approval
