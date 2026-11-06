@@ -64,3 +64,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-05 21:36 · claude · created in Todo
+- 2026-11-05 21:37 · brody · comment: Brody approved the Blossom Isles mockups in chat (2026-11-05): canvas 'Petal — Blossom Isles' https://claude.ai/artifact/TNJREWSML1PZSiYZ8tZAdX (v2) and Petal Steps in Blossom https://claude.ai/artifact/MTx61uQDVSwW6GPpDdwYbP (v9), plus the five reskin calls: Journey dots count the current place's stones; the puzzle board and its sky stay unchanged; the Road onward shows on Home once Dawn Garden's Gate opens; keep today's growing Heart Bloom, moved to the golden heart and recoloured; no picture → a golden heart, never a silhouette. Also the winding-trail Journey icon.
