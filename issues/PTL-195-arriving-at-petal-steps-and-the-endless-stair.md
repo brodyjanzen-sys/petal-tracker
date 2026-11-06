@@ -1,7 +1,7 @@
 ---
 id: PTL-195
 title: "Arriving at Petal Steps & the Chime Tree"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -176,3 +176,4 @@ back into `staging`.
 - 2026-11-05 22:02 · claude · status: Ready for Development → Awaiting Approval
 - 2026-11-05 22:02 · claude · comment: Rewritten in place for the Blossom Isles look (Brody approved the Blossom Petal Steps boards, 2026-11-05): nine boughs and nine chimes (was seven), graduated longest/lowest at left to shortest/highest at right; the boughs open left to right and each chime rings its digit's note, re-voiced to the chord like a finished row's arpeggio, resolving on the tonic; seed-stones, top tier, Chime1–4 and Arrival boards as the design source. Back to Awaiting Approval because the chime phrase changed from 'the place's motif' to the digits' rising phrase.
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve'), including the chime phrase: the nine chimes ring the digits' notes 1→9, left to right, re-voiced to the chord like a finished row's arpeggio, resolving on the tonic.
+- 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
