@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: feat/ptl-197-blossom-isles
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-06
 ---
 
 ## User story
@@ -425,3 +425,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve'), with the recommended answers to all six questions — recorded in the plan's Decisions.
 - 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-05 22:14 · claude · branch: none → feat/ptl-197-blossom-isles
+- 2026-11-06 07:58 · claude · comment: Implement pass done on feat/ptl-197-blossom-isles (52e9f15 handoff · 2d8b5c4 toolkit · 72bc2de the Isle/Journey/close-ups/dock · a0e3acf docs · b18bb53 paint fix · acdf6ed review fixes). web 370/370 · typecheck clean · build ok. Step 1: staging's richest Isle = 442 painted shapes, 26 loops, 2 blur + 32 CSS-filtered elements; WebKit does fade gradient stop-color (no fallback needed). Branch: 441 painted shapes, 26 loops, 0 filters, 37 gradients; runtime getAnimations 31 → 22. WebKit soak D/G/H/R vs staging: GPU memory ~50 MB lower throughout; idle GPU 33% vs 29% (the one number to watch on device), glides and arrivals below staging; no errors. Screenshots (WebKit 393×852 + Chrome 375/430) read against all seven boards.
