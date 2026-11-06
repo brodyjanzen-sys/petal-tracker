@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-06
 ---
 
 ## User story
@@ -42,3 +42,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · created in Backlog
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-02 22:17 · claude · comment: Brody chose no cloud wall in the web app (2026-11-02): re-scope Christmas morning around the native gift's new wonder + secrets, not unlocking the Road.
+- 2026-11-06 08:00 · claude · comment: Note (2026-11-06, from the PTL-181 plan draft): this ticket is premised on the cloud wall, which no longer exists on the web (Brody, 2026-11-02: 'open it all'). It needs a rethink before it's planned.
