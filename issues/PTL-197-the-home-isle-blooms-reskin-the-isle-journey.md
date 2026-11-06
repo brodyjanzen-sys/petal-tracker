@@ -10,7 +10,7 @@ assignee: art-director
 estimate: 8
 parent: null
 blocked_by: []
-branch: null
+branch: feat/ptl-197-blossom-isles
 created: 2026-11-05
 updated: 2026-11-05
 ---
@@ -424,3 +424,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-05 22:11 · claude · plan revised
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve'), with the recommended answers to all six questions — recorded in the plan's Decisions.
 - 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-05 22:14 · claude · branch: none → feat/ptl-197-blossom-isles
