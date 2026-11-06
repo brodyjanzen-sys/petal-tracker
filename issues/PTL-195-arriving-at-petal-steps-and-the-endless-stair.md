@@ -17,17 +17,17 @@ updated: 2026-11-05
 
 ## User story
 
-As Player One, I want arriving at Petal Steps to feel like a moment — the Road gliding on, the mist parting, Petal's "Oh — listen…" — and its finale to end with the Chime Tree singing — a great sakura whose branches open one by one, each ringing a note of the place's melody — so a new place feels magical.
+As Player One, I want arriving at Petal Steps to feel like a moment — the Road gliding on, the mist parting, Petal's "Oh — listen…" — and its finale to end with the Chime Tree singing — a great sakura whose nine boughs open one by one, each chime ringing its note — so a new place feels magical.
 
 ## Acceptance criteria
 
 - [ ] The arrival vignette in four beats (Arrival.dc.html): the Road glides on, the mist parts, Petal's one line and the name, her stone glows — once per place, never for a place she has passed
-- [ ] The Chime Tree sings, Petal Steps' finale moment: its branches open one by one, each wind chime ringing a note of the place's melody (in key, resolving on the tonic); Petal's loop of joy; the petals lift and drift down the Road toward Mist Lake — no impossible-geometry illusions (Brody, 2026-11-04)
+- [ ] The Chime Tree sings, Petal Steps' finale moment: its nine boughs open one by one, left to right, each of its nine chimes ringing its digit's note (in key, resolving on the tonic); Petal's loop of joy; the petals lift and drift down the Road toward Mist Lake — no impossible-geometry illusions (Brody, 2026-11-04)
 - [ ] Reduce Motion paths for both; it reaches her together with PTL-180 (one release)
 
 ## QA test points
 
-- Screenshots: arrival frames 1–4 (dawn + Moonlight), the Chime Tree in colour / branches opening / full bloom with Petal's loop / petals drifting down the Road; Reduce Motion; no console errors.
+- Screenshots: arrival frames 1–4 (dawn + Moonlight), the Chime Tree in colour / boughs opening / full bloom with Petal's loop / petals drifting down the Road; Reduce Motion; no console errors.
 - Vibe: girly · fun — wonder
 
 Split from PTL-180 (Brody, 2026-11-04: "approve 180 and split it").
@@ -47,7 +47,7 @@ storyboard and world-bible §5, and plays **once per place**:
   there.
 
 The four beats:
-1. **The Road glides on** (about 2 s). A layer of sky with a ribbon of golden stepping stones runs
+1. **The Road glides on** (about 2 s). A layer of sky with a ribbon of golden seed-stones runs
    back into soft clouds and moves toward her. Petal flies ahead trailing light, and the music
    hushes.
 2. **The mist parts** (about 1.2 s). Two banks of cloud slide apart to show Petal Steps, pale and
@@ -74,29 +74,32 @@ and nothing moves. The road layer is built for the arrival and removed afterward
 **8. The Chime Tree sings — Petal Steps' finale moment** (Brody, 2026-11-04: no impossible-geometry
 illusions; Monument Valley is a mood and music reference only. The Endless Stair is gone.) At stone 9, after
 the tree washes into colour and before "Oh — it's singing!":
-1. The camera eases in on the top terrace, where the great sakura — **the Chime Tree** — stands with wind
-   chimes hanging from its branches.
-2. **The branches open one by one** (seven branches, about 5 s). Each unfurls its blossom, and its chime
-   rings one note of Petal Steps' melody: the place's motif, in key, on the beat, on the track's bell voice,
-   every note a chord tone so the phrase always resolves.
-3. **Full bloom.** The last branch completes the phrase on the tonic; Petal does its little loop of joy at
+1. The camera eases in on the top tier, where the great sakura — **the Chime Tree** — stands with nine pearl
+   chimes hanging from its boughs (Chime1).
+2. **The boughs open one by one, left to right** (nine boughs, about 6 s; Chime2). Each unfurls its cloud of
+   blossom, and its chime rings. There are nine chimes, one per digit: digit 1's, the longest, hangs at the far
+   left and sounds lowest; digit 9's, the shortest, at the far right and highest. Each plays its digit's note
+   from the track (the note she hears when she places that digit), on the bell voice, on the beat, re-voiced to
+   the chord the way a finished row's arpeggio is (`complete()`), so the phrase rises in key — the same music
+   she makes when she finishes a row, sung by the tree.
+3. **Full bloom** (Chime3). The ninth chime completes the phrase, resolving on the tonic; Petal does its little loop of joy at
    the tree's foot (a puff of light motes, its rising "look!" notes, a blush).
-4. **The petals lift** off the tree and drift down the Road into the mist toward Mist Lake — the way on;
-   the golden trail follows them.
+4. **The petals lift** off the tree and drift down the Road — its golden seed-stones running on from the top
+   tier to the right — into the mist toward Mist Lake (Chime4).
 
-It takes about 8 s, and a tap moves it along. It stays cheap on an iPhone: seven one-off branch blooms
-(transform/opacity on a few groups), about 7 chime notes with soft harmonies (roughly 5 sounding at once,
+It takes about 9 s, and a tap moves it along. It stays cheap on an iPhone: nine one-off bough blooms
+(transform/opacity on a few groups), nine chime notes with soft harmonies (roughly 5 sounding at once,
 each cleaning itself up), petals on the shared FX canvas; no work every frame and no blur. With Reduce
-Motion the branches cross-fade into bloom in turn, with the same chimes, and the petals fade along the Road.
+Motion the boughs cross-fade into bloom in turn, with the same chimes, and the petals fade along the Road.
 
 ### Files / areas
 - `web/src/ui/arrival.ts` (new): the four beats, the road layer (built, then removed), skipping,
   Reduce Motion.
 - `web/src/ui/moments.ts` (new): each place's finale moment; `chimeTree()`.
-- `web/src/ui/petalSteps.ts`: the Chime Tree's seven branches and chimes (drawn by PTL-180), their bloom states and Petal's perch at the tree's foot.
+- `web/src/ui/petalSteps.ts`: the Chime Tree's nine boughs and nine chimes (drawn by PTL-180 from `BOUGHS`), their bloom states and Petal's perch at the tree's foot.
 - `web/src/petal.ts`: the `arrivals` memory (cleaning and merging, inside the existing Petal save)
   and the `listen` line.
-- `web/src/audio/engine.ts`: `chimePhrase()`, the place's motif on the bell voice, one chord-tone note per branch, resolving on the tonic.
+- `web/src/audio/engine.ts`: `chimePhrase()`: nine notes on the bell voice, one per bough left to right, each its digit's note re-voiced to the chord, resolving on the tonic.
 - `web/src/ui/home.ts`: when the arrival plays; Lavender Rain on arrival; the finale calling the
   Chime Tree.
 - `web/src/strings.ts`: `S.petal.listen` ("Oh — listen…").
@@ -107,9 +110,11 @@ Motion the branches cross-fade into bloom in turn, with the same chimes, and the
   (extended).
 
 ### Design source
-The Claude Design pass made for PTL-180 (`design/handoffs/<date>-petal-steps/`): the Arrival
-artboard (`design/handoffs/2026-11-02-petal-world-v0/Arrival.dc.html`, refined) and the Chime Tree in four frames (Chime1–4).
-**Deviations:** arrival beat 4's tree stays pale (decided below); blurred clouds become soft gradient clouds (no blur on iPhone).
+The Petal Steps boards in Blossom (PTL-180's handoff, `design/handoffs/<date>-petal-steps/`, from the canvas
+https://claude.ai/artifact/MTx61uQDVSwW6GPpDdwYbP, version 9): `Arrival.dc.html` (the four frames, redrawn in
+Blossom) and the Chime Tree in four frames (`Chime1`–`Chime4`). **Deviations:** the chime rods graduate in
+length (the boards draw them one length). The old two — the arrival's tree in colour, and blurred clouds — are
+gone: the Blossom boards already keep the arrival all pale and draw plain-shape clouds.
 
 ### Non-code steps
 - **Try-it** on the test link with `?dev`: use the Dev rows to replay the arrival and the Chime Tree; his
@@ -126,13 +131,13 @@ back into `staging`.
   - **`arrivals`:** the arrival plays once per place, never for a place she has passed, and merges
     to the highest. Cleaning a damaged save never breaks it.
   - **"Oh — listen…"** is 6 words or fewer.
-  - **The chimes:** 7 notes from the place's motif, every one a chord tone in key, the last on the tonic.
-  - **Within limits:** the chimes stay inside the voice limit and clean themselves up; the branches open in order and the bloom is reached once.
+  - **The chimes:** 9 notes, one per bough in order left to right, each its digit's note re-voiced to the chord, in key for all three playable tracks and every chord, the last on the tonic.
+  - **Within limits:** the chimes stay inside the voice limit and clean themselves up; the boughs open in order and the bloom is reached once.
   - **The Lavender Rain switch** happens only from the default track, and only when it's unlocked.
 - **Gate:** `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`,
   engine tests.
-- **Screenshots** (Chrome at 375×812 and 430×932, each opened and compared with the handoff): arrival
-  frames 1–4 at dawn; frame 3 in Moonlight; the arrival with Reduce Motion; the Chime Tree in colour with Petal at its foot, the branches opening, full bloom with Petal's loop, the petals drifting down the Road; the Chime Tree with Reduce Motion. No
+- **Screenshots** (Chrome at 375×812 and 430×932, each opened and compared with its board — Arrival frames 1–4, Chime1–4): arrival
+  frames 1–4 at dawn; frame 3 in Moonlight; the arrival with Reduce Motion; the Chime Tree in colour with Petal at its foot, the boughs opening, full bloom with Petal's loop, the petals drifting down the Road; the Chime Tree with Reduce Motion. No
   console errors.
 - **Listen check:** the chimes play the place's melody and resolve gently; every note in key; Lavender Rain arrives only by
   the rule above.
@@ -141,23 +146,23 @@ back into `staging`.
   feel like arriving somewhere new? Did the Chime Tree make you smile?"
 
 ### Vibe check
-- **Girly:** a pink-arched place revealed through parting mist; Petal's soft "Oh — listen…".
+- **Girly:** flower tiers and a sleeping sakura revealed through parting mist; Petal's soft "Oh — listen…".
 - **Fun:** a tree that sings its place's song as it blooms, and Petal's little loop of joy.
 - **Relaxing:** slow reveals, every sound in key and faded in; a tap always moves things along.
-- **Calm risks:** the finale gets long (the Chime Tree + postcard + next name ≈ 15 s, once every few days; a tap moves it
-  on); Reduce Motion: the branches cross-fade into bloom in turn, same chimes.
+- **Calm risks:** the finale gets long (the Chime Tree + postcard + next name ≈ 16 s, once every few days; a tap moves it
+  on); Reduce Motion: the boughs cross-fade into bloom in turn, same chimes.
 
 ### Decisions (Brody, 2026-11-04: "approve 180 and split it" — the recommended answers)
 - **Lavender Rain on arrival:** switch once, only if she's still on the default track (Dawn Garden) and Lavender
   Rain is unlocked; her own choice of track always stays.
-- **The arrival frame's one tree in colour:** not kept — the place stays all pale (PTL-179's beat-0 rule), with a
+- **The arrival frame's one tree in colour:** not kept — the place stays all pale (PTL-179's beat-0 rule; the Blossom Arrival board now draws it this way), with a
   few drifting petals as the welcome; the tree wakes at its stone.
 - **Already partway up Petal Steps when this ships:** the arrival plays the first time she opens the Road there,
   with the beats she has earned already in colour; already past it → no arrival (the back-filled postcard, and
   the distant isle).
 - **Two lines in a row** at Dawn Garden's finale and the arrival: skip "Oh — it's singing!" when the arrival
   follows, so "Oh — listen…" is that visit's one line.
-- Design source: the same Claude Design pass as PTL-180 (the Arrival artboard + the Chime Tree frames).
+- Design source: the Petal Steps boards in Blossom, as PTL-180 (the Arrival board + Chime1–4).
 - Labels: `playtest`.
 
 ## Activity

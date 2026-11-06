@@ -49,7 +49,8 @@ open it.
   themes; the Heart Bloom with and without her picture.
 - Tests: places / stones / perches, the restore beats on the new art, Journey dots, Road visibility,
   strings, no-filter + shape-count budget; the WebKit soak (variants D, G, H) with no memory growth.
-- Calm check (`check-calm.sh`), Reduce Motion paths, no console errors.
+- A calm read by hand (`check-calm.sh` doesn't exist yet, PTL-7): no badges or counts added, Reduce Motion
+  paths, no new words; no console errors.
 - Device playtest: Brody tries it on the test link, then on her phone after a release.
 
 ## Vibe check

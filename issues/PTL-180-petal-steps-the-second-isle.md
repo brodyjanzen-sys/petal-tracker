@@ -21,15 +21,15 @@ As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and 
 
 ## Acceptance criteria
 
-- [ ] Petal Steps isle per world-bible §3.2: look, palette, Lavender Rain + ambience, 9 restore beats (PTL-179's beats file), inhabitants, keepsake
-- [ ] The crossing from Dawn Garden through the Gate on every visit (under ~1.5 s; Reduce Motion cross-fade); Dawn Garden's drawing unchanged
+- [ ] Petal Steps per world-bible §3.2 in the Blossom Isles look (the approved Petal Steps boards): three flower tiers on one stem, two flights of rounded stone steps, the petal waterfall into a pool, the dew stream, stone lanterns, two flower arches (one with a wind chime), blossom trees, doves, and the Chime Tree with nine chimes on the top tier; Lavender Rain + ambience, 9 restore beats (PTL-179's beats file), inhabitants, keepsake
+- [ ] The crossing from Dawn Garden through the Gate on every visit (under ~1.5 s; Reduce Motion cross-fade); Dawn Garden's drawing unchanged from PTL-197's
 - [ ] Postcard on finale (with PTL-183's scrapbook); after the finale she stays on the restored Petal Steps with the Road running on into the mist
 - [ ] Petal Steps seen in the distance from the Home Isle, waking with her (not tappable until PTL-182)
 - [ ] Split (Brody, 2026-11-04): the arrival vignette and the Chime Tree's finale are PTL-195; both reach her in one release
 
 ## QA test points
 
-- Screenshots: beats 0/5/9 (dawn + Moonlight), the crossing there and back, the distant isle from home, the finale postcard; WebKit beats 0/9; no console errors.
+- Screenshots read against the Petal Steps boards: beats 0/5/9 (dawn) and 9 (Moonlight), the crossing there and back, the distant isle from home, the finale postcard; WebKit beats 0/9; no console errors.
 - Vibe: girly · fun
 
 ## Plan
