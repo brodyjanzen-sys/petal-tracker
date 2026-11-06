@@ -1,7 +1,7 @@
 ---
 id: PTL-195
 title: "Arriving at Petal Steps & the Chime Tree"
-status: Ready for Development
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -173,3 +173,4 @@ back into `staging`.
 - 2026-11-04 22:44 · brody · comment: Brody (2026-11-04): 'approve 180 and split it' — plan approved in chat with the recommended answers (split into PTL-180 the place + PTL-195 the arrival & Endless Stair, released together; a Claude Design pass first; Lavender Rain switch once only from the default track; the arrival stays pale; distant isle visible from home; Dawn Garden's impossible moment → PTL-196; the night secret stays native).
 - 2026-11-04 22:44 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-05 07:51 · brody · comment: Brody (2026-11-04): 'the endless stair does not look good and its a blatant ripoff of monument valley … no illusions/endless stairs like that' → chose 'The Chime Tree sings' and 'Yes, all of it'. Title, story, acceptance and plan rewritten in place: the finale is the Chime Tree (branches open one by one, each chime a note of the place's melody, Petal's loop, petals drift down the Road); no impossible-geometry illusions. Plan approval stands (his choice in chat).
+- 2026-11-05 22:02 · claude · status: Ready for Development → Awaiting Approval
