@@ -10,9 +10,9 @@ assignee: art-director
 estimate: 5
 parent: null
 blocked_by: [PTL-179, PTL-183, PTL-197]
-branch: null
+branch: feat/ptl-180-petal-steps
 created: 2026-11-02
-updated: 2026-11-05
+updated: 2026-11-07
 ---
 
 ## User story
@@ -351,3 +351,4 @@ The earlier deviations — one tree in colour at the arrival, the pale sky, blur
 - 2026-11-05 22:02 · claude · comment: Plan rewritten in place for Blossom (2026-11-05): builds on PTL-197's toolkit and bloom colours (no --ps-* family); three flower tiers on one stem, two flights of rounded stone steps, petal waterfall, dew stream, lanterns, two flower arches, the Chime Tree with nine boughs/chimes from BOUGHS; stones re-placed on the tiers; distant isle = a ~two-dozen-shape miniature; 'Dawn Garden unchanged' now means unchanged from PTL-197's drawing. Acceptance and QA points updated to match.
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve') — the Blossom rewrite; builds after PTL-197 merges.
 - 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-07 11:30 · claude · branch: none → feat/ptl-180-petal-steps
