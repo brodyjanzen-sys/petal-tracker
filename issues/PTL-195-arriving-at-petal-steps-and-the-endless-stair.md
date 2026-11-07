@@ -10,7 +10,7 @@ assignee: art-director
 estimate: 3
 parent: null
 blocked_by: [PTL-180]
-branch: null
+branch: feat/ptl-195-arrival-chime-tree
 created: 2026-11-04
 updated: 2026-11-07
 ---
@@ -178,3 +178,4 @@ back into `staging`.
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve'), including the chime phrase: the nine chimes ring the digits' notes 1→9, left to right, re-voiced to the chord like a finished row's arpeggio, resolving on the tonic.
 - 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-07 16:06 · claude · comment: Note from PTL-201 (approved 2026-11-07): at the big web release her Road is rewound once to Petal Steps stone 1 ({chapter: 1, step: 0}) without a Dawn Garden finale just before. The arrival must play in that case too (first Road visit to Petal Steps whose arrival she hasn't seen), not only right after the finale or when she's partway up.
+- 2026-11-07 16:13 · claude · branch: none → feat/ptl-195-arrival-chime-tree
