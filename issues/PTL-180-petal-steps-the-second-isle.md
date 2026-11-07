@@ -406,3 +406,18 @@ The earlier deviations — one tree in colour at the arrival, the pale sky, blur
   Ideas noted, not built:
   - A static-scenery layer could cut idle GPU on every place.
   - Staging's Dawn Garden Road light wash has a hard edge at about y=59.
+- 2026-11-07 15:37 · claude · comment: /code-review (high) on staging...feat/ptl-180-petal-steps: 9 findings, all fixed in d6ff752. /security-review not needed: no networking, iCloud, file import or personal data.
+  - [HIGH] An arrival released `busy` mid-moment, so Back on Petal Steps could cross worlds while the arrival kept playing (and leave a stale "stay"). Fixed: the arrival holds busy for the whole moment and releases it in a finally.
+  - [MEDIUM] Returning from a board turned on the sky's sakura before beat 1's wash. Fixed: the arrival owns the sky petals.
+  - [MEDIUM, dev only] Dev · Place on the Road crossed through Dawn Garden's gate point on the wrong drawing. Fixed: it swaps the place in place.
+  - [MEDIUM] Bed swaps on a stalled audio clock stacked up, one noise bed per crossing. Fixed: the swap waits for the clock to move. New test: 21 changes on a stalled clock leave 1 live bed; the pre-fix code leaves 22.
+  - Cleanups:
+    - the sky's per-frame closures are hoisted (no allocation per frame);
+    - one camTransition helper;
+    - the miniature shares trunkD/fallRibbonD with the full drawing (markup byte-identical);
+    - the Petal Steps name has a single source (ROAD_PLACES);
+    - "stay" is derived (stayingIn), not stored in six places.
+  Re-checked after the fixes:
+  - web 419/419, typecheck, build
+  - soak I and a short D unchanged
+  - the crossing, an arrival and the distant isle re-shot and read
