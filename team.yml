@@ -158,7 +158,7 @@ initiatives:
     description: >-
       The first gift: a complete, polished sudoku with a breathing board, music, gentle
       progression and a daily ritual — good enough that she reaches for it every day.
-    projects: [foundations, engine, board, design-system, sound, progression, daily, platform, ship]
+    projects: [foundations, web, engine, board, design-system, sound, progression, daily, platform, ship]
   - id: wonder
     name: Wonder — world & secrets
     description: >-

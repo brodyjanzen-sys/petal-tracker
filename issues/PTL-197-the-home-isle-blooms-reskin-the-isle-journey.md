@@ -23,24 +23,25 @@ open it.
 
 ## Acceptance criteria
 
-- [ ] The Home Isle is drawn in the **Blossom Isles** look from the approved mockups (Claude Design "Petal —
+- [x] The Home Isle is drawn in the **Blossom Isles** look from the approved mockups (Claude Design "Petal —
       Blossom Isles", Brody approved 2026-11-05): a five-petal cherry-blossom isle on a cloud, the bell tower
       with its tulip-bud dome, the flower-arch Gate, the leaf bridge and dew stream, fairy lights on the rims;
       the Sunlit Spot (buttercup isle), Teahouse (bellflower roof), music box and Garden beds where they are today
-- [ ] The Heart Bloom grows from the flower's golden heart (today's growing Heart Bloom, moved and recoloured);
+- [x] The Heart Bloom grows from the flower's golden heart (today's growing Heart Bloom, moved and recoloured);
       with no picture set it shows a golden heart, never a silhouette
-- [ ] The nine Dawn Garden stones circle the heart like a necklace; the Journey glide, Petal's flights, perches
+- [x] The nine Dawn Garden stones circle the heart like a necklace; the Journey glide, Petal's flights, perches
       and notebook nap all still work
-- [ ] Pale → colour restoration (PTL-179) works on the new drawing: first open is pearly pale with what she can
+- [x] Pale → colour restoration (PTL-179) works on the new drawing: first open is pearly pale with what she can
       tap in colour; each beat wakes its part; the Gate's colour arrives with the ninth stone
-- [ ] Moonlight: the night Isle per the mockup (indigo sky, moon, warm windows, lanterns)
-- [ ] The Sunlit Spot and Teahouse close-ups redrawn in Blossom (same buttons, same places to tap)
-- [ ] The dock: Blossom buttons and the new winding-trail Journey icon; the lit Journey dots in the darker,
+- [x] Moonlight: the night Isle per the mockup (indigo sky, moon, warm windows, lanterns)
+- [x] The Sunlit Spot and Teahouse close-ups redrawn in Blossom (same buttons, same places to tap)
+- [x] The dock: Blossom buttons and the new winding-trail Journey icon; the lit Journey dots in the darker,
       readable gold; the dots count the current place's stones
-- [ ] The Road onward shows on Home once Dawn Garden's Gate has opened
-- [ ] The puzzle board and its sky are unchanged
-- [ ] Every colour is a `bloom-` token (design system v8) in `styles.css` with its pale twin; no hex in the art
-- [ ] Light on her iPhone: no SVG filters or animated blur; shape and animation counts no higher than today's Isle
+- [x] The Road onward shows on Home once Dawn Garden's Gate has opened
+- [x] The puzzle board and its sky are unchanged
+- [x] Every colour is a `bloom-` token (design system v8) in `styles.css` with its pale twin; no hex in the art
+- [x] Light on her iPhone: no SVG filters or animated blur; shape and animation counts no higher than today's Isle
+- [x] As built: the golden heart and the Gate's blossom crown are tap areas too; drifting petals wake with beat 4; the level-up moment stands on a little flower isle; the top-bar icons stay the app's own (PTL-200)
 
 ## QA test points
 

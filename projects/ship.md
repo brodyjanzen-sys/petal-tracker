@@ -6,7 +6,7 @@ lead: brody
 status: planned
 initiative: bloom-1
 horizon: now
-target: null
+target: 2026-12-24
 milestones:
   - name: "M1 First Bloom"
     description: "First install: signing with Brody's Apple ID, a build on his phone, the Developer Program decision."
