@@ -1,7 +1,7 @@
 ---
 id: PTL-197
 title: "The Home Isle blooms: reskin the Isle, Journey, close-ups and dock in the Blossom Isles look"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -457,3 +457,4 @@ Brody tried it on the test link and said "happy" (round 5). What changed from th
   Reviewed: every web/src and web/test change (places, restore, heart, strings, app, dom, home, heartBloom, heartMoment, world, isleArt, blossom, vignettes, postcard, styles.css: tokens, Reduce Motion list, no filters). Skipped as reference-only (not built): the handoff boards, blossom-tokens.json, canvas.json, generator/*.py, renders/*.png. Checked: every close-up tap hook kept (bud/open/back/scrap/music/resume, 3 vase tiers); the also-areas don't overlap the stones; the night status bar keeps its colour (--sky-top under moon = the old value); new loops all in the Reduce Motion lists; hex only in token definitions.
   Vibe check: girly (sakura, gold, lilac) · chill (soft gradients, open sky) · relaxing (every place where she knows it) · fun (tulip-dome tower, leaf bridge, Petal napping) — no Calm Contract risk found.
 - 2026-11-07 11:28 · claude · plan revised
+- 2026-11-07 11:28 · claude · status: In Review → Ready to Merge
