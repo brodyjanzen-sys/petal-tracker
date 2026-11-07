@@ -331,6 +331,61 @@ The earlier deviations — one tree in colour at the arrival, the pale sky, blur
 - **Petal Steps' night secret** stays native, for Christmas (by key only).
 - Labels: `playtest`.
 
+
+### As built (folded in at the implement pass, 2026-11-07)
+Parts 1–6 are built as planned. Where the build settled a detail the plan left open, or differs from it:
+- **Where the code lives.**
+  - The shared drawing context (id prefix, mirrored light) is `web/src/ui/paint.ts`.
+  - The Road's shared parts (stones, mist, clearings) are `web/src/ui/roadArt.ts`.
+  - The Road data is `ROADS`, `worldForChapter`, `perchOn`, `stepsUnitPx` and `GATE_PERCH` in `places.ts`.
+  - `PETAL_STEPS`, `placeForChapter`, `flavoursAt` and `distantSteps` are in `restore.ts`.
+  - Dawn Garden's markup is byte-identical to PTL-197's; full snapshots are in `web/test/fixtures/`.
+- **The bed.**
+  - A place file may name its own bed (Petal Steps: rain). Otherwise the track's own bed plays, so the Home Isle keeps exactly what it has today.
+  - A board keeps the bed of the world it was opened from.
+  - A bed change during a track switch waits for the new track. The old bed is stopped and disconnected.
+- **The flavours.**
+  - `dove` sets the doves' own ambience instead of raising the finches' rate.
+  - Rain droplets come at least as often as `drops`. This also adds droplets to Dawn Garden's beats 2–7 when Lavender Rain is playing.
+- **The Home Isle in Chapter 2.** All its stones are bloomed and Petal waits by the Gate, as on the DistantIsle board. A finished place's halos stay lit but still (`.passed`), so idle cost matches staging.
+- **Dawn Garden's finale.**
+  - She now stays on the restored Dawn Garden with the Road onward showing, instead of the old path resetting.
+  - Her next stone (or Petal) then crosses to Petal Steps before any board opens, so she sees it pale first.
+  - The distant isle appears at the end of that finale.
+  - PTL-195 shapes the arrival around this.
+- **During an arrival,** the stone's own place holds the Road, because her save has already moved on.
+- **The crossing.**
+  - Out to Petal Steps it takes 0.62 + 0.88 s; back takes 0.5 + 0.7 s.
+  - There is about 0.25 s of empty sky under the mist between the two worlds.
+  - Home's words return only as Dawn Garden reappears.
+  - With Reduce Motion it's a 0.6 s cross-fade.
+  - The Petal Steps drawing (127 KB) is built once, before the first crossing moves.
+- **The board deviations** are listed in the handoff README (`design/handoffs/2026-11-05-petal-steps/`). Beyond the plan's six:
+  - stone 9 is nudged to (244, 214), as well as stone 6 to (301, 313);
+  - light comes from the upper right, so the sun and the Road's light wash move right at Petal Steps;
+  - the third lantern and the upper arch are drawn in front of stones 7–8, as on the boards;
+  - Petal is drawn at the app's own size.
+- **Dev rows.**
+  - The Road title names the place Dev · Place shows.
+  - A Dev · Isle preview is heard everywhere, and the distant isle follows it.
+  - In Chapter 2 onward, Dev · Isle acts on Petal Steps; set Dev · Place to Dawn Garden to preview Dawn Garden.
+  - QA hooks: `__petal.cross()` and `__petal.devPlace(id)`.
+- **The Chime Tree's boughs** carry `data-b` 1–9 for PTL-195.
+- **Numbers (WebKit, the world on screen).**
+  - Petal Steps: 367 painted shapes (the Home Isle has 441), 24 loops at beat 9 (Home has 26), 28 gradients, 0 filters, 127 KB of markup.
+  - The distant miniature adds 24 shapes to Home.
+  - Soak I (20 crossings each way, then idle): memory flat, live sounds peak at 24 and settle at 11.
+  - Soak D (idle Home) and G (glides) match staging.
+  - Petal Steps idles at about 47% GPU, the same as the Dawn Garden Road always has. In WebKit any motion repaints the whole SVG. Nobody has measured it on her iPhone yet.
+- **Listen check (counters).** Each beat changes exactly its own voice, in both Lavender Rain and Dawn Garden's track. Zero notes out of key across all 20 beats. Live sounds peak at 16.
+- **After the code review (d6ff752).**
+  - "Staying on the finished place" is derived from where she is and her Journey (`stayingIn` in `places.ts`), never stored.
+  - An arrival holds the Road for its whole moment; Back and taps wait.
+  - The arrival owns the sky's sakura: they join at beat 1's wash.
+  - A bed change made while the audio clock is stalled waits until the clock moves, then plays.
+  - Dev · Place on the Road swaps the place in place, with no crossing.
+  - The VoiceOver label for Petal Steps and the Home title read the one list of place names (`ROAD_PLACES` in `puzzles.ts`), so a rename is one edit.
+
 ## Activity
 
 - 2026-11-02 21:48 · game-designer · created in Backlog
@@ -421,3 +476,4 @@ The earlier deviations — one tree in colour at the arrival, the pale sky, blur
   - web 419/419, typecheck, build
   - soak I and a short D unchanged
   - the crossing, an arrival and the distant isle re-shot and read
+- 2026-11-07 15:37 · claude · plan revised
