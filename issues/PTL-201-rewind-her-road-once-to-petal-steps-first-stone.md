@@ -59,8 +59,93 @@ Vibe: chill · fun. The journey goes on in a new world, and nothing is lost but 
 
 ## Plan
 
-_No plan yet._
+### Approach
+Her v0.3.0 build already names the chapters after Dawn Garden (Petal Steps, Mist Lake…), but draws them with the Home Isle's borrowed path. She is partway up "Petal Steps" now (Brody, 2026-11-07). If nothing changes, the big release would drop her halfway into, or past, a place she has never seen wake. This ticket gives her Road one gentle, one-time step back to Petal Steps' first stone, and keeps everything else.
+
+**One rewind, in the save's cleaner.** Every save passes through the cleaner (`sanitize`): her save as it loads, the stored copy merged in when she saves, and an imported backup. The rewind lives there, so every path gets it. Both sides of a merge are then already rewound before the "the journey only moves forward" rule compares them.
+
+What the rewind does to a save that isn't marked yet:
+- **The Road:** Chapter 2 or later (code: `journey.chapter ≥ 1`) becomes Petal Steps stone 1 (`{chapter: 1, step: 0}`). A save still in Dawn Garden is left as it is.
+- **Postcards:** cards for places from Petal Steps on are removed. Dawn Garden's stays.
+- **Petal's welcome** ("Shall we go on?", `petal.arrived`) drops back to Petal Steps, so his welcomes for the places she'll redo come back. Petal Steps itself gets PTL-195's arrival line instead.
+- **A half-finished Road board** (an unsolved `journey:c:s` from Petal Steps on; there's at most one) is re-keyed to `journey:1:0`, with her digits kept. The resume pointers (`current`, `quietCurrent`) follow it. If it's far harder than stone 1 and under half done, PTL-191's existing rule swaps it quietly.
+- **Kept as they are:**
+  - petals and Bloom, days, garden flowers, unlocked songs and colours;
+  - profile, settings, tutorial;
+  - the easing (`adapt`);
+  - `seen`, so replayed stones pick puzzles she hasn't solved where a stone has alternates.
+- **Then the save is marked.**
+
+**The mark** is a single tutorial-tip key (`tutorial.tips.roadrewind = 1`), not a new field. v0.3.0's own cleaner keeps tip keys, and its merge unions them, so an old copy left open can't wipe the mark and make the rewind run again.
+- A brand-new save is born marked, so a new player is never touched.
+- A backup exported before the release has no mark, so restoring it rewinds it the same way.
+
+**The arrival follows by itself.** PTL-195 plays its arrival "the first time she opens the Road there" for a place whose arrival she hasn't seen. After the rewind she is at Petal Steps stone 1, all pale, so the arrival plays. Her Home Isle stays in full colour: Dawn Garden is finished.
+- PTL-180's derived stay applies: she stands on restored Dawn Garden with the Road onward, and her stone crosses to Petal Steps.
+- **Coordination with PTL-195:** its arrival must also play at Petal Steps stone 1 when no Dawn Garden finale came just before (the rewound case), not only "right after the finale" or "partway up". This note goes on PTL-195 when this plan is written.
+
+**Out of scope:**
+- any other reset (Brody: "Only her Road");
+- any words about the rewind (none are needed; the arrival is the moment);
+- carrying web progress to the native app (PTL-184).
+
+### Files / areas
+- `web/src/rewind.ts` (new): `rewindRoad(save)`, pure and unit-testable. It does the five steps above and returns the save marked. `ROAD_REWIND_KEY = 'roadrewind'`.
+- `web/src/store.ts`:
+  - `sanitize` calls `rewindRoad` after cleaning, when the raw save has no mark;
+  - `fresh()` is born marked;
+  - `merge` already unions tips;
+  - export and import already go through `sanitize`.
+- `web/src/keepsakes.ts`: a small helper to drop cards from a chapter on (the scrapbook is checked for duplicates when cards are earned again).
+- `web/test/rewind.test.ts` (new); `web/test/store.test.ts` (extended).
+- `docs/devlog.md`; the release checklist note.
+
+### Non-code steps
+- **Brody, before the release:**
+  - On her phone, open Settings → Backup → Save and keep the file somewhere private. It holds her name and picture.
+  - The file is the way back if anything ever went wrong.
+- **Brody, at the release:** be next to her the first time she opens it. The Isle has bloomed, and her journey goes on at Petal Steps.
+- **Playtest after the release:**
+  - the arrival plays;
+  - Petal Steps is pale with stone 1 glowing;
+  - her garden, Bloom and songs are as she left them;
+  - Dawn Garden's postcard is still in the scrapbook.
+
+### Branch
+`fix/ptl-201-road-rewind`, from `staging` after PTL-180 merges, and squash-merged back. It can be built alongside PTL-195, since the files don't overlap. It reaches her only in the big release, with PTL-197, PTL-180 and PTL-195.
+
+### QA
+- **Unit tests (`bun test`), each on a save in v0.3.0's shape:**
+  - (Chapter 2, stone 6) → `{1, 0}`; petals, days, games, profile, settings, scrapbook (Dawn Garden) and tips are otherwise identical.
+  - Still in Dawn Garden (`{0, 7}`) → unchanged, and marked.
+  - `{3, 2}` holding the Petal Steps and Mist Lake postcards → `{1, 0}`, those two cards gone, Dawn Garden's kept, `petal.arrived` ≤ 1.
+  - Running the cleaner twice gives the same result.
+  - A marked save at `{1, 4}` merged with an unmarked older copy at `{1, 6}` → stays `{1, 4}` (the old copy is rewound before the compare).
+  - A fresh save that walks to `{2, 0}` and is cleaned again is never rewound.
+  - `importJSON` of an unmarked backup → rewound.
+  - A half-finished `journey:1:5` board → `journey:1:0` with the same values, and `current` follows. A solved one is left alone.
+  - The mark survives v0.3.0's cleaner and merge, tested against the old functions copied from `main`.
+- **Gate:**
+  - `scripts/tk validate`
+  - tk tests
+  - web `bun test`, `bun run typecheck`, `bun run build`
+  - engine tests
+- **Screenshots** (Playwright WebKit with the iPhone 15 Pro profile, plus Chrome at 375 and 430), with a seeded save in the shape of hers (Chapter 2 partway, Bloom ~12, a month of garden, Dawn Garden's postcard). I open and read each one:
+  - Home in full colour, before and after;
+  - the Road: PTL-195's arrival frames, then Petal Steps pale with stone 1 glowing (once PTL-195 is on the combined test link);
+  - the scrapbook with Dawn Garden's card;
+  - Settings showing the same Bloom;
+  - no console errors.
+- **Test link:** the rewind runs on Brody's own test-link save too, which is how he tries it.
+
+### Vibe check
+- **Chill:** nothing she has made is lost: her garden, her Bloom, her songs, her picture.
+- **Fun:** the next thing she sees is a whole new place waking up, with its arrival.
+- **Relaxing:** no words and no notice. The arrival frames it.
+- **Girly:** her scrapbook and garden stay full.
+- **Calm risk:** her Road dots go back, and that could read as a loss. The arrival frames it as new, and Brody is next to her for the first look.
 
 ## Activity
 
 - 2026-11-07 16:04 · claude · created in Todo
+- 2026-11-07 16:06 · claude · plan written
