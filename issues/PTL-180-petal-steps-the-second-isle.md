@@ -1,7 +1,7 @@
 ---
 id: PTL-180
 title: "Petal Steps: the second isle"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -21,11 +21,11 @@ As Player One, I want to cross the bridge from Dawn Garden into Petal Steps and 
 
 ## Acceptance criteria
 
-- [ ] Petal Steps per world-bible §3.2 in the Blossom Isles look (the approved Petal Steps boards): three flower tiers on one stem, two flights of rounded stone steps, the petal waterfall into a pool, the dew stream, stone lanterns, two flower arches (one with a wind chime), blossom trees, doves, and the Chime Tree with nine chimes on the top tier; Lavender Rain + ambience, 9 restore beats (PTL-179's beats file), inhabitants, keepsake
-- [ ] The crossing from Dawn Garden through the Gate on every visit (under ~1.5 s; Reduce Motion cross-fade); Dawn Garden's drawing unchanged from PTL-197's
-- [ ] Postcard on finale (with PTL-183's scrapbook); after the finale she stays on the restored Petal Steps with the Road running on into the mist
-- [ ] Petal Steps seen in the distance from the Home Isle, waking with her (not tappable until PTL-182)
-- [ ] Split (Brody, 2026-11-04): the arrival vignette and the Chime Tree's finale are PTL-195; both reach her in one release
+- [x] Petal Steps per world-bible §3.2 in the Blossom Isles look (the approved Petal Steps boards): three flower tiers on one stem, two flights of rounded stone steps, the petal waterfall into a pool, the dew stream, stone lanterns, two flower arches (one with a wind chime), blossom trees, doves, and the Chime Tree with nine chimes on the top tier; Lavender Rain + ambience, 9 restore beats (PTL-179's beats file), inhabitants, keepsake
+- [x] The crossing from Dawn Garden through the Gate on every visit (under ~1.5 s; Reduce Motion cross-fade); Dawn Garden's drawing unchanged from PTL-197's
+- [x] Postcard on finale (with PTL-183's scrapbook); after the finale she stays on the restored Petal Steps with the Road running on into the mist
+- [x] Petal Steps seen in the distance from the Home Isle, waking with her (not tappable until PTL-182)
+- [x] Split (Brody, 2026-11-04): the arrival vignette and the Chime Tree's finale are PTL-195; both reach her in one release
 
 ## QA test points
 
@@ -485,3 +485,4 @@ Parts 1–6 are built as planned. Where the build settled a detail the plan left
   Reviewed: web/src/ui/home.ts (worlds, crossing, arrival, stay), audio/engine.ts + soundscape.ts (bed swap, wind/dove flavours), restore.ts, places.ts, main.ts, sheets.ts. Skimmed: petalSteps.ts / paint.ts / roadArt.ts / world.ts / canvas.ts (drawing data, covered by the art-tag, budget and byte-identical snapshot tests), styles.css, tests, the handoff bundle (binary renders skipped).
   Kept by design: the finale postcard on Petal Steps flies toward the Home Isle's Teahouse point on the drawing on screen (commented '(toward home)'; Brody tried it).
   Vibe check: girly · chill · relaxing · fun — a whole new flower-tiered place to wake under soft rain and wind chimes; the crossing stays ~1.5 s, Reduce Motion cross-fades, no new words, no failure or pressure.
+- 2026-11-07 16:11 · claude · status: In Review → Ready to Merge
