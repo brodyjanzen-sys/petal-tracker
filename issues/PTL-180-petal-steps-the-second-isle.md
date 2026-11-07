@@ -1,7 +1,7 @@
 ---
 id: PTL-180
 title: "Petal Steps: the second isle"
-status: In Progress
+status: QA
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -478,3 +478,4 @@ Parts 1–6 are built as planned. Where the build settled a detail the plan left
   - the crossing, an arrival and the distant isle re-shot and read
 - 2026-11-07 15:37 · claude · plan revised
 - 2026-11-07 15:37 · claude · status: Ready for Development → In Progress
+- 2026-11-07 16:08 · claude · status: In Progress → QA
