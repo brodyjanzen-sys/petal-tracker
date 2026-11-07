@@ -486,3 +486,4 @@ Parts 1–6 are built as planned. Where the build settled a detail the plan left
   Kept by design: the finale postcard on Petal Steps flies toward the Home Isle's Teahouse point on the drawing on screen (commented '(toward home)'; Brody tried it).
   Vibe check: girly · chill · relaxing · fun — a whole new flower-tiered place to wake under soft rain and wind chimes; the crossing stays ~1.5 s, Reduce Motion cross-fades, no new words, no failure or pressure.
 - 2026-11-07 16:11 · claude · status: In Review → Ready to Merge
+- 2026-11-07 16:11 · claude · comment: merged to staging as 8ef563e (Brody: happy, round 5 batch). Playtest on her phone after the one big web release (with PTL-195 and PTL-201).
