@@ -150,3 +150,4 @@ What the rewind does to a save that isn't marked yet:
 - 2026-11-07 16:04 · claude · created in Todo
 - 2026-11-07 16:06 · claude · plan written
 - 2026-11-07 16:06 · claude · status: Todo → Awaiting Approval
+- 2026-11-07 16:06 · brody · comment: Brody (2026-11-07, chat): she's gotten quite far, so reset at the big web release. Chose: only her Road (keep everything else); she's on Petal Steps (Chapter 2) in v0.3.0; the flower look waits so PTL-197 + PTL-180 + PTL-195 + this reach her together in one big release. Plan approved in chat ('approve').
