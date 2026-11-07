@@ -1,7 +1,7 @@
 ---
 id: PTL-197
 title: "The Home Isle blooms: reskin the Isle, Journey, close-ups and dock in the Blossom Isles look"
-status: In Progress
+status: QA
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: feat/ptl-197-blossom-isles
 created: 2026-11-05
-updated: 2026-11-06
+updated: 2026-11-07
 ---
 
 ## User story
@@ -429,3 +429,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-06 07:58 · claude · comment: /code-review (high, once): 10 findings, all fixed in acdf6ed — (1+5) the Heart Bloom's stir pivoted on the old PTL-178 root via a stale CSS rule → origin now set inline from HEART_ROOT, CSS copies deleted; (2) postcard birds painted black outside .world → own stroke (var(--ink-soft)); (3) postcard picture built lazily and trimmed (250 → 213 shapes, 65.9 → 42.1 KB per card); (4) the golden heart and the Gate's blossom crown now reach their places (Place.also; no stolen taps); (6) status-bar colours read once per theme change, not per view change; (7–10) shadowed f → flower, roadOnward() art → roadOnwardArt(), haze via the shared gradient table, geometry imported from places.ts. New tests fail on b18bb53 (4 fail) and pass after. Full text: scratchpad review-PTL-197.md.
 - 2026-11-06 07:58 · claude · comment: As-built notes (fold into the plan at In Review): drifting petals wake with beat 4 (no twin-less pink token); the level-up moment's ground block redrawn as a small flower isle with a golden heart (heartMoment.ts + CSS); mist opacity .9/1 (puffs are faint); stonePerch/journeyZoom moved to places.ts; heart tap point (196,261) + golden-heart area (196,302) r28, Gate crown area (275,205) r26; current stone's dotted ring reuses its halo; Bloom chip petals bloom-pink on Home via --lf-on/--lf-off; music-box lid opens on arrival, notebook page turns; postcard crop CARD_VIEW; tint-* palettes re-point bloom tokens by role; faded mist/Road/unreturned magic go visibility:hidden after their fade (idle GPU). Kept: top-bar icons are the app's own (board differs — follow-up). Give-way used: the Sunlit Spot meadow's 7 tiny flowers, one thin cloud wisp, the stones' gloss stroke.
 - 2026-11-06 07:58 · claude · status: Ready for Development → In Progress
+- 2026-11-07 11:21 · claude · status: In Progress → QA
