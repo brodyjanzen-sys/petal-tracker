@@ -1,7 +1,7 @@
 ---
 id: PTL-201
 title: "Rewind her Road once to Petal Steps' first stone at the big web release"
-status: Todo
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -149,3 +149,4 @@ What the rewind does to a save that isn't marked yet:
 
 - 2026-11-07 16:04 · claude · created in Todo
 - 2026-11-07 16:06 · claude · plan written
+- 2026-11-07 16:06 · claude · status: Todo → Awaiting Approval
