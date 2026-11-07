@@ -1,7 +1,7 @@
 ---
 id: PTL-197
 title: "The Home Isle blooms: reskin the Isle, Journey, close-ups and dock in the Blossom Isles look"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -431,3 +431,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-06 07:58 · claude · status: Ready for Development → In Progress
 - 2026-11-07 11:21 · claude · status: In Progress → QA
 - 2026-11-07 11:26 · claude · comment: QA gate (round 5, rebased onto staging cea897e → tip d06813d): tracker valid · tk 13/13 · web 370/370 · typecheck clean · build ok (app-16bt3z0k.js — byte-identical to the test link Brody tried) · engine 92/92. WebKit iPhone-15-Pro screenshots re-read: Home colour / pale / beat 5 / Moonlight nap, Sunlit Spot, Teahouse warm+cold (dawn, moon), dock, Heart Bloom 1/5/12/20 with and without a picture (golden heart, no silhouette), level-up moment, daily board unchanged; no console errors.
+- 2026-11-07 11:26 · claude · status: QA → In Review
