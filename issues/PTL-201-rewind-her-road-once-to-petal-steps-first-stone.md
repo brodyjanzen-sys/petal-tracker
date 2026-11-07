@@ -158,3 +158,14 @@ What the rewind does to a save that isn't marked yet:
   Gate: web 442/442 (staging 419) · typecheck · build 542 KB app · tk 13/13 · tracker valid · engine 92/92. Fail-before shown: the rewind suite against the pre-change store 8 pass / 12 fail; without the mark 12/8; each review-fix test fails with its fix undone (3 fail) and passes with it.
   Screenshots read (WebKit iPhone 15 Pro + Chrome 375/430), a v0.3.0-shaped save (Bloom 12, 31 garden days, Dawn Garden's card, half-done journey:1:5): Home in full colour with Petal Steps far off; the Road at Petal Steps all pale, stone 1 glowing; Settings Bloom 12 and all colours; a {3,2} save keeps only Dawn Garden's card; an unmarked backup restored on a new phone is rewound. No console errors. In the app: reload never rewinds again; import rewinds.
   As built beyond the plan: the mark's value is the rewind time; __petal.resetTutorial keeps the mark; tests live in web/test/rewind.test.ts (store.test.ts doesn't exist); 6 existing tests now carry the mark or expect the rewind (none weakened).
+- 2026-11-07 16:34 · claude · comment: /code-review (high) on staging...fix/ptl-201-road-rewind: 10 findings — 6 fixed, 4 kept by design. /security-review not run: no networking, iCloud or file-import parsing changes, and no personal data is read or written (profile/picture untouched); the import path only gains the same sanitize step.
+  Fixed:
+  - [HIGH] a save whose tutorial was damaged could lose the mark and be rewound a second time → only a whole (or absent) tutorial can be rewound; restore.test's damaged-save case restored to tutorial:'x'.
+  - [MEDIUM] the resume note after a restart pointed at the moved board's old key → resumeKey() finds it at journey:1:0.
+  - [MEDIUM] an unsolved journey:1:0 could be overwritten by the moved board → it's kept.
+  - [LOW] restore.ts's 'only moves forward' note now names the rewind; the v0.3.0 fixture's note says its helpers are live (unchanged since 1474ed9); a test name.
+  Kept by design:
+  - An old v0.3.0 copy left open in another tab could undo the rewind (its merge keeps the further Road). On her phone the home-screen app is one page and the update reloads it in place (v0.3.0 saves on pagehide before the new build loads and rewinds), and Brody is with her at the first open. A new storage key would fix it but adds risk to her save for a near-impossible case.
+  - The moved board keeps its givens and tier; if it's far harder than stone 1 and under half done, PTL-191's startup rule swaps it for an easier board — as the approved plan says. Acceptance wording to be aligned at review.
+  - petal.arrivals clamp: inert until PTL-195 keeps the field; checked on the combined test branch.
+  - Tier marker/reward of a moved board: its honest tier.
