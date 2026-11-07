@@ -352,3 +352,57 @@ The earlier deviations — one tree in colour at the arrival, the pale sky, blur
 - 2026-11-05 22:11 · brody · comment: Plan approved in chat (2026-11-05: 'commit, approve') — the Blossom rewrite; builds after PTL-197 merges.
 - 2026-11-05 22:11 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-07 11:30 · claude · branch: none → feat/ptl-180-petal-steps
+- 2026-11-07 15:37 · claude · comment: Implement pass (parts 1–6), on feat/ptl-180-petal-steps off staging 4f7df65. Built by the art director in a worktree; the reviews and checks were run by the orchestrator.
+
+  Commits:
+  - d6e3342 nine beats, rain bed, wind chimes and doves; one Road per place
+  - d848506 the Road's shared parts draw Dawn Garden unchanged
+  - 8b69423 Petal Steps drawn in Blossom (three tiers, the Chime Tree, postcard, distant miniature)
+  - 0dbf2e9 the per-place Road: cross there and back, stay after the finale, see it from home
+  - 6dcee52 the distant isle reads at quarter size
+  - e37dee5 the handoff design/handoffs/2026-11-05-petal-steps/ (11 boards, canvas.json, renders, deviations)
+  - 86cc917 Dawn Garden's finale crosses on to Petal Steps; soak variant I; as-built docs (world-bible, audio.md §4c)
+  - de77405 a finished place rests quietly; the drawing is built before the crossing moves
+  - d6ff752 the code-review fixes
+
+  Gate (on try/web-m1-first-bloom, tree identical to the branch):
+  - tracker valid
+  - tk 13/13
+  - web 419/419 (staging 370)
+  - typecheck clean
+  - build: 540 KB app · 144 KB css
+  - engine 92/92
+
+  Dawn Garden's markup is byte-identical to PTL-197's (snapshot tests, normal and flat).
+
+  Budget (WebKit):
+  - Petal Steps: 367 painted shapes (Home 441), 24 loops at beat 9 (Home 26), 28 gradients, 0 filters.
+  - Home with the distant miniature: +24 shapes.
+
+  Soak (WebKit, iPhone 15 Pro, 4 min):
+  - I: memory flat 193→211 MB, DOM flat, live sounds peak 26, settle 10.
+  - D and G match staging, after de77405 stopped a finished place's halos looping.
+  - Petal Steps idles at about 46% GPU. That's the same as staging's Dawn Garden Road, because WebKit repaints the whole SVG for any motion. It hasn't been measured on her iPhone; that's the number to watch.
+
+  Listen check (counters): each beat changes exactly its own voice, in Lavender Rain and in Dawn Garden's track. 0 notes out of key across 20 beats. Peak 16 live sounds.
+
+  Screenshots read against the boards:
+  - beats 0/5/9 dawn and 9 Moonlight
+  - beats 1–9, the upward petals, the mint theme, Moonlight 0
+  - the crossing there and back, plus Reduce Motion
+  - the distant isle at (1,0), (1,5), (2,0), dawn and night
+  - the postcard in the finale and on its scrapbook page
+  - the end of the finale
+  - Chrome at 375 and 430
+  - an arrival and the Dev · Place swaps
+  No console errors.
+
+  Calm read: no new words (Petal's line already existed; only the ?dev row labels are new). No badges or counts, no hex in the art, no filters. Reduce Motion cross-fades the crossing and stills every new loop.
+
+  The plan drifted on details; they are folded into the plan's "As built" section. The ones Brody should feel:
+  - After Dawn Garden's finale she stays on the restored Dawn Garden, and her next stone crosses to Petal Steps.
+  - The Home Isle in Chapter 2 has all its stones bloomed, with Petal waiting by the Gate.
+
+  Ideas noted, not built:
+  - A static-scenery layer could cut idle GPU on every place.
+  - Staging's Dawn Garden Road light wash has a hard edge at about y=59.
