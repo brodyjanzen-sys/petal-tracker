@@ -1,7 +1,7 @@
 ---
 id: PTL-180
 title: "Petal Steps: the second isle"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -480,3 +480,4 @@ Parts 1–6 are built as planned. Where the build settled a detail the plan left
 - 2026-11-07 15:37 · claude · status: Ready for Development → In Progress
 - 2026-11-07 16:08 · claude · status: In Progress → QA
 - 2026-11-07 16:10 · claude · comment: QA gate (Brody: happy, round 5) on the tip rebased onto staging 8df29ae (14027f3): tracker valid · tk 13/13 · web 419/419 · typecheck clean · build 540 KB app / 144 KB css (app-27t81b2v.js, app-eqykw05w.css — byte-identical to the test link Brody tried) · engine 92/92. WebKit (iPhone 15 Pro) screenshots read: Petal Steps beat 0 and 5 at dawn, beat 9 Moonlight with the Road running on, Home at (1,5) with the distant isle half awake. Budget at beat 0: 329 painted shapes, 0 filters. No console errors.
+- 2026-11-07 16:10 · claude · status: QA → In Review
