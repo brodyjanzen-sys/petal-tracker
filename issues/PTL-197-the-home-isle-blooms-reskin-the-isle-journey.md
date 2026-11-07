@@ -415,6 +415,26 @@ Approving this plan approves these boards as the source; Brody approved the look
 5. **The level-up moment's backdrop** takes the Blossom sky.
 6. **PNG renders** go in the handoff (about 3–4 MB).
 
+
+### As built (folded in at In Review, 2026-11-07)
+Brody tried it on the test link and said "happy" (round 5). What changed from the plan as written:
+- **The drifting petals wake with beat 4**, with the old tree's blossom. There is no pink token without a twin, so they can't be untagged decoration.
+- **The level-up moment's ground** is redrawn as a small flower isle with a golden heart (`heartMoment.ts` and CSS). The plan said this file needed no change.
+- **The mist** is at opacity .9/1, because the gradient puffs are fainter than the old blurred veil.
+- **`stonePerch` and `journeyZoom`** moved into `places.ts` too, beside `NAP` and `PATH_FOCUS`.
+- **Tap points.** The Heart Bloom's head is (196, 261). Two extra tap areas (`Place.also`, which never steal taps from other places):
+  - the golden heart at (196, 302), r 28, also opens her Bloom;
+  - the Gate's blossom crown at (275, 205), r 26, also opens the Journey.
+- **The current stone's dotted ring** reuses its halo, so it adds no shape.
+- **The Bloom chip's petals** are bloom pink on Home (`--lf-on` / `--lf-off`). The board's chip keeps her theme's colour.
+- **Arrival touches.** The music box's lid opens when she arrives, and the notebook's page turns.
+- **The postcard** uses its own crop (`CARD_VIEW`). Its picture is built the first time a card needs it, then kept. It has 213 shapes, about 42 KB a card. The `tint-*` palettes re-point bloom tokens by role.
+- **Faded parts stop being painted.** Once the mist, the Road and any magic not yet back have faded out, they go `visibility:hidden`. This is for idle GPU.
+- **Kept as is:** the top-bar icons are still the app's own, not the Icons board's (follow-up PTL-200).
+- **What gave way** to stay in budget: the Sunlit Spot meadow's 7 tiny flowers, one thin cloud wisp, and the stones' gloss stroke.
+- **The numbers.** Staging's richest Isle: 442 painted shapes, 26 loops, 2 blurs and 32 CSS-filtered elements. This branch: 441 shapes, 26 loops, 0 filters, 37 gradients. Running animations 31 → 22. WebKit soak: GPU memory about 50 MB lower. Idle GPU is 33% against 29% — the one number to watch on her phone.
+- **Safari check (step 1):** WebKit does fade a gradient's `stop-color`, so the fallback wasn't needed.
+
 ## Activity
 
 - 2026-11-05 21:36 · claude · created in Todo
@@ -435,3 +455,4 @@ Approving this plan approves these boards as the source; Brody approved the look
 - 2026-11-07 11:27 · claude · comment: branch-review · feat/ptl-197-blossom-isles @ d06813d · no findings
   Reviewed: every web/src and web/test change (places, restore, heart, strings, app, dom, home, heartBloom, heartMoment, world, isleArt, blossom, vignettes, postcard, styles.css: tokens, Reduce Motion list, no filters). Skipped as reference-only (not built): the handoff boards, blossom-tokens.json, canvas.json, generator/*.py, renders/*.png. Checked: every close-up tap hook kept (bud/open/back/scrap/music/resume, 3 vase tiers); the also-areas don't overlap the stones; the night status bar keeps its colour (--sky-top under moon = the old value); new loops all in the Reduce Motion lists; hex only in token definitions.
   Vibe check: girly (sakura, gold, lilac) · chill (soft gradients, open sky) · relaxing (every place where she knows it) · fun (tulip-dome tower, leaf bridge, Petal napping) — no Calm Contract risk found.
+- 2026-11-07 11:28 · claude · plan revised
