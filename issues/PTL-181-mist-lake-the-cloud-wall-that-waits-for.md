@@ -1,15 +1,15 @@
 ---
 id: PTL-181
-title: "Mist Lake: the third isle"
+title: "Mist Lake: the third isle (the place)"
 status: Backlog
 priority: high
 project: web
 milestone: M1 First Bloom
-labels: [design, audio, feature]
+labels: [design, audio, feature, delight, playtest]
 assignee: art-director
 estimate: 5
 parent: null
-blocked_by: [PTL-180]
+blocked_by: [PTL-180, PTL-195]
 branch: null
 created: 2026-11-02
 updated: 2026-11-07
@@ -560,3 +560,6 @@ into `staging`. The second ticket branches from `staging` after this one merges.
 - 2026-11-05 07:52 · claude · comment: Acceptance updated (Brody, 2026-11-04): Mist Lake's finale has no illusion (the 'Mirror' that reflects a different isle is out); see the world bible's new Mist Lake finale.
 - 2026-11-07 17:43 · brody · comment: Brody (2026-11-07, chat): 'approved' — the draft plan's recommended answers: split like Petal Steps (the place, 5 + arriving at Mist Lake & the Duet, 3, one release); each hushed stone still adds one quiet voice, the Rush is a tide not drums; keep Petal's 'Shh… listen.'; after Mist Lake she stays on the restored lake and the Road runs on into the misty sky with each chapter's stones; also blocked by PTL-195. Plans to be refreshed against PTL-180/195 as built before writing.
 - 2026-11-07 17:54 · claude · plan written
+- 2026-11-07 17:54 · claude · title: "Mist Lake: the third isle" → "Mist Lake: the third isle (the place)"
+- 2026-11-07 17:54 · claude · labels: +delight +playtest
+- 2026-11-07 17:54 · claude · blocked_by: +PTL-195
