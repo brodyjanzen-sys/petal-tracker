@@ -21,19 +21,19 @@ As Player One, when the isles bloom, I want my journey to pick up at the first s
 
 ## Acceptance criteria
 
-- [ ] Once only, the first time she opens the big web release:
+- [x] Once only, the first time she opens the big web release:
   - if her Road is past Dawn Garden (Chapter 2 or later), it goes back to Petal Steps' first stone;
   - if she's still in Dawn Garden, nothing changes.
-- [ ] Everything else stays: petals and Bloom level, garden flowers and calendar, unlocked songs and colours, her name and picture, settings, and Dawn Garden's postcard. Her Home Isle stays in full colour.
-- [ ] Postcards for places from Petal Steps on come off, to be earned again with the real pictures. Petal's welcomes for those places come back.
-- [ ] A half-finished Road board isn't lost: it becomes the board for Petal Steps' first stone, with her digits kept.
-- [ ] It never runs twice:
+- [x] Everything else stays: petals and Bloom level, garden flowers and calendar, unlocked songs and colours, her name and picture, settings, and Dawn Garden's postcard. Her Home Isle stays in full colour.
+- [x] Postcards for places from Petal Steps on come off, to be earned again with the real pictures. Petal's welcomes for those places come back.
+- [x] A half-finished Road board isn't lost: it becomes the board for Petal Steps' first stone, with her digits kept. (If it's far harder than stone 1 and under half done, PTL-191's existing rule quietly swaps it for an easier board, as the plan says.)
+- [x] It never runs twice:
   - not after a restart;
   - not when an older copy of the save merges in;
   - a new player is never touched.
 
   A backup from before the release, restored later, is rewound the same way.
-- [ ] The first time she opens the Road afterwards, Petal Steps is all pale and PTL-195's arrival plays.
+- [x] The first time she opens the Road afterwards, Petal Steps is all pale and PTL-195's arrival plays.
 - [ ] Brody backs up her save before the release (Settings → Backup → Save, on her phone).
 - [ ] Must be Done before the big web release (PTL-197 + PTL-180 + PTL-195 together, Brody 2026-11-07).
 
@@ -144,6 +144,16 @@ What the rewind does to a save that isn't marked yet:
 - **Relaxing:** no words and no notice. The arrival frames it.
 - **Girly:** her scrapbook and garden stay full.
 - **Calm risk:** her Road dots go back, and that could read as a loss. The arrival frames it as new, and Brody is next to her for the first look.
+
+### As built (folded in at review, 2026-11-07)
+Built as planned. Where the build settled a detail:
+- **The mark's value** is the time of the rewind (`tutorial.tips.roadrewind`); a brand-new save is born marked.
+- **A damaged save is never rewound.** Only a save whose tutorial came in whole (or had none at all) can be rewound; one whose tips were damaged may have lost the mark, so it is only marked.
+- **Resume follows the moved board:** after a restart, `resumeKey()` finds her open board at `journey:1:0`. An unsolved board already at stone 1 is never overwritten.
+- **Petal's memory:** `petal.arrived` drops to at most 1 and `petal.arrivals` to 0, so PTL-195's arrival plays at Petal Steps (checked with both merged).
+- `__petal.resetTutorial` (QA) keeps the mark.
+- Tests: `web/test/rewind.test.ts`, against v0.3.0's own store and Petal-memory code (`web/test/fixtures/store-v030.ts`, `petal-v030.ts`); six existing tests now carry the mark or expect the rewind (none weakened).
+- **Kept by design (code review):** an old v0.3.0 copy left open in a second tab could undo the rewind. On her phone the home-screen app is one page that updates in place, and Brody is with her at the first open.
 
 ## Activity
 
