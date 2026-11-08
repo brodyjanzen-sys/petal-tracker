@@ -196,3 +196,4 @@ back into `staging`.
   Integration with PTL-201: petal.test's passed-place case is now a post-release (marked) save (d6cd0d4).
 - 2026-11-07 17:35 · claude · status: Ready for Development → In Progress
 - 2026-11-07 20:22 · claude · status: In Progress → QA
+- 2026-11-07 20:25 · claude · comment: QA gate (Brody 'happy' on the round-6 test link; rebased onto staging 416acd5, clean): tracker valid · tk 13/13 · web 439/439 · typecheck · build 556 KB app / 149 KB css · engine 92/92. Screenshots re-read on the rebased build (WebKit iPhone 15 Pro): arrival frames 3–4 dawn, frame 4 Moonlight + Reduce Motion, the Chime Tree in full bloom; arrivals 0→1 saved; DOM back to idle after the Chime Tree. No console errors.
