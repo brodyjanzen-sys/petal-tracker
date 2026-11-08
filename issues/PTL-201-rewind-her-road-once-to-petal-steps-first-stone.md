@@ -1,7 +1,7 @@
 ---
 id: PTL-201
 title: "Rewind her Road once to Petal Steps' first stone at the big web release"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -172,3 +172,4 @@ What the rewind does to a save that isn't marked yet:
 - 2026-11-07 16:34 · claude · status: Ready for Development → In Progress
 - 2026-11-07 20:26 · claude · status: In Progress → QA
 - 2026-11-07 20:28 · claude · comment: QA gate (Brody 'happy' on the round-6 test link; rebased onto staging 7d9207c with PTL-195 merged, clean): tracker valid · tk 13/13 · web 462/462 · typecheck · build 558 KB app / 149 KB css · engine 92/92 (untouched). Screenshots re-read on the rebased build (WebKit iPhone 15 Pro), a v0.3.0-shaped save (Chapter 2 stone 6, Bloom 12, 31 garden days, Dawn Garden's card, half-done journey:1:5): rewound to {1,0} with the board moved to journey:1:0; Home in full colour; the first Road tap plays PTL-195's arrival — Petal Steps pale, stone 1 glowing, 'Oh — listen…'; Settings Bloom 12; a {3,2} save keeps only Dawn Garden's card; walk on + reload never rewinds again; an unmarked backup restored on a new phone is rewound. No console errors. The petal.arrivals clamp is now live with PTL-195 in and the arrival still plays.
+- 2026-11-07 20:28 · claude · status: QA → In Review
