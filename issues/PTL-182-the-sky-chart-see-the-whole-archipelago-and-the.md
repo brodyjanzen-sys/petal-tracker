@@ -421,3 +421,4 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
 - 2026-11-07 17:53 · claude · estimate: 3 → 5
 - 2026-11-07 17:53 · claude · blocked_by: +PTL-181
 - 2026-11-07 17:53 · claude · status: Backlog → Awaiting Approval
+- 2026-11-07 17:53 · claude · comment: Plan written: the 2026-11-05 draft refreshed against PTL-180 as built (and PTL-195's branch); description replaced with the approved acceptance. No change of substance. Two gaps filled: Mist Lake's far isle (from PTL-181) is a door to the chart too; tapping Dawn Garden on the chart lands on the whole Home Isle. Estimate 5 (visits), labels +design +playtest, blocked by PTL-181 (the place, not its arrival).
