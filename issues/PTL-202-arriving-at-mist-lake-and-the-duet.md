@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -223,3 +223,4 @@ Steps' drifting petals.
 - 2026-11-07 17:54 · claude · status: Todo → Awaiting Approval
 - 2026-11-07 17:54 · claude · comment: Split from PTL-181 (Brody, 2026-11-07: 'approved' — split like Petal Steps). Reaches her together with PTL-181 in one release.
 - 2026-11-07 18:54 · brody · comment: Plan approved in chat (2026-11-07: 'approve 181 and 202'), including the six refresh changes listed in chat.
+- 2026-11-07 18:54 · brody · status: Awaiting Approval → Ready for Development
