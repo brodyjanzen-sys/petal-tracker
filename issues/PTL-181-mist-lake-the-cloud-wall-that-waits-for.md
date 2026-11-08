@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-180]
 branch: null
 created: 2026-11-02
-updated: 2026-11-05
+updated: 2026-11-07
 ---
 
 ## User story
@@ -45,3 +45,4 @@ _No plan yet._
 - 2026-11-02 22:17 · claude · title: "Mist Lake + the cloud wall that waits for Christmas" → "Mist Lake: the third isle"
 - 2026-11-02 22:17 · claude · comment: Brody (2026-11-02): no cloud wall — 'open it all'. The whole Road is available in the web app; drop the Christmas cloud-wall scope.
 - 2026-11-05 07:52 · claude · comment: Acceptance updated (Brody, 2026-11-04): Mist Lake's finale has no illusion (the 'Mirror' that reflects a different isle is out); see the world bible's new Mist Lake finale.
+- 2026-11-07 17:43 · brody · comment: Brody (2026-11-07, chat): 'approved' — the draft plan's recommended answers: split like Petal Steps (the place, 5 + arriving at Mist Lake & the Duet, 3, one release); each hushed stone still adds one quiet voice, the Rush is a tide not drums; keep Petal's 'Shh… listen.'; after Mist Lake she stays on the restored lake and the Road runs on into the misty sky with each chapter's stones; also blocked by PTL-195. Plans to be refreshed against PTL-180/195 as built before writing.
