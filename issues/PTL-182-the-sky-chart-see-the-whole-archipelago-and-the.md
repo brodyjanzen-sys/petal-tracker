@@ -5,11 +5,11 @@ status: Backlog
 priority: medium
 project: web
 milestone: M1 First Bloom
-labels: [ui, delight]
+labels: [ui, delight, design, playtest]
 assignee: ios-engineer
-estimate: 3
+estimate: 5
 parent: null
-blocked_by: [PTL-180]
+blocked_by: [PTL-180, PTL-181]
 branch: null
 created: 2026-11-02
 updated: 2026-11-07
@@ -417,3 +417,6 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
 - 2026-11-07 17:43 · brody · comment: Brody (2026-11-07, chat): 'approved' — the draft plan's recommended answers: open it by pinch + a compass rose first in the top row (no dot/badge) + Petal Steps far off above the Gate as a door; places ahead are identical closed buds; visits to passed places in this ticket (estimate 5); also blocked by PTL-181. Plan to be refreshed against PTL-180/195 as built before writing.
 - 2026-11-07 17:53 · claude · plan written
+- 2026-11-07 17:53 · claude · labels: +design +playtest
+- 2026-11-07 17:53 · claude · estimate: 3 → 5
+- 2026-11-07 17:53 · claude · blocked_by: +PTL-181
