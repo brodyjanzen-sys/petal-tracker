@@ -1,7 +1,7 @@
 ---
 id: PTL-195
 title: "Arriving at Petal Steps & the Chime Tree"
-status: Ready for Development
+status: In Progress
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -194,3 +194,4 @@ back into `staging`.
   - [LOW, dev] two quick Chime Tree replays could overlap; replays left Dev rows set; a replay switched the playing track; slow replays desynced boughs from chimes — all fixed (replays change nothing).
   - [LOW] one timing source (chimePlan drives the moment); the bough table moved to pure web/src/boughs.ts; the crossing and the arrival share one landOn() with one offset.
   Integration with PTL-201: petal.test's passed-place case is now a post-release (marked) save (d6cd0d4).
+- 2026-11-07 17:35 · claude · status: Ready for Development → In Progress
