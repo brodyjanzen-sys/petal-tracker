@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-180]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-07
 ---
 
 ## User story
@@ -41,3 +41,4 @@ _No plan yet._
 - 2026-11-02 21:48 · game-designer · created in Backlog
 - 2026-11-02 21:48 · game-designer · blocked_by: +PTL-180
 - 2026-11-02 21:48 · game-designer · comment: From the world bible (docs/game-design/world-bible.md), written after Brody: 'i really want this to feel like a journey, a magical world.'
+- 2026-11-07 17:43 · brody · comment: Brody (2026-11-07, chat): 'approved' — the draft plan's recommended answers: open it by pinch + a compass rose first in the top row (no dot/badge) + Petal Steps far off above the Gate as a door; places ahead are identical closed buds; visits to passed places in this ticket (estimate 5); also blocked by PTL-181. Plan to be refreshed against PTL-180/195 as built before writing.
