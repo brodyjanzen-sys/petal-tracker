@@ -33,8 +33,190 @@ As Player One, I want arriving at Mist Lake to feel like a moment — the Road g
 
 ## Plan
 
-_No plan yet._
+### Approach
+**Split from PTL-181 (Brody, 2026-11-07), exactly as PTL-195 was from PTL-180.** PTL-181 builds Mist Lake itself:
+the place, its nine beats, the hush, the echo, the crossing, the postcard and the Road beyond it. This ticket adds the
+two moments that happen only once: **Mist Lake's own arrival**, in which Petal teaches the echo without words, and
+**the Duet** at its finale. It branches after PTL-181 merges, and the two reach her **together, in one release**.
+
+**Built on PTL-195's machinery, as built.** PTL-195's arrival (`web/src/ui/arrival.ts`, `playArrival`) and its
+`welcome()` in `web/src/ui/home.ts` already play for any place that isn't home; the `arrivals` memory, `arrivalDue`
+and `sawArrival` (`web/src/petal.ts`) already count by chapter; the `Steps` class (taps that move a moment along) and
+the Chime Tree's pattern (`chimePlan` in `web/src/moments.ts`, `chimePhrase` in the engine, `chimeTree` in
+`web/src/ui/moments.ts`) are the template for the Duet. So by the time this ticket starts, Mist Lake already gets
+PTL-195's arrival as it is ("Oh — listen…", the motif's two notes, drifting petals). This ticket makes it Mist Lake's
+own and replaces the plain finale PTL-181 leaves with the Duet.
+
+#### 1. The arrival, Mist Lake's version
+**When it plays** (PTL-195's rules, unchanged):
+- After Petal Steps' finale she rests on the restored Petal Steps (PTL-180's stay). Her **next tap** on the stone or
+  Petal plays Mist Lake's arrival instead of the crossing.
+- That finale stays wordless and keeps Petal Steps' title, because Mist Lake's arrival is still to come (PTL-195's
+  one-line-a-visit rule): "Shh… listen." is that visit's line and the arrival names Mist Lake.
+- Partway into Mist Lake when this ships: the first time she opens the Road there, with her earned beats in colour.
+  Back from a board she solved before seeing it: just before her stone blooms. Past it: never (her back-filled postcard
+  and the distant isle instead).
+- A restart that would land her on Mist Lake's Road before its arrival lands her on the Home Isle; the arrival waits for
+  her tap (`welcomeWaiting`).
+
+**The four beats** (about 8 s; a tap anywhere skips to the fourth):
+1. **The Road glides on.** The golden seed-stones run back into soft clouds; Petal flies ahead trailing light; the
+   Chime Tree's petals drift ahead (PTL-195's road layer, unchanged). The music draws back (`music.hush`).
+2. **The mist parts.** Mist Lake appears, pale and still, exactly as awake as she has made it. **There's no track
+   switch:** Mist Lake has no signature track (`track: null`, so `arrivalTrack` returns nothing) and her choice stays.
+   Instead **the hush lands**: as the place appears under the banks (`landOn` → `soundSync`), the lake bed fades in and
+   PTL-181's hush ceiling settles over two bars.
+3. **Petal teaches the echo without words.**
+   - It glances back and chimes its two rising "look!" notes (`music.petalVoice('up')`).
+   - A beat later **the lake sings them back**: the same two notes, softer and darker, from the other side (PTL-181's
+     echo, booked on the music's grid, so always in key).
+   - Petal blushes, delighted, and says **"Shh… listen."** — one new line, 2 words, in `web/src/strings.ts`
+     (`S.petal.hush`). *Mist Lake* rises in Fraunces italic.
+   - This beat is about a second longer than at Petal Steps, to leave room for the echo.
+4. **Her stone glows, and a ripple spreads from it** across the water: the promise of beat ① (ripples), as Petal
+   Steps' drifting petals promise its first beat. The Road's usual controls return; she taps the stone to play.
+
+- **Reduce Motion:** four cross-fades, nothing moves; the ripple is a soft glow; the notes and their echo are the same.
+- **One line per visit** stays true (PTL-195): Petal's "Shh… listen." is the visit's line, and no other line follows.
+- **Remembered:** `sawArrival` at chapter 2 (code), kept in her backup; a replay from the Dev row saves nothing.
+
+**How it's built:** PTL-195's arrival takes a small per-place style instead of assuming Petal Steps:
+- `web/src/moments.ts`: `arrivalStyle(world)` → the line (`listen` / `hush`), the fourth beat's promise (`petals` /
+  `ripple`) and the beat timings (`ARRIVAL.full` / `.reduced` at Petal Steps; Mist Lake's with the third beat ~1 s
+  longer). Petal Steps' arrival is unchanged.
+- `web/src/ui/arrival.ts`: `ArrivalHooks` gains `promise()` (the fourth beat's petals or ripple) and the line to say.
+- `web/src/petal.ts`: `PetalLine` gains `hush` (said by the arrival, never picked by `pickLine`).
+- `web/src/ui/petalLife.ts`: `petalWelcomes` says the place's line; `lineVoice('hush')` is a new voice, `echo`:
+  Petal's two rising notes plus their echo (`web/src/ui/guide.ts` `SayOpts.voice` gains `'echo'`).
+- `web/src/audio/engine.ts`: `echoPetal()` books the echo of Petal's two notes (the same queue as PTL-181's echoes).
+
+#### 2. The finale — the Duet
+This is the world bible's Mist Lake finale (Brody, 2026-11-04: no illusions). At stone 9, after the stone blooms, the
+path sings and the last colour washes back (the lily rings still closed buds, as the Chime Tree's boughs stay bare
+until they sing):
+1. **The lake falls still** (about 1.5 s). The camera eases in on the pool. Petal flies to a lily pad by the pavilion
+   and settles, listening. Three rings of closed lily buds lie on the water round the pavilion (the pads that drifted
+   in at beat 3; `LILY_RINGS` in `web/src/lilies.ts`, from PTL-181).
+2. **Phrase 1.** The lake sings her first three notes on her track's lead, one a beat; a beat behind, the water answers
+   on the chimes: a canon, two voices, a duet. As the phrase ends, **ring 1's lilies open** and a ripple spreads.
+3. **Phrases 2 and 3** open **rings 2 and 3**. The last note is re-voiced to resolve home, on the tonic, on a downbeat.
+4. **The hush lifts.** From that downbeat her whole track plays (the full song), and the mist rolls back across the lake
+   to show the Road running on into the sky. Petal does its loop of joy, its "look!" notes and a blush, and says the
+   shared finale line, "Oh — it's singing!" (no new words). Then the postcard, then "Cloud Library" is named, and she
+   stays on the restored lake with the Road onward (PTL-181).
+
+- **"Her notes"** are the last nine digits she placed on the ninth Mist Lake board (`recentDigits`, PTL-181, held in
+  memory only, never saved). Each is that digit's note fitted to the chord it sounds on, as a finished row's arpeggio
+  and the Chime Tree's chimes are. If fewer than nine are there (a reload, or a Dev replay), the rest come from her
+  track's melody.
+- **How long:** one note a beat on the music's own grid, so about 12–15 s depending on the track's tempo (the Chime Tree
+  came out at 12–17 s the same way). A tap moves it along.
+- **Cheap:** three one-off ring blooms (transform and opacity on three groups); nine lead notes and nine light echoes
+  (about 5 sounding at once, each cleaning itself up, rung by the engine's tick as the Chime Tree's chimes are); ripples
+  on the shared FX canvas (`FX.ripple`, PTL-181); the mist on the existing `.clear` class; the moment's own small layer
+  built for it and removed after; no work every frame, no blur.
+- **Reduce Motion:** no camera move; the rings cross-fade open in turn, with the same notes.
+
+**How it's built** (the Chime Tree's pattern, as built):
+- `web/src/audio/theory.ts`: `duetNotes(digitNotes, digits, chords, tonic)` — nine lead notes fitted to their chords,
+  the ninth the tonic (like `chimeNotes`).
+- `web/src/audio/engine.ts`: `duet(digits, voices, flavours, lead)` books the nine lead notes on the track's lead and
+  nine echoes a beat behind on the chimes, each kept as a grid step (so a tempo change can't slide them off the beat),
+  and lands the cadence and the full song on the last note's downbeat (PTL-195's `songDue` / `landSong`). Returns each
+  note's delay. QA log: `duetLog`.
+- `web/src/moments.ts`: `duetPlan(delays, { rm, slow })` — the one source of the moment's timing: the rings in order on
+  their phrases' last notes, full colour once, the mist, the end (like `chimePlan`).
+- `web/src/ui/moments.ts`: `duet(h: DuetHooks)`, following its plan with `Steps` (a tap opens the rest at once and moves
+  on).
+- `web/src/ui/home.ts`: the finale picks the place's moment from a small table (Petal Steps → the Chime Tree, Mist Lake
+  → the Duet, others → the plain finale) instead of `w === 'petal-steps'`; `duetMoment()`; the rings stay buds at beat
+  9's wash until the Duet opens them.
+
+### Files / areas
+- `web/src/moments.ts`: `arrivalStyle()`; `duetPlan()`.
+- `web/src/ui/arrival.ts`: the per-place line and fourth-beat promise.
+- `web/src/ui/moments.ts`: `duet()`.
+- `web/src/ui/home.ts`: `welcome()` with the place's style; the finale's per-place moment; `duetMoment()`;
+  `arrivalQA(slow, place)` and `duetQA(slow)`.
+- `web/src/ui/mistLake.ts` (PTL-181's): the rings' bud and open states for the Duet; Petal's perch on the lily pad.
+- `web/src/petal.ts`: `PetalLine` + `hush`. `web/src/ui/petalLife.ts`: the place's line and its `echo` voice.
+  `web/src/ui/guide.ts`: `SayOpts.voice` + `'echo'`.
+- `web/src/audio/theory.ts`: `duetNotes()`. `web/src/audio/engine.ts`: `echoPetal()`, `duet()`, `duetLog`.
+- `web/src/strings.ts`: `S.petal.hush` ("Shh… listen."); Dev row labels (`Mist Lake`, `Duet`).
+- `web/src/main.ts` and `web/src/ui/sheets.ts`: the **Dev · Moments** row gains Mist Lake's arrival and the Duet;
+  `__petal.arrival(slow, place)` and `__petal.duet(slow)`. Neither touches the save.
+- `web/src/styles.css`: the rings opening, the arrival's ripple, Reduce Motion.
+- `web/scripts/soak.ts`: variant **M** extended — Mist Lake's arrival and the Duet replayed 10 times each, alternating,
+  then idle on the restored lake.
+- Tests: `web/test/moments.test.ts` and `web/test/petal.test.ts` (extended), `web/test/audio-lifetime.test.ts`
+  (extended).
+- `docs/game-design/world-bible.md` (§3.3 and §5 "as built" notes), `docs/devlog.md`, the Mist Lake handoff README.
+
+### Design source
+The Mist Lake boards in Blossom (PTL-181's handoff, `design/handoffs/<date>-mist-lake/`, from the canvas "Petal — Mist
+Lake"): `Arrival` (the four frames, the lake's echo of Petal's notes in frame 3) and `Duet1`–`Duet4`. Expected
+deviations: the rings open on the phrases' last notes (the boards are stills); the fourth beat's ripple replaces Petal
+Steps' drifting petals.
+
+### Non-code steps
+- **Try-it** on the test link with `?dev`: the Dev · Moments row replays Mist Lake's arrival and the Duet. Listen on the
+  phone speaker and on headphones, in each of the three tracks. His Android is fine; an iPhone too if he can borrow one.
+- **Player One feels it after "release"** (`playtest`), together with PTL-181: her link only changes on "release", with
+  both tickets in it.
+
+### Branch
+`feat/ptl-<n>-mist-lake-arrival-duet`, branched from `staging` after **PTL-181 merges**; squash-merged back into
+`staging`. **Blocked by PTL-181 and PTL-195** (Brody, 2026-11-07).
+
+### QA
+- **Unit tests (`bun test`):**
+  - **When the arrival plays:** Mist Lake's once, at chapter 2 (code) only; never once `arrivals` ≥ 2; never for a
+    place she has passed; merges to the highest; a damaged save never breaks it. After Petal Steps' finale with Mist
+    Lake's arrival due, Petal Steps' finale stays wordless.
+  - **No track switch at Mist Lake:** `arrivalTrack` returns nothing for a `null` track, from any track she's on.
+  - **The arrival's style:** Petal Steps' unchanged (`listen`, petals, ~7 s); Mist Lake's `hush`, ripple, ~8 s; Reduce
+    Motion shorter and nothing moves.
+  - **"Shh… listen."** is 6 words or fewer; no other new words.
+  - **Petal's two notes and their echo:** the echo lands on the grid about a beat later, fitted to the chord, quieter.
+  - **The Duet:** nine lead notes from her last nine digits (the melody fills any missing), each fitted to its chord, in
+    key for all three tracks and every chord, the last on the tonic on a downbeat; nine echoes a beat behind; three rings
+    in order, each once, on its phrase's last note; full colour once; the plan's order fixed; a tempo change mid-Duet
+    keeps the notes on the beat.
+  - **Within limits:** the notes stay inside the voice budget and clean themselves up; replays leave no layers behind.
+- **Gate:** `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`, engine tests.
+- **Screenshots** (Playwright WebKit iPhone 15 Pro; Chrome at 375×812 and 430×932; each opened and compared with its
+  board): arrival frames 1–4 by day; frame 3 in Moonlight; the arrival with Reduce Motion; Duet1–4; the Duet with
+  Reduce Motion; the flows (Petal Steps' finale ending wordless, the arrival on her next tap; partway in; back from a
+  board; tap to skip). No console errors.
+- **Listen check** (`duetLog`, the echo log, then Brody): Petal's two notes and the lake's answer in key; the Duet's
+  phrases and their echoes in key, resolving gently; the hush lifting on that downbeat feels like a breath out.
+- **WebKit soak** (variant M extended, iPhone 15 Pro): the page's element count comes back each time, moment layers
+  return to 0, and live sounds stay bounded.
+- **Playtest** (`playtest`): Brody on the test link, then Player One after the release. "Did arriving feel like
+  stepping into a quiet place? Did the Duet make you smile?"
+
+### Vibe check
+- **Girly:** a lily pond opening ring by ring, Petal blushing at its own echo, its soft "Shh… listen."
+- **Fun:** the lake plays a duet with her own notes; Petal discovers the echo with her.
+- **Relaxing:** slow reveals, every note in key and faded in, the hush lifting like a breath out; a tap always moves
+  things along.
+- **Chill:** the arrival lands the hush instead of a new track; nothing loud.
+- **Calm risks:**
+  - **The finale gets long:** the Duet (~12–15 s), the postcard and the next name come to about 20 s, once every few
+    days; a tap moves it on.
+  - **Two lines in a row:** never — PTL-195's one-line-a-visit rule holds at Petal Steps' finale and the arrival.
+  - **Reduce Motion:** cross-fades for both, the same notes.
+  - **No spoilers:** the mockups stay off her phone; nothing of Mist Lake shows before she reaches it.
+
+### Decisions (Brody, 2026-11-07: "approved", the recommended answers)
+- **Split from PTL-181**, estimate 3, blocked by PTL-181 and PTL-195; both reach her in one release.
+- **Petal's arrival line:** keep "Shh… listen." (it tells her to listen just before the lake echoes Petal; with Petal
+  Steps' "Oh — listen…" it makes a soft rhyme between arrivals).
+- **No track switch at Mist Lake:** the hush lands in its place (Mist Lake has no signature track).
+- Design source: the Mist Lake boards (PTL-181's design pass: Arrival, Duet1–4).
+- Labels: `playtest`.
 
 ## Activity
 
 - 2026-11-07 17:54 · claude · created in Todo
+- 2026-11-07 17:54 · claude · plan written
