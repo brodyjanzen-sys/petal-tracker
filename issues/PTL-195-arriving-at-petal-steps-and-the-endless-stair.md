@@ -1,7 +1,7 @@
 ---
 id: PTL-195
 title: "Arriving at Petal Steps & the Chime Tree"
-status: Ready to Merge
+status: Done
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -213,3 +213,4 @@ Built as planned. Where the build settled a detail or differs from the plan:
   Vibe check: girly · fun — the arrival and the Chime Tree are pure wonder; all strings in strings.ts, every movement has a Reduce Motion cross-fade, chimes in key and faded, one Petal line per visit.
 - 2026-11-07 20:26 · claude · status: In Review → Ready to Merge
 - 2026-11-07 20:26 · claude · comment: Merged to staging as 7d9207c (Brody 'happy' on the round-6 test link — his try-it on a device stands in for the playtest; Player One feels it at the big web release with PTL-197, 180 and 201).
+- 2026-11-07 20:26 · claude · status: Ready to Merge → Done
