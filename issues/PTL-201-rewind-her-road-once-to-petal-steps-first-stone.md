@@ -1,7 +1,7 @@
 ---
 id: PTL-201
 title: "Rewind her Road once to Petal Steps' first stone at the big web release"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -187,3 +187,4 @@ Built as planned. Where the build settled a detail:
   Read: web/src (rewind.ts, store.ts sanitize/fresh, keepsakes.dropFromChapter, main.ts resumeKey/resetTutorial, restore.ts note). Skipped as non-logic: the v0.3.0 fixtures and tests (run green in the gate).
   Order checked: backfill runs before the rewind, so backfilled cards from Petal Steps on are dropped with the rest; with PTL-195 merged, petal.arrivals is always a number and clamps to 0, so the arrival plays (seen on the rebased build).
   Vibe check: chill · fun — only the dots go back; her garden, Bloom, songs, picture and Dawn Garden's postcard stay, and the arrival makes it a beginning.
+- 2026-11-07 20:29 · claude · status: In Review → Ready to Merge
