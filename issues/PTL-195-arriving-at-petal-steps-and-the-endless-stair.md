@@ -186,3 +186,11 @@ back into `staging`.
   Soak M (arrival + Chime Tree ×10, WebKit 7 min): DOM back to idle (2727), moment layers 0, live sounds peak 22 settle 9, memory plateaus (+12 MB vs control I).
   Listen (chimeLog): one chime per beat, digits 1→8 re-voiced to the chord, the ninth the tonic on the cadence downbeat; all in key in Dawn Garden, Lavender Rain and the music box.
   As built (to fold into the plan at review): the arrival plays on her next Road tap after Dawn Garden's finale (PTL-180's stay), the finale wordless with the title kept; the Chime Tree runs ~12–17 s (one chime per beat, the ninth on a downbeat) — tap moves it on; the Road's controls hide during both; the ninth chime is the tonic above digit 9; the Lavender Rain switch uses the music box's cross-fade (~1.2 s); 'arrivals' in Petal's memory (0 default, max on merge); world-bible §3.2/§5 and the handoff README updated.
+- 2026-11-07 17:35 · claude · comment: /code-review (high) on staging...feat/ptl-195-arrival-chime-tree: 10 findings, all fixed (2fb3168, 993c291, cbcbba5). /security-review not needed: no networking, iCloud, file import or personal data.
+  - [HIGH] back from an unsolved board, a queued Petal line showed during the mist and 'Oh — listen…' came after → two lines a visit. Fixed: returnToRoad() starts the arrival and the board's line is skipped; hushTips(true) drops queued bubbles. Repro before: 2 lines; after: 1.
+  - [MEDIUM] the solved-stone path showed Petal Steps ~0.2 s before the mist covered it. Fixed: veiled at once until the banks part. Repro before: 14 frames visible; after: 0.
+  - [MEDIUM] chimes stored fixed audio times; a tempo change mid-phrase (night falling) slid them off the beat. Fixed: grid steps resolved at ring time. New test fails before, passes after.
+  - [MEDIUM] busy released only in .then() → a throw would lock the Road. Fixed: finally.
+  - [LOW, dev] two quick Chime Tree replays could overlap; replays left Dev rows set; a replay switched the playing track; slow replays desynced boughs from chimes — all fixed (replays change nothing).
+  - [LOW] one timing source (chimePlan drives the moment); the bough table moved to pure web/src/boughs.ts; the crossing and the arrival share one landOn() with one offset.
+  Integration with PTL-201: petal.test's passed-place case is now a post-release (marked) save (d6cd0d4).
