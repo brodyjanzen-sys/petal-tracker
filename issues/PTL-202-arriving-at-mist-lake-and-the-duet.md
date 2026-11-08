@@ -224,3 +224,4 @@ Steps' drifting petals.
 - 2026-11-07 17:54 · claude · comment: Split from PTL-181 (Brody, 2026-11-07: 'approved' — split like Petal Steps). Reaches her together with PTL-181 in one release.
 - 2026-11-07 18:54 · brody · comment: Plan approved in chat (2026-11-07: 'approve 181 and 202'), including the six refresh changes listed in chat.
 - 2026-11-07 18:54 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-07 20:20 · claude · comment: Mist Lake look approved (Brody, 2026-11-07) — the Arrival and Duet1–4 boards on 'Petal — Mist Lake' https://claude.ai/artifact/2TSudzUoEcLukQSarrHuSp (version 3).
