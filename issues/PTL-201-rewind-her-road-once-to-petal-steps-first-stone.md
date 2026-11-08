@@ -1,7 +1,7 @@
 ---
 id: PTL-201
 title: "Rewind her Road once to Petal Steps' first stone at the big web release"
-status: In Progress
+status: QA
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -170,3 +170,4 @@ What the rewind does to a save that isn't marked yet:
   - petal.arrivals clamp: inert until PTL-195 keeps the field; checked on the combined test branch.
   - Tier marker/reward of a moved board: its honest tier.
 - 2026-11-07 16:34 · claude · status: Ready for Development → In Progress
+- 2026-11-07 20:26 · claude · status: In Progress → QA
