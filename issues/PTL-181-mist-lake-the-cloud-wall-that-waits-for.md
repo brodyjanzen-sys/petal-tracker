@@ -1,7 +1,7 @@
 ---
 id: PTL-181
 title: "Mist Lake: the third isle (the place)"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -566,3 +566,4 @@ into `staging`. PTL-202 branches from `staging` after this one merges.
 - 2026-11-07 17:54 · claude · status: Backlog → Awaiting Approval
 - 2026-11-07 17:54 · claude · comment: Plan and description rewritten (2026-11-07) from the approved 2026-11-05 draft with Brody's answers, refreshed against PTL-180 as built and PTL-195's branch. Split: this ticket is Mist Lake, the place (5, incl. the Claude Design pass first); PTL-202 is the arrival and the Duet (3). Back in Awaiting Approval: the refresh changed six things she'd notice (listed to Brody in chat) — when the arrival plays (her next tap after Petal Steps' finale), a wordless Chime Tree finale once Mist Lake's arrival is due, the Duet ~12–15 s, a ripple instead of petals at the arrival's beat 4, the echo on her placement instrument, and Petal Steps' arrival style on the test link between the two merges.
 - 2026-11-07 18:54 · brody · comment: Plan approved in chat (2026-11-07: 'approve 181 and 202'), including the six refresh changes listed in chat.
+- 2026-11-07 18:54 · brody · status: Awaiting Approval → Ready for Development
