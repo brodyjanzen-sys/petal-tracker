@@ -24,12 +24,12 @@ As Player One, I want to cross into Mist Lake and find it hushed and still: the 
 - [ ] **The place.** Mist Lake per world-bible §3.3, drawn in the Blossom Isles look from the approved Mist Lake boards: a great water-lily isle cupping a still pool, a round pavilion on stilts with its paper lamp, golden-tipped reeds, lily pads, pearl stepping stones, banks of mist, a grey heron and two dragonflies. 9 restore beats (`audio/places/mist-lake.json`); each wakes its magic, its colour and one quiet voice.
 - [ ] **The hush.** At Mist Lake, whatever track she has chosen thins to its pad and chimes over the lake's lapping water. Each stone still adds one quiet voice under the hush (the hum, glints, soft footsteps, the heron, the melody faint and high), never drums or the full melody. The Rush there rises as a tide, not drums. The hush lifts for good at the finale. Home, Today's Bloom and Quiet Play keep their own music.
 - [ ] **The echo.** On Mist Lake's nine boards, each digit placed comes back from the water about a beat later: softer, on the beat, in key with the chord, never louder than her note, and the same for a right or a wrong digit. A faint ripple on her cell shows it.
-- [ ] **Getting there.** The crossing from Dawn Garden through the Gate on every visit (PTL-180's); the first time, PTL-195's arrival instead (made Mist Lake's own by the second ticket).
+- [ ] **Getting there.** The crossing from Dawn Garden through the Gate on every visit (PTL-180's); the first time, PTL-195's arrival instead (made Mist Lake's own by PTL-202).
 - [ ] **Keepsakes and the view from home.** The postcard (its own picture) and the mist pearl at the finale (PTL-183); Mist Lake seen far off from the Home Isle, waking with her.
 - [ ] **After the finale the Road stays open** (Brody, 2026-11-02: "open it all"). She stays on the restored lake, the Road runs on into the misty sky, and each later chapter's nine stones float along it until that place is drawn. Today's Bloom and Quiet Play are unchanged.
 - [ ] **No egg in the reeds on the web.** It's native and arrives at Christmas (secret S10, by key only).
 - [ ] **Light on her iPhone:** within the Home Isle's counts of shapes and loops, no filters; the echo leaves no sound parts behind; the WebKit soak stays flat.
-- [ ] **Split (Brody, 2026-11-07):** the arrival's own version and the Duet finale are the second ticket ("Arriving at Mist Lake & the Duet"); both reach her in one release.
+- [ ] **Split (Brody, 2026-11-07):** the arrival's own version and the Duet finale are PTL-202 ("Arriving at Mist Lake & the Duet"); both reach her in one release.
 
 ## QA test points
 
@@ -80,8 +80,8 @@ The art director draws a canvas, **"Petal — Mist Lake"**:
 | `Beat0` | all pale in the hush: thick banks of mist, the lily pearly, Petal on stone 1 |
 | `Beat5` | five beats awake: ripples, the mist thinned, lily pads, the lamp lit, dragonflies |
 | `Moonlight` | beat 9 at night: the moon in the pool, the lamp warm, the lilies faintly luminous |
-| `Duet1`–`Duet4` | the second ticket's finale: Petal listening on a lily pad · ring 1 opens with phrase 1 · ring 3 open, full colour, Petal's loop · the mist rolls back, the Road shown |
-| `Arrival` | the second ticket's four arrival frames in Mist Lake's version (the lake's echo of Petal's two notes in frame 3) |
+| `Duet1`–`Duet4` | PTL-202's finale: Petal listening on a lily pad · ring 1 opens with phrase 1 · ring 3 open, full colour, Petal's loop · the mist rolls back, the Road shown |
+| `Arrival` | PTL-202's four arrival frames in Mist Lake's version (the lake's echo of Petal's two notes in frame 3) |
 | `EchoBoard` | a Mist Lake board: her tap, then the ripple on her cell a beat later (3 small frames; the board's own look unchanged) |
 | `DistantIsles` | the Home Isle with Petal Steps, and Mist Lake smaller and hazier beyond it |
 | `Postcard` | Mist Lake's postcard and the mist pearl on the scrapbook page |
@@ -116,7 +116,7 @@ The art director draws a canvas, **"Petal — Mist Lake"**:
   (`web/test/fixtures/`) keep passing.
 - **The arrival, in this ticket.** PTL-195's `welcome()` is already generic: the first time she reaches Mist Lake it
   plays the four beats, and with a `null` track `arrivalTrack` simply switches nothing. Making it Mist Lake's own (the
-  line, the echo of Petal's notes, the ripple) is the second ticket.
+  line, the echo of Petal's notes, the ripple) is PTL-202.
 
 #### 2. How Mist Lake looks, as a flower isle (world-bible §3.3, drawn in Blossom)
 - **A great water lily floating in the sky.**
@@ -131,7 +131,7 @@ The art director draws a canvas, **"Petal — Mist Lake"**:
   - a short jetty reaching toward the front;
   - pearl stepping stones under the surface (they rise at beat 6);
   - lily pads drifting, each with a closed bud; the buds make three rings round the pavilion (`LILY_RINGS`, part 2's
-    data, so the second ticket can open them ring by ring);
+    data, so PTL-202 can open them ring by ring);
   - an ordinary, gentle reflection of the pavilion: a few soft shapes, not a mirror copy, nothing impossible.
 - **Inhabitants:** a soft grey-lilac heron in the left reeds that dips its head now and then; two dragonflies with
   pearl wings.
@@ -213,7 +213,7 @@ Same shape as `dawn-garden.json` and `petal-steps.json`, with Mist Lake's fields
   place bed wins over the track's, so the lake plays even with Music Box Dreams (whose own bed is none).
 - **The finale in this ticket** is PTL-179/180's plain one: the last mist lifts, the lily rings open with the wash, the
   music resolves home with the motif on the bells (`music.finale`), "Oh — it's singing!", the postcard, then "Cloud
-  Library" is named. The second ticket replaces the middle with the Duet, as PTL-195 did for Petal Steps.
+  Library" is named. PTL-202 replaces the middle with the Duet, as PTL-195 did for Petal Steps.
 
 #### 4. The hush
 - **What it is.** At Mist Lake her chosen music keeps its key, chords and tempo but steps back to its **pad and
@@ -358,7 +358,7 @@ Same shape as `dawn-garden.json` and `petal-steps.json`, with Mist Lake's fields
   Mist Lake should match it, not exceed it.
 
 **Out of scope:**
-- the arrival's own version and the Duet (the second ticket);
+- the arrival's own version and the Duet (PTL-202);
 - the egg (native, S10);
 - Mist Lake's lore line found in the world;
 - the heron visiting the Home Isle (PTL-179's "friends return" follow-up);
@@ -378,13 +378,13 @@ Same shape as `dawn-garden.json` and `petal-steps.json`, with Mist Lake's fields
 - `web/src/audio/instruments.ts`: `ambience('lake', …)` (wash, ripples, heron).
 - `web/src/audio/engine.ts`: `setWorld(…, { hush, echo })`; the echo bus (made once); the echo queue rung by `tick()`;
   `place()` books an echo and returns its delay; the hush flags on the Rush (no beat, no moving bass); `recentDigits`
-  (memory only, for the second ticket's Duet); `echoLog` (QA).
+  (memory only, for PTL-202's Duet); `echoLog` (QA).
 
 **Drawing and places:**
 - `web/src/places.ts`: `WorldId` + `'mist-lake'`; `ROADS['mist-lake']` (stones, beat spots, mist, focus and zoom, `foot`,
   `hour`, `pool` for beat 1's taps, `onward`); `foot` / `hour` on the other two; `roadUnitPx`; `worldForChapter`,
   `specOf`; `perchOn` for the onward stones.
-- `web/src/lilies.ts` (new, pure): `LILY_RINGS`, read by the drawing and by the second ticket's Duet (the way
+- `web/src/lilies.ts` (new, pure): `LILY_RINGS`, read by the drawing and by PTL-202's Duet (the way
   `web/src/boughs.ts` serves the Chime Tree).
 - `web/src/ui/mistLake.ts` (new): the drawing, ported from `blake.py` with the toolkit. Every scenery shape tagged with
   its beat (`data-rg`), each beat's gradients inside its tag; the lily rings carry `data-r` 1–3; `mistLakeMini()` and
@@ -451,12 +451,12 @@ Same shape as `dawn-garden.json` and `petal-steps.json`, with Mist Lake's fields
   - Play a Journey board from there: digits slowly, then quickly; let the Rush come; put in a wrong digit (its note
     echoes, its sigh doesn't).
   - Cross out to the Road and back a few times. His Android is fine; an iPhone too if he can borrow one.
-- **Player One feels it after "release"** (`playtest`), together with the second ticket: her link only changes on
+- **Player One feels it after "release"** (`playtest`), together with PTL-202: her link only changes on
   "release".
 
 ### Branch
 `feat/ptl-181-mist-lake`, branched from `staging` after **PTL-195 merges** (PTL-180 is already in), squash-merged back
-into `staging`. The second ticket branches from `staging` after this one merges.
+into `staging`. PTL-202 branches from `staging` after this one merges.
 - **Blocked by PTL-180** (done) **and PTL-195** (Brody, 2026-11-07): Mist Lake builds on PTL-195's arrival, its
   `arrivals` memory and its finale code in `home.ts`, and Petal Steps' finale hands straight on to Mist Lake.
 
@@ -529,7 +529,7 @@ into `staging`. The second ticket branches from `staging` after this one merges.
   - **The echo could feel like clutter:** one per 8th, softer, darker, at most 4 waiting, never on marks, arpeggios or
     the sigh. Brody listens with fast play.
   - **The hush could feel like the sound broke:** the pad and the lake bed are always there, each stone still adds a
-    voice, a loudness floor keeps it 2–5 dB under the Isle (never silent), and the second ticket's arrival teaches it.
+    voice, a loudness floor keeps it 2–5 dB under the Isle (never silent), and PTL-202's arrival teaches it.
   - **The echo must never be a hint:** every placed digit echoes the same, so Purist stays pure.
   - **Drums would break the one quiet place:** the Rush rises as a tide here.
   - **Pale on a pale place:** the mist thinning carries the waking, and the boards prove it first.
@@ -564,3 +564,4 @@ into `staging`. The second ticket branches from `staging` after this one merges.
 - 2026-11-07 17:54 · claude · labels: +delight +playtest
 - 2026-11-07 17:54 · claude · blocked_by: +PTL-195
 - 2026-11-07 17:54 · claude · status: Backlog → Awaiting Approval
+- 2026-11-07 17:54 · claude · comment: Plan and description rewritten (2026-11-07) from the approved 2026-11-05 draft with Brody's answers, refreshed against PTL-180 as built and PTL-195's branch. Split: this ticket is Mist Lake, the place (5, incl. the Claude Design pass first); PTL-202 is the arrival and the Duet (3). Back in Awaiting Approval: the refresh changed six things she'd notice (listed to Brody in chat) — when the arrival plays (her next tap after Petal Steps' finale), a wordless Chime Tree finale once Mist Lake's arrival is due, the Duet ~12–15 s, a ripple instead of petals at the arrival's beat 4, the echo on her placement instrument, and Petal Steps' arrival style on the test link between the two merges.
