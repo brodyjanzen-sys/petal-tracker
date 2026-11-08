@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: Todo
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -220,3 +220,4 @@ Steps' drifting petals.
 
 - 2026-11-07 17:54 · claude · created in Todo
 - 2026-11-07 17:54 · claude · plan written
+- 2026-11-07 17:54 · claude · status: Todo → Awaiting Approval
