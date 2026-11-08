@@ -212,3 +212,4 @@ Built as planned. Where the build settled a detail or differs from the plan:
   Read: web/src (engine chimePhrase/landSong/ringChimes, theory.chimeNotes, moments.ts, petal.ts arrivals/merge, ui/arrival.ts, ui/moments.ts, home.ts welcome/returnToRoad/finale, guide/petalLife/sheets/main). Skipped as non-logic: styles.css, docs, the soak script, tests (run green in the gate).
   Vibe check: girly · fun — the arrival and the Chime Tree are pure wonder; all strings in strings.ts, every movement has a Reduce Motion cross-fade, chimes in key and faded, one Petal line per visit.
 - 2026-11-07 20:26 · claude · status: In Review → Ready to Merge
+- 2026-11-07 20:26 · claude · comment: Merged to staging as 7d9207c (Brody 'happy' on the round-6 test link — his try-it on a device stands in for the playtest; Player One feels it at the big web release with PTL-197, 180 and 201).
