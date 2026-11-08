@@ -198,3 +198,6 @@ back into `staging`.
 - 2026-11-07 20:22 · claude · status: In Progress → QA
 - 2026-11-07 20:25 · claude · comment: QA gate (Brody 'happy' on the round-6 test link; rebased onto staging 416acd5, clean): tracker valid · tk 13/13 · web 439/439 · typecheck · build 556 KB app / 149 KB css · engine 92/92. Screenshots re-read on the rebased build (WebKit iPhone 15 Pro): arrival frames 3–4 dawn, frame 4 Moonlight + Reduce Motion, the Chime Tree in full bloom; arrivals 0→1 saved; DOM back to idle after the Chime Tree. No console errors.
 - 2026-11-07 20:25 · claude · status: QA → In Review
+- 2026-11-07 20:26 · claude · comment: branch-review · feat/ptl-195-arrival-chime-tree @ 3d12683 · no findings
+  Read: web/src (engine chimePhrase/landSong/ringChimes, theory.chimeNotes, moments.ts, petal.ts arrivals/merge, ui/arrival.ts, ui/moments.ts, home.ts welcome/returnToRoad/finale, guide/petalLife/sheets/main). Skipped as non-logic: styles.css, docs, the soak script, tests (run green in the gate).
+  Vibe check: girly · fun — the arrival and the Chime Tree are pure wonder; all strings in strings.ts, every movement has a Reduce Motion cross-fade, chimes in key and faded, one Petal line per visit.
