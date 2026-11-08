@@ -1,7 +1,7 @@
 ---
 id: PTL-181
 title: "Mist Lake: the third isle (the place)"
-status: Backlog
+status: Awaiting Approval
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -563,3 +563,4 @@ into `staging`. The second ticket branches from `staging` after this one merges.
 - 2026-11-07 17:54 · claude · title: "Mist Lake: the third isle" → "Mist Lake: the third isle (the place)"
 - 2026-11-07 17:54 · claude · labels: +delight +playtest
 - 2026-11-07 17:54 · claude · blocked_by: +PTL-195
+- 2026-11-07 17:54 · claude · status: Backlog → Awaiting Approval
