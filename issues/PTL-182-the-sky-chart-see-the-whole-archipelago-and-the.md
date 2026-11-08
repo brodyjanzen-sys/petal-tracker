@@ -1,7 +1,7 @@
 ---
 id: PTL-182
 title: "The Sky Chart: see the whole archipelago and the Road"
-status: Backlog
+status: Awaiting Approval
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -420,3 +420,4 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
 - 2026-11-07 17:53 · claude · labels: +design +playtest
 - 2026-11-07 17:53 · claude · estimate: 3 → 5
 - 2026-11-07 17:53 · claude · blocked_by: +PTL-181
+- 2026-11-07 17:53 · claude · status: Backlog → Awaiting Approval
