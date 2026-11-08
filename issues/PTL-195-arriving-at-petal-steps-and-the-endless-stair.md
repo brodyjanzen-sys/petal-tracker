@@ -21,9 +21,9 @@ As Player One, I want arriving at Petal Steps to feel like a moment — the Road
 
 ## Acceptance criteria
 
-- [ ] The arrival vignette in four beats (Arrival.dc.html): the Road glides on, the mist parts, Petal's one line and the name, her stone glows — once per place, never for a place she has passed
-- [ ] The Chime Tree sings, Petal Steps' finale moment: its nine boughs open one by one, left to right, each of its nine chimes ringing its digit's note (in key, resolving on the tonic); Petal's loop of joy; the petals lift and drift down the Road toward Mist Lake — no impossible-geometry illusions (Brody, 2026-11-04)
-- [ ] Reduce Motion paths for both; it reaches her together with PTL-180 (one release)
+- [x] The arrival vignette in four beats (Arrival.dc.html): the Road glides on, the mist parts, Petal's one line and the name, her stone glows — once per place, never for a place she has passed
+- [x] The Chime Tree sings, Petal Steps' finale moment: its nine boughs open one by one, left to right, each of its nine chimes ringing its digit's note (in key, resolving on the tonic); Petal's loop of joy; the petals lift and drift down the Road toward Mist Lake — no impossible-geometry illusions (Brody, 2026-11-04)
+- [x] Reduce Motion paths for both; it reaches her together with PTL-180 (one release)
 
 ## QA test points
 
@@ -164,6 +164,16 @@ back into `staging`.
   follows, so "Oh — listen…" is that visit's one line.
 - Design source: the Petal Steps boards in Blossom, as PTL-180 (the Arrival board + Chime1–4).
 - Labels: `playtest`.
+
+### As built (folded in at review, 2026-11-07)
+Built as planned. Where the build settled a detail or differs from the plan:
+- **When the arrival plays.** After Dawn Garden's finale she stays on restored Dawn Garden (PTL-180's stay); the arrival plays on her next Road tap, not straight after the finale. That finale is wordless (Petal cheers) and the title stays Dawn Garden's — "Oh — listen…" is the visit's one line. It also plays partway up, back from an unsolved board, after a solved stone whose place she hadn't arrived at, and on PTL-201's rewound save (`{1, 0}`). A restart never drops her straight onto the Road of a place she hasn't arrived at: she lands on the Home Isle and the arrival waits for her tap, with its music.
+- **The Chime Tree runs ~12–17 s**: one chime per beat on the music's own grid (a tempo change mid-phrase keeps them on the beat), the ninth on a downbeat as the tonic at or above digit 9's note, where the full song comes in. A tap opens the rest of the boughs and moves it along.
+- **The Road's controls rest** during both moments.
+- **Lavender Rain** arrives with her through the music box's own cross-fade (~1.2 s) rather than over two bars.
+- **Memory:** `petal.arrivals` (0 by default, the highest on merge); seeing an arrival also counts as that place's welcome (`arrived`).
+- **Where the code lives:** `web/src/moments.ts` (pure timings and rules: `ARRIVAL`, `arrivalTrack`, `chimePlan`), `web/src/boughs.ts` (the bough table, shared by the drawing and the song), `web/src/ui/arrival.ts`, `web/src/ui/moments.ts` (the Chime Tree and the tap-able `Steps`), `music.chimePhrase` in the engine, `chimeNotes` in `audio/theory.ts`. Dev · Moments (?dev) replays both without touching the save.
+- world-bible §3.2/§5 and the Petal Steps handoff README updated to match.
 
 ## Activity
 
