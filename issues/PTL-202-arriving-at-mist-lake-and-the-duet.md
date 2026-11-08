@@ -221,3 +221,4 @@ Steps' drifting petals.
 - 2026-11-07 17:54 · claude · created in Todo
 - 2026-11-07 17:54 · claude · plan written
 - 2026-11-07 17:54 · claude · status: Todo → Awaiting Approval
+- 2026-11-07 17:54 · claude · comment: Split from PTL-181 (Brody, 2026-11-07: 'approved' — split like Petal Steps). Reaches her together with PTL-181 in one release.
