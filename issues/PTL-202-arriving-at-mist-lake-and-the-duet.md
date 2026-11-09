@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: Ready for Development
+status: In Progress
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -242,3 +242,4 @@ Steps' drifting petals.
   - [MEDIUM] duetQA could leave the Road busy if enterJourney threw → one shared finaleQA with everything inside try/finally (by construction; Home isn't reachable from the page to force a throw).
   - [LOW] chimeTree's copy of the plan clock → planClock; chimeQA/duetQA and chimeMoment/duetMoment near-copies → finaleQA + runMoment + finaleRunner; scattered finale string checks → FINALES table (wakeClass, ownsMist); ringDuet's orphaned doc comment; the plan's unused 'out' event now drives the camera's ease-out.
   Full findings: scratchpad ptl202-code-review.jsonl.
+- 2026-11-09 01:17 · claude · status: Ready for Development → In Progress
