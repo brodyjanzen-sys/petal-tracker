@@ -10,9 +10,9 @@ assignee: art-director
 estimate: 3
 parent: null
 blocked_by: [PTL-181, PTL-195]
-branch: null
+branch: feat/ptl-202-mist-lake-arrival-duet
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-08
 ---
 
 ## User story
@@ -225,3 +225,4 @@ Steps' drifting petals.
 - 2026-11-07 18:54 · brody · comment: Plan approved in chat (2026-11-07: 'approve 181 and 202'), including the six refresh changes listed in chat.
 - 2026-11-07 18:54 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-07 20:20 · claude · comment: Mist Lake look approved (Brody, 2026-11-07) — the Arrival and Duet1–4 boards on 'Petal — Mist Lake' https://claude.ai/artifact/2TSudzUoEcLukQSarrHuSp (version 3).
+- 2026-11-08 23:44 · claude · branch: none → feat/ptl-202-mist-lake-arrival-duet
