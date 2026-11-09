@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-181, PTL-195]
 branch: feat/ptl-202-mist-lake-arrival-duet
 created: 2026-11-07
-updated: 2026-11-08
+updated: 2026-11-09
 ---
 
 ## User story
@@ -226,3 +226,10 @@ Steps' drifting petals.
 - 2026-11-07 18:54 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-07 20:20 · claude · comment: Mist Lake look approved (Brody, 2026-11-07) — the Arrival and Duet1–4 boards on 'Petal — Mist Lake' https://claude.ai/artifact/2TSudzUoEcLukQSarrHuSp (version 3).
 - 2026-11-08 23:44 · claude · branch: none → feat/ptl-202-mist-lake-arrival-duet
+- 2026-11-09 01:17 · claude · comment: Implement pass (M1 round 8) on feat/ptl-202-mist-lake-arrival-duet off staging d571bf8 (PTL-181 merged). Built by the art director in a worktree; review, fixes and checks by the orchestrator.
+  Commits: 50d1b7a the Duet's music + Mist Lake's arrival rules · 199d406 the arrival and the Duet on the Isle · c19eb61 docs as built, soak variant ML · a22b7d0 + 2f642cd code-review fixes.
+  Built: Mist Lake's own arrival (four beats, ~8 s; the banks part top and bottom; Petal's two notes and the lake sings them back a beat later with faint rings on the pool; 'Shh… listen.'; Mist Lake in Fraunces; a gold ripple from her stone; no track switch, the hush lands instead; Reduce Motion cross-fades). The Duet (her last nine digits — the motif fills any missing — in three phrases on her track's lead, the water answering each a beat behind on glass bells; ring 1/2/3 open on each phrase's last note; the ninth on the tonic on the cadence's downbeat where the hush lifts into her full song; full colour, Petal's loop of joy, the mist rolls back, then 'Oh — it's singing!', the postcard, 'Cloud Library'). Dev · Moments: Mist Lake + Duet; __petal.arrival(slow,'mist-lake'), __petal.duet(slow), neither touches the save. Petal Steps' arrival and the Chime Tree unchanged (re-shot).
+  Gate: web 561/561 (staging 525) · typecheck · build 1269 KB · tk 13/13 · tracker valid · engine 92/92.
+  Screenshots read (WebKit iPhone 15 Pro): the arrival's four beats, Moonlight, Reduce Motion; Petal Steps' arrival unchanged; the Duet's rings 1–3, full colour, the mist rolled back, the tap-through; the real finale through the postcard to 'Cloud Library' with the Road onward; Petal Steps' finale wordless when Mist Lake's arrival is due; the Chime Tree replay after the refactor. No console errors.
+  Soak ML (WebKit): DOM back to 2738 after every moment, moment layers 0, peak live sounds 23, memory flat ~200–208 MB. Pre-existing (PTL-195, also on variant M): +1 listener per arrival from the line bubble — not this ticket.
+  As built beyond the plan: melody fill order (her notes first, oldest first); a phrase is the fewest whole bars ≥ 4 beats (1 bar in 4/4, 2 in 3/4); answers at ~⅓ of the lead (≥ 6 dB under); Arrival frame 3's drifting notes dropped (the rings and sound carry it); a brief breath of light round the lilies by day at full colour; letGoDuet() for a Dev replay tapped to its end.
