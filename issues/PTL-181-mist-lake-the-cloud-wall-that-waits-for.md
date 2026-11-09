@@ -1,7 +1,7 @@
 ---
 id: PTL-181
 title: "Mist Lake: the third isle (the place)"
-status: Ready to Merge
+status: Done
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -657,3 +657,4 @@ Built as planned from the approved boards (`design/handoffs/2026-11-07-mist-lake
   Vibe check: chill · relaxing · fun — the lake is hushed but never silent, her notes answered softly in key; no drums, no failure, wonder as it wakes.
 - 2026-11-08 22:57 · claude · status: In Review → Ready to Merge
 - 2026-11-08 22:57 · claude · comment: Merged to staging as d571bf8 (Brody 'happy' on the round-7 test link — his try on the test link is the playtest, Brody standing in, as for PTL-195). Reaches her with PTL-202 in one release.
+- 2026-11-08 22:57 · claude · status: Ready to Merge → Done
