@@ -21,15 +21,15 @@ As Player One, I want to cross into Mist Lake and find it hushed and still: the 
 
 ## Acceptance criteria
 
-- [ ] **The place.** Mist Lake per world-bible §3.3, drawn in the Blossom Isles look from the approved Mist Lake boards: a great water-lily isle cupping a still pool, a round pavilion on stilts with its paper lamp, golden-tipped reeds, lily pads, pearl stepping stones, banks of mist, a grey heron and two dragonflies. 9 restore beats (`audio/places/mist-lake.json`); each wakes its magic, its colour and one quiet voice.
-- [ ] **The hush.** At Mist Lake, whatever track she has chosen thins to its pad and chimes over the lake's lapping water. Each stone still adds one quiet voice under the hush (the hum, glints, soft footsteps, the heron, the melody faint and high), never drums or the full melody. The Rush there rises as a tide, not drums. The hush lifts for good at the finale. Home, Today's Bloom and Quiet Play keep their own music.
-- [ ] **The echo.** On Mist Lake's nine boards, each digit placed comes back from the water about a beat later: softer, on the beat, in key with the chord, never louder than her note, and the same for a right or a wrong digit. A faint ripple on her cell shows it.
-- [ ] **Getting there.** The crossing from Dawn Garden through the Gate on every visit (PTL-180's); the first time, PTL-195's arrival instead (made Mist Lake's own by PTL-202).
-- [ ] **Keepsakes and the view from home.** The postcard (its own picture) and the mist pearl at the finale (PTL-183); Mist Lake seen far off from the Home Isle, waking with her.
-- [ ] **After the finale the Road stays open** (Brody, 2026-11-02: "open it all"). She stays on the restored lake, the Road runs on into the misty sky, and each later chapter's nine stones float along it until that place is drawn. Today's Bloom and Quiet Play are unchanged.
-- [ ] **No egg in the reeds on the web.** It's native and arrives at Christmas (secret S10, by key only).
-- [ ] **Light on her iPhone:** within the Home Isle's counts of shapes and loops, no filters; the echo leaves no sound parts behind; the WebKit soak stays flat.
-- [ ] **Split (Brody, 2026-11-07):** the arrival's own version and the Duet finale are PTL-202 ("Arriving at Mist Lake & the Duet"); both reach her in one release.
+- [x] **The place.** Mist Lake per world-bible §3.3, drawn in the Blossom Isles look from the approved Mist Lake boards: a great water-lily isle cupping a still pool, a round pavilion on stilts with its paper lamp, golden-tipped reeds, lily pads, pearl stepping stones, banks of mist, a grey heron and two dragonflies. 9 restore beats (`audio/places/mist-lake.json`); each wakes its magic, its colour and one quiet voice.
+- [x] **The hush.** At Mist Lake, whatever track she has chosen thins to its pad and chimes over the lake's lapping water. Each stone still adds one quiet voice under the hush (the hum, glints, soft footsteps, the heron, the melody faint and high), never drums or the full melody. The Rush there rises as a tide, not drums. The hush lifts for good at the finale. Home, Today's Bloom and Quiet Play keep their own music.
+- [x] **The echo.** On Mist Lake's nine boards, each digit placed comes back from the water about a beat later: softer, on the beat, in key with the chord, never louder than her note, and the same for a right or a wrong digit. A faint ripple on her cell shows it.
+- [x] **Getting there.** The crossing from Dawn Garden through the Gate on every visit (PTL-180's); the first time, PTL-195's arrival instead (made Mist Lake's own by PTL-202).
+- [x] **Keepsakes and the view from home.** The postcard (its own picture) and the mist pearl at the finale (PTL-183); Mist Lake seen far off from the Home Isle, waking with her.
+- [x] **After the finale the Road stays open** (Brody, 2026-11-02: "open it all"). She stays on the restored lake, the Road runs on into the misty sky, and each later chapter's nine stones float along it until that place is drawn. Today's Bloom and Quiet Play are unchanged.
+- [x] **No egg in the reeds on the web.** It's native and arrives at Christmas (secret S10, by key only).
+- [x] **Light on her iPhone:** within the Home Isle's counts of shapes and loops, no filters; the echo leaves no sound parts behind; the WebKit soak stays flat. *(As built: 362 shapes, 22 loops at beat 9 vs Home 441/26; soak variants L and IL flat; board play grows in headless WebKit on staging too — PTL-188, outside this ticket.)*
+- [x] **Split (Brody, 2026-11-07):** the arrival's own version and the Duet finale are PTL-202 ("Arriving at Mist Lake & the Duet"); both reach her in one release.
 
 ## QA test points
 
@@ -536,6 +536,16 @@ into `staging`. PTL-202 branches from `staging` after this one merges.
   - **No spoilers:** no egg on the web, the mockups stay off her phone, nothing of Mist Lake shows before she reaches
     it.
   - **No new words** in this ticket; no counts or badges.
+
+### As built (folded in at review, 2026-11-08)
+Built as planned from the approved boards (`design/handoffs/2026-11-07-mist-lake/`). Where the build settled a detail:
+- **The hush's loudness floor:** on the Road the hush lifts the music and the bed (never her cues) by 11.5 dB at beat 0, easing to 7 dB by beat 8, so the lake sits 2–5 dB under the Home Isle on all three tracks; Music Box Dreams is trimmed a further −2 dB at beat 0 and −5.5 dB after. A Mist Lake board is within 0.4 dB of a Dawn Garden board.
+- **The echo:** lands on an 8th, ¾–1¼ beat after her note (at most four waiting, one per 8th), at about a third of her note's level (−10 to −23 dB measured); low-pass 1.5 kHz (2.3 kHz in the Rush), reverb send 0.7, mirrored pan, no haptic. Her note fitted to the chord sounding then (always in key). The cell's mist-blue ring rides the board's timers.
+- **The Road onward:** a second `.path.onward` stone group; `worldState` (now pure, in places.ts) returns `onward` and respects the Dev · Isle preview.
+- **WebKit tap mapping:** `toScreen` / `toIsle` go through `isleFrame()` from the world's box (WebKit's getScreenCTM ignores the camera transform) — also corrects zoomed-Road taps at Dawn Garden and Petal Steps.
+- **Retired / added:** `tint-mist-lake` retired (Mist Lake has its own postcard picture); postcard gradients take an optional flat colour.
+- **Kept for PTL-202:** `recentDigits`, `lakeNow`, `waterTap`, `LILY_RINGS`. Until PTL-202 the arrival at Mist Lake is Petal Steps' style (test link only).
+- **Code review:** 8 findings, all fixed with failing-before tests (the big one: Home's bed stuck ~11.5 dB loud after a lake visit). Branch review: no findings.
 
 ### Decisions (Brody, 2026-11-07: "approved", the recommended answers)
 - **Split like Petal Steps:** this ticket is the place (estimate 5); "Arriving at Mist Lake & the Duet" (estimate 3) is
