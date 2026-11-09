@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-180, PTL-195]
 branch: feat/ptl-181-mist-lake
 created: 2026-11-02
-updated: 2026-11-07
+updated: 2026-11-08
 ---
 
 ## User story
@@ -571,3 +571,69 @@ into `staging`. PTL-202 branches from `staging` after this one merges.
 - 2026-11-07 19:17 · claude · comment: Design pass: Claude Design canvas 'Petal — Mist Lake' https://claude.ai/artifact/2TSudzUoEcLukQSarrHuSp (version 3, private to Brody; Petal design system snapshot as Petal Steps, bloom colours only — no v9). 14 boards: Main, Beat0, Beat5, Moonlight, Duet1–4, Arrival (4 frames), EchoBoard (3 frames), DistantIsles, DistantMini (extra: the 15-shape miniature in 4 states), Postcard, RoadOnward. Generator blake.py/bml.py on bcore.py (scratchpad; committed to the handoff at build). Board drawing 422 shapes at beat 9 before merging (Home 441). Open choices for Brody (art director's recommendation: keep): the jetty from the right rim with stone 9 at its land end + three pearl stepping stones (beat 6) to the pavilion; the pavilion back-right nearer the middle with lily rings of 6/8/10; the echo ripple in mist blue; the arrival's mist parts up/down. Waiting for Brody's one look.
 - 2026-11-07 20:20 · brody · comment: Brody (2026-11-07, chat): 'approve the Mist Lake look' — the canvas 'Petal — Mist Lake' (version 3) approved, with the art director's four choices kept (jetty from the right with stone 9 + three pearl stepping stones at beat 6; pavilion back-right nearer the middle, lily rings 6/8/10; the echo ripple in mist blue; the arrival's mist parts top and bottom). The handoff goes into design/handoffs/<date>-mist-lake/ on this ticket's branch at build.
 - 2026-11-07 20:29 · claude · branch: none → feat/ptl-181-mist-lake
+- 2026-11-08 21:48 · claude · comment: **Implement pass (M1 round 7), on `feat/ptl-181-mist-lake` at c0f136c.**
+
+  **Built:**
+  - Mist Lake as the third place: the lily drawing, ported from the 2026-11-07 boards (`design/handoffs/2026-11-07-mist-lake/`, with renders and a README).
+  - Nine beats in `audio/places/mist-lake.json`.
+  - The hush and the echo.
+  - The crossing and the arrival.
+  - The postcard and the distant isle in the Home sky.
+  - The Road onward for chapters 4–9.
+  - No egg.
+
+  **Gate (re-run by the orchestrator after the fixes):**
+  - tk validate ✓, 203 issues
+  - tools/tk 13 pass
+  - web: 525 pass, 0 fail; typecheck clean; build 1256 KB
+  - SudokuEngine 92 pass
+
+  **Budget:** 362 shapes (Home is 441); 22 loops at beat 9 (Home is 26); no filters.
+
+  **Screenshots Read** (WebKit, iPhone 15 Pro), all matching the boards:
+  - beat 0
+  - beat 5
+  - beat 9 by day
+  - moonlight
+  - chapter 4 onward
+  - Dev · Isle 4 onward
+  - echo
+  - wobble with echo
+  - Home distant isle
+
+  **Loudness (RMS after the limiter):**
+  - Lake beat 0 is 2–5 dB under the Home Isle on all three tracks.
+  - A Mist Lake board is within 0.4 dB of a Dawn Garden board.
+  - The echo is 10–23 dB under her note.
+
+  **Soak (local WebKit):**
+  - L and IL stay flat (about 170 → 194 MB).
+  - Board play grows in headless WebKit on staging too (about 1.4 GB in 5 min). That is outside this ticket; it's PTL-188 territory.
+
+  **/code-review (high), 8 findings. All were real and all are fixed, with tests that fail before each fix:**
+  1. The ambience bus got stuck at its old level after a swell. Home's bed stayed 11.5 dB too loud after a lake trip. (bc039e1)
+  2. The echo filter stayed at the Rush brightness after a new board. (bc039e1)
+  3. The echo-ring timer survived a board change. (69fcc39)
+  4. The `.cell.echo` animation replaced her pop and the wobble. (6e9b0d7)
+  5. The arrival swell did nothing at the lake. It is now relative to `ambBase`, and Dawn Garden and Petal Steps are unchanged. (bc039e1)
+  6. A hidden world mapped taps to fake coordinates. (0055968)
+  7. The Road onward ignored Dev · Isle preview. (0055968)
+  8. Cleanup of `hushed`, `echoNote` and the woken count. (c0f136c)
+
+  **As built (to fold into the plan at review):**
+  - **Loudness floor.** This is a judgment call between "very soft" and "2–5 dB under".
+    - On the Road the hush lifts the music and bed (never her cues) by 11.5 dB at beat 0, easing to 7 dB by beat 8.
+    - Music Box Dreams is trimmed a further −2 dB at beat 0 and −5.5 dB after.
+  - **Echo.**
+    - It lands on an 8th, ¾–1¼ beat after her note, at 0.6 × (velocity × 0.45).
+    - Low-pass 1.5 kHz (2.3 kHz in the Rush), reverb send 0.7, mirrored pan, no haptic.
+    - The cell ring is driven by the board's timers.
+  - **Road onward.** It uses a second `.path.onward` stone group. `worldState`, now pure in places.ts, returns `onward` and respects `preview`.
+  - **WebKit tap mapping.** `toScreen` / `toIsle` now go through `isleFrame()`, built from the world's box, because WebKit's getScreenCTM ignores the camera transform. This also corrects zoomed-Road taps at Dawn Garden and Petal Steps.
+  - **Retired / added.** `tint-mist-lake` is retired, and postcard gradients take an optional flat colour.
+  - **Kept for PTL-202:** `recentDigits`, `lakeNow`, `waterTap` and `LILY_RINGS`.
+  - **Interim arrival.** Until PTL-202, the arrival at Mist Lake is the Petal-Steps-style arrival.
+
+  **Open for Brody's try:**
+  - whether he's happy with the loudness floor
+  - whether the echo ring is visible enough on his phone
