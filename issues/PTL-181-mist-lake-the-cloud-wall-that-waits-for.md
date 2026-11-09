@@ -1,7 +1,7 @@
 ---
 id: PTL-181
 title: "Mist Lake: the third isle (the place)"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -655,3 +655,4 @@ Built as planned from the approved boards (`design/handoffs/2026-11-07-mist-lake
   Read: web/src/audio (engine.ts hush/echo/ambBase, instruments.ts lakeBed, soundscape.ts), places.ts (worldState/onward/isleFrame), restore.ts, ui/world.ts, ui/home.ts (worlds map, touchWater, distant isles, crossing on from a place), ui/play.ts, ui/postcard.ts, ui/roadArt.ts, ui/canvas.ts ripple. Skipped as non-logic: the handoff renders, ui/mistLake.ts drawing (checked in screenshots and the budget test), styles.css, docs, tests (green in the gate).
   Checked: echoes are cleared on a new board, a track change, leaving the board and at the finale; the echo is the same for a right or a wrong digit; isleFrame's 393×560 frame matches every world's viewBox.
   Vibe check: chill · relaxing · fun — the lake is hushed but never silent, her notes answered softly in key; no drums, no failure, wonder as it wakes.
+- 2026-11-08 22:57 · claude · status: In Review → Ready to Merge
