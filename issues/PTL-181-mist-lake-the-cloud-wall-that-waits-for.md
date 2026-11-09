@@ -1,7 +1,7 @@
 ---
 id: PTL-181
 title: "Mist Lake: the third isle (the place)"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -640,3 +640,4 @@ into `staging`. PTL-202 branches from `staging` after this one merges.
 - 2026-11-08 21:48 · claude · status: Ready for Development → In Progress
 - 2026-11-08 22:53 · claude · status: In Progress → QA
 - 2026-11-08 22:56 · claude · comment: QA gate (Brody 'happy' on the round-7 test link; rebased onto staging cec2676 — only a devlog conflict, both entries kept; code tree identical to the test link he tried): tracker valid · tk 13/13 · web 525/525 · typecheck · build 1256 KB (sw 3ii1k6wg) · engine 92/92. Screenshots re-read on the rebased build (WebKit iPhone 15 Pro): beat 0 pale under mist with stone 1 glowing; beat 5; beat 9 by day and in Moonlight with the Road onward into the misty sky; chapter 4 onward; the echo board (her 8, then the mist-blue ring ~670 ms later, Bm9); the distant isle in the Home sky; Mist Lake's postcard and the mist pearl in the scrapbook. No console errors. Listen check and soak: done in the implement pass and by Brody on the test link (unchanged code).
+- 2026-11-08 22:56 · claude · status: QA → In Review
