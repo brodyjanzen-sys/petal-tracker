@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-180, PTL-181]
 branch: null
 created: 2026-11-02
-updated: 2026-11-07
+updated: 2026-11-09
 ---
 
 ## User story
@@ -424,3 +424,4 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
 - 2026-11-07 17:53 · claude · comment: Plan written: the 2026-11-05 draft refreshed against PTL-180 as built (and PTL-195's branch); description replaced with the approved acceptance. No change of substance. Two gaps filled: Mist Lake's far isle (from PTL-181) is a door to the chart too; tapping Dawn Garden on the chart lands on the whole Home Isle. Estimate 5 (visits), labels +design +playtest, blocked by PTL-181 (the place, not its arrival).
 - 2026-11-07 17:53 · brody · comment: Plan approved in chat (2026-11-07: 'approved') with the recommended answers; refreshed without change of substance.
 - 2026-11-07 17:53 · brody · status: Awaiting Approval → Ready for Development
+- 2026-11-09 01:18 · claude · comment: Design pass (M1 round 8, per the approved plan): Claude Design canvas 'Petal — Sky Chart' https://claude.ai/artifact/3cvbYn1vmypojGA5k5ktB4 (version 3, private to Brody; Petal design system, bloom- colours only, no new tokens). Boards: Chart1, Chart2, Chart4, ChartMoon, Main (extra: the canvas's entry, = the Dev 'all' preset), Rise (3 frames), Parts. Busiest 149 shapes (plan ≤ 200; Home 441), no filters. Bundle + generator (bchart.py on bcore.py/bisle.py, minis.ts dumps the built petalStepsMini/mistLakeMini) in the session scratchpad until Brody's look; committed to design/handoffs/<date>-sky-chart/ at build. Open choices (art director recommends keep): the compass rose (four-point rose, four small petals, a seed heart); a place just reached drawn truthfully pale; the simple blossom wakes heart 1 / meadow 4 / petals 7; buds a size below their slot and fading with height; the sun where Home has it; keep the extra Main board. Build note: mistLakeMini() needs a chart option to drop its three home-only onward stones. Waiting for Brody's one look.
