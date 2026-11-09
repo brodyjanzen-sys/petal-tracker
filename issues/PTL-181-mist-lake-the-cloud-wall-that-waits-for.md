@@ -1,7 +1,7 @@
 ---
 id: PTL-181
 title: "Mist Lake: the third isle (the place)"
-status: Ready for Development
+status: In Progress
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -637,3 +637,4 @@ into `staging`. PTL-202 branches from `staging` after this one merges.
   **Open for Brody's try:**
   - whether he's happy with the loudness floor
   - whether the echo ring is visible enough on his phone
+- 2026-11-08 21:48 · claude · status: Ready for Development → In Progress
