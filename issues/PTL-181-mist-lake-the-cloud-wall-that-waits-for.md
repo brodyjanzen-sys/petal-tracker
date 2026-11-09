@@ -656,3 +656,4 @@ Built as planned from the approved boards (`design/handoffs/2026-11-07-mist-lake
   Checked: echoes are cleared on a new board, a track change, leaving the board and at the finale; the echo is the same for a right or a wrong digit; isleFrame's 393×560 frame matches every world's viewBox.
   Vibe check: chill · relaxing · fun — the lake is hushed but never silent, her notes answered softly in key; no drums, no failure, wonder as it wakes.
 - 2026-11-08 22:57 · claude · status: In Review → Ready to Merge
+- 2026-11-08 22:57 · claude · comment: Merged to staging as d571bf8 (Brody 'happy' on the round-7 test link — his try on the test link is the playtest, Brody standing in, as for PTL-195). Reaches her with PTL-202 in one release.
