@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: In Progress
+status: QA
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-181, PTL-195]
 branch: feat/ptl-202-mist-lake-arrival-duet
 created: 2026-11-07
-updated: 2026-11-09
+updated: 2026-11-12
 ---
 
 ## User story
@@ -243,3 +243,4 @@ Steps' drifting petals.
   - [LOW] chimeTree's copy of the plan clock → planClock; chimeQA/duetQA and chimeMoment/duetMoment near-copies → finaleQA + runMoment + finaleRunner; scattered finale string checks → FINALES table (wakeClass, ownsMist); ringDuet's orphaned doc comment; the plan's unused 'out' event now drives the camera's ease-out.
   Full findings: scratchpad ptl202-code-review.jsonl.
 - 2026-11-09 01:17 · claude · status: Ready for Development → In Progress
+- 2026-11-12 19:57 · claude · status: In Progress → QA
