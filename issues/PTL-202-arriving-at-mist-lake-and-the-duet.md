@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: Ready to Merge
+status: Done
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -252,3 +252,4 @@ Steps' drifting petals.
   Vibe check: girly · chill · relaxing · fun — the lake sings her own notes back, every note in key and faded, a tap always moves it on.
 - 2026-11-12 20:03 · claude · status: In Review → Ready to Merge
 - 2026-11-12 20:04 · claude · comment: Merged to staging as e1d1e82 (Brody 'happy' on the round-8 test link). Done — Brody's try on the test link is the playtest, standing in (as for PTL-181 and PTL-195); Player One feels it after the release, together with PTL-181.
+- 2026-11-12 20:04 · claude · status: Ready to Merge → Done
