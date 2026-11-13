@@ -251,3 +251,4 @@ Steps' drifting petals.
   Checked: the Duet's notes are cleared with a track change (duetDue with songDue); the ninth stays on the tonic as booked; recentDigits stays in memory, never saved; QA replays restore the Road in finally and let go of the Duet; Reduce Motion paths for the rings, the notes and the banks; strings in strings.ts.
   Vibe check: girly · chill · relaxing · fun — the lake sings her own notes back, every note in key and faded, a tap always moves it on.
 - 2026-11-12 20:03 · claude · status: In Review → Ready to Merge
+- 2026-11-12 20:04 · claude · comment: Merged to staging as e1d1e82 (Brody 'happy' on the round-8 test link). Done — Brody's try on the test link is the playtest, standing in (as for PTL-181 and PTL-195); Player One feels it after the release, together with PTL-181.
