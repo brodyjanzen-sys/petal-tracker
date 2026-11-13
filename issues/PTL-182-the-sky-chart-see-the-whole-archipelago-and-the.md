@@ -21,20 +21,20 @@ As Player One, I want to rise above the clouds and see the whole sky of floating
 
 ## Acceptance criteria
 
-- [ ] The Sky Chart per world-bible §4, drawn in **Blossom Isles**. She opens it by pinching the world closed, by tapping the compass rose (first in the top row), or by tapping the far isle above the Gate. The camera rises over the whole archipelago:
+- [x] The Sky Chart per world-bible §4, drawn in **Blossom Isles**. She opens it by pinching the world closed, by tapping the compass rose (first in the top row), or by tapping the far isle above the Gate. The camera rises over the whole archipelago:
   - every isle is a flower, and the Road of golden seed-stones winds from Dawn Garden to the top, open all the way;
   - places she has woken are in colour; hers is as awake as she has made it, with Petal there; places ahead are closed buds asleep in the clouds.
-- [ ] Tap a woken isle to glide there and admire it:
+- [x] Tap a woken isle to glide there and admire it:
   - Dawn Garden → the whole Home Isle;
   - hers → her stone on the Road (PTL-195's first-visit arrival plays there if she hasn't seen it yet);
   - a place she has passed → a **visit**: its world fully restored, the stones sing, no puzzle; Back rises to the chart again;
   - a place not drawn yet → its name rises on the chart.
 
   From the chart, Back (the back pebble, Android back, Escape, spreading two fingers) returns to the Isle.
-- [ ] Places ahead keep their secrets: no names on screen or for VoiceOver, and no hints of what they hold. Tapping a bud only makes it sway and chime.
-- [ ] The chart reads the Journey and `ROADS`: a place shows as itself once it's drawn; chapters without art show a simple blossom in their colours.
-- [ ] Reduce Motion: the rise, the descents and Petal's hops are cross-fades. Moonlight: the night chart.
-- [ ] Light on her iPhone: built on first open, `display:none` when closed, no filters, inside the shape and loop budget. No badges, counts or new on-screen words (one card in How Petal works).
+- [x] Places ahead keep their secrets: no names on screen or for VoiceOver, and no hints of what they hold. Tapping a bud only makes it sway and chime.
+- [x] The chart reads the Journey and `ROADS`: a place shows as itself once it's drawn; chapters without art show a simple blossom in their colours.
+- [x] Reduce Motion: the rise, the descents and Petal's hops are cross-fades. Moonlight: the night chart.
+- [x] Light on her iPhone: built on first open, `display:none` when closed, no filters, inside the shape and loop budget. No badges, counts or new on-screen words (one card in How Petal works).
 
 ## QA test points
 
