@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -245,3 +245,4 @@ Steps' drifting petals.
 - 2026-11-09 01:17 · claude · status: Ready for Development → In Progress
 - 2026-11-12 19:57 · claude · status: In Progress → QA
 - 2026-11-12 20:03 · claude · comment: QA gate (Brody 'happy' on the round-8 test link; rebased onto staging 409f876 — only a devlog conflict, both entries kept): tracker valid · tk 13/13 · web 561/561 · typecheck · build 1269 KB (app-o1byhyc0.js, byte-identical to the build he tried) · engine 92/92. Screenshots re-read on the rebased build (WebKit iPhone 15 Pro): Mist Lake's arrival — the banks parting over the pale lake, Petal flying in; 'Mist Lake' with Petal on stone 1; the same with Reduce Motion (cross-fade); the Duet — camera in on the pool, Petal on a lily pad, ring 1 open; its end in full colour, every lily open, the mist rolled back to the Road onward; Petal Steps' arrival unchanged ('Oh — listen…'). No console errors.
+- 2026-11-12 20:03 · claude · status: QA → In Review
