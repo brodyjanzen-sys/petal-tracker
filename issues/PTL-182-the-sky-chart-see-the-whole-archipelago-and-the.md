@@ -1,7 +1,7 @@
 ---
 id: PTL-182
 title: "The Sky Chart: see the whole archipelago and the Road"
-status: Ready for Development
+status: In Progress
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -443,3 +443,4 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
   - [MEDIUM] a lost finger stayed counted (one-finger taps swallowed until reload) → fingers forgotten on window up/cancel, lost capture, blur and hidden; a new first finger starts fresh. pinch tests: 9/5 without, 14/0 with.
   - [LOW] the wrapper's .lift class collided with existing .lift uses → .skyrise; hop()'s copy of the perch → perchAt(); stepBack folded into pushBack(kind,{replace}) and one resetChartStyles(); dead code removed; farShown() reads what distant() drew instead of querying on every touch.
   Full findings: session scratchpad ptl182-code-review.md.
+- 2026-11-12 22:15 · claude · status: Ready for Development → In Progress
