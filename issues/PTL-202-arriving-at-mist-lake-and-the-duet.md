@@ -1,7 +1,7 @@
 ---
 id: PTL-202
 title: "Arriving at Mist Lake & the Duet"
-status: In Review
+status: Ready to Merge
 priority: high
 project: web
 milestone: M1 First Bloom
@@ -21,9 +21,9 @@ As Player One, I want arriving at Mist Lake to feel like a moment — the Road g
 
 ## Acceptance criteria
 
-- [ ] **The arrival, Mist Lake's version** (PTL-195's four beats, the Mist Lake Arrival board): the Road glides on, the mist parts on the pale, hushed lake (no track switch: the hush lands), Petal chimes its two "look!" notes and the lake sings them back a beat later, Petal says "Shh… listen." and *Mist Lake* rises, her stone glows and a ripple spreads from it. Once per place, never for a place she has passed.
-- [ ] **The Duet**, Mist Lake's finale (the Duet1–4 boards): the lake falls still and Petal settles on a lily pad, listening; the lake sings her last notes back in three phrases, the water answering each a beat behind on the chimes; one ring of lilies opens per phrase; the last note resolves home, the hush lifts into her whole track, the mist rolls back to show the Road, and Petal does its loop of joy. No impossible-geometry illusions.
-- [ ] Reduce Motion paths for both; a tap moves either along; it reaches her together with PTL-181 (one release).
+- [x] **The arrival, Mist Lake's version** (PTL-195's four beats, the Mist Lake Arrival board): the Road glides on, the mist parts on the pale, hushed lake (no track switch: the hush lands), Petal chimes its two "look!" notes and the lake sings them back a beat later, Petal says "Shh… listen." and *Mist Lake* rises, her stone glows and a ripple spreads from it. Once per place, never for a place she has passed.
+- [x] **The Duet**, Mist Lake's finale (the Duet1–4 boards): the lake falls still and Petal settles on a lily pad, listening; the lake sings her last notes back in three phrases, the water answering each a beat behind on the chimes; one ring of lilies opens per phrase; the last note resolves home, the hush lifts into her whole track, the mist rolls back to show the Road, and Petal does its loop of joy. No impossible-geometry illusions.
+- [x] Reduce Motion paths for both; a tap moves either along; it reaches her together with PTL-181 (one release).
 
 ## QA test points
 
@@ -250,3 +250,4 @@ Steps' drifting petals.
   Read: web/src (audio/engine.ts duet/ringDuet/echoPetal, audio/theory.ts duetNotes, moments.ts duetPlan/arrivalStyle/FINALES, ui/arrival.ts bankRow/promise, ui/moments.ts duet/waterRings/planClock, ui/home.ts finaleRunner/finaleQA/lakeAnswers, guide/petalLife voice plumbing, sheets Dev row). Skipped as non-logic: docs, handoff README, soak variant, tests (run green in the gate).
   Checked: the Duet's notes are cleared with a track change (duetDue with songDue); the ninth stays on the tonic as booked; recentDigits stays in memory, never saved; QA replays restore the Road in finally and let go of the Duet; Reduce Motion paths for the rings, the notes and the banks; strings in strings.ts.
   Vibe check: girly · chill · relaxing · fun — the lake sings her own notes back, every note in key and faded, a tap always moves it on.
+- 2026-11-12 20:03 · claude · status: In Review → Ready to Merge
