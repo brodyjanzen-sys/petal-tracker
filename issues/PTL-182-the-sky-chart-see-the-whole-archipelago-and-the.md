@@ -1,7 +1,7 @@
 ---
 id: PTL-182
 title: "The Sky Chart: see the whole archipelago and the Road"
-status: Ready to Merge
+status: Done
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -453,3 +453,4 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
   Vibe check: girly · chill · relaxing · fun — a sky of flowers and buds, a slow rise with no words and nothing asked, and dropping in to hear a restored place sing.
 - 2026-11-12 22:23 · claude · status: In Review → Ready to Merge
 - 2026-11-12 22:24 · claude · comment: Merged to staging as 99697b6 (Brody 'happy' on the round-9 test link). Done — Brody's try on the test link is the playtest, standing in (as for PTL-181, PTL-195 and PTL-202); Player One feels it after the release.
+- 2026-11-12 22:24 · claude · status: Ready to Merge → Done
