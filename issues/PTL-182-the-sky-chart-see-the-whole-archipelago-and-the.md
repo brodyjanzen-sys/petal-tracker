@@ -1,7 +1,7 @@
 ---
 id: PTL-182
 title: "The Sky Chart: see the whole archipelago and the Road"
-status: In Review
+status: Ready to Merge
 priority: medium
 project: web
 milestone: M1 First Bloom
@@ -451,3 +451,4 @@ Home is at the bottom, nearest and biggest. The Road zig-zags upward, and each p
   Read: web/src (chart.ts chartState/drawnPlaces, places.ts FAR_ISLE/CHART/chartFrame/worldToChart, ui/pinch.ts reducer + listener, ui/home.ts rise/descend/visit/admire/wonder/back steps/sound, petalStepsMini/mistLakeMini options, guide card, Settings Dev · Chart row, strings, the new styles/skyChart for raw colours or filters). Skipped as non-logic: the design handoff and its generator, docs, the soak variant, tests and fixtures (run green in the gate).
   Checked: back steps — rising from the Road or a visit replaces the one step there is, so back lands chart → Home Isle and visit → chart; the pinch's capture listener counts fingers before the sky's swirl; updates wait on the chart and a visit (whereNow 'place'); a board opening closes the chart at once (resetView); nothing on the chart is saved; buds carry no id or name; new strings in strings.ts; bloom tokens only, no filters.
   Vibe check: girly · chill · relaxing · fun — a sky of flowers and buds, a slow rise with no words and nothing asked, and dropping in to hear a restored place sing.
+- 2026-11-12 22:23 · claude · status: In Review → Ready to Merge
