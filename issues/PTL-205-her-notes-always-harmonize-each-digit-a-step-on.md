@@ -46,8 +46,38 @@ Brody (2026-11-13): "when it plays the random tones in a line it sounds too aton
 
 ## Plan
 
-_No plan yet._
+### Approach
+1. **The ladder (pure, `web/src/audio/theory.ts`).** `chordLadder(chord, keyScale, low)`: the key-scale tones from `low` upward that don't clash with the chord (chord tones plus colour notes, typically 5 per octave), the first nine. Anchored at the track's first digit note (D4 on Dawn Garden), so the register stays where it is today. `digitNote(d, chord, track)` = step d−1. The tracks' `digitNotes` stay as the register anchor and the fallback when no chord is known.
+2. **Smooth lines (pure).** `foldToward(m, prev, ladder)`: if `|m − prev|` > 9 semitones and the same pitch class an octave nearer is inside the ladder's range, use that. `prev` is her last placement's note (forgotten after ~4 s of rest, so a new phrase starts fresh).
+3. **Gentle quantize (`engine.ts place()` and `mark()`).** `t = next 16th if it is ≤ 80 ms away, else now + 4 ms` (a constant, `PLACE_SNAP_MS`). The harmony notes under her note already follow the chord and keep their timing relative to it.
+4. **Everywhere her digits sing:** `complete()`, `digitDone()` / `gateFinished()`, `chimeNotes()`, `duetNotes()` and the echo use `digitNote()` on the chord sounding at each note's own time. `fitToChord` stays only for the motif and stones (already chord-fitted).
+5. **No random pitches (`soundscape.ts`, `instruments.ts` ambience, engine bells):** the bells and `windCluster` walk the chord (next step up or down from the last bell, turning at the ends); `birdPhrase`, `cooPhrase`, drops, ripples and the heron take a `chordNow()` getter from the engine and use chord tones in their registers (a bird's trill between two neighbouring chord tones). Randomness stays only in timing, velocity and pan.
+6. **Listen proxies:** extend the engine's logs (`placeLog`, `ambLog`) so tests and the QA soak can assert pitch against the chord at that moment.
+
+### Files
+`web/src/audio/theory.ts`, `engine.ts`, `soundscape.ts`, `instruments.ts` (ambience pitch only); tests `web/test/theory.test.ts`, new `web/test/harmony.test.ts`; existing Duet/Chime Tree/echo tests updated to the ladder (expectations change only where the note itself changes; none weakened). `docs/game-design/audio.md` §3 (the harmonizer) updated as built. No tracks' JSON change. No visuals change.
+
+### Branch
+`audio/ptl-205-notes-harmonize` from `staging`, squash-merged back.
+
+### QA
+- **Gate:** `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`, engine tests.
+- **Unit:** the QA test points above.
+- **Listen proxies:** 200 seeded placements across all three tracks and both Isles' soundscapes (Dawn Garden woken, Petal Steps' wind, Mist Lake's echo): 0 clashes; leaps folded; every ambience pitch a chord tone.
+- **Rendered audio:** an offline render (OfflineAudioContext in WebKit) of 30 s of fast placement before and after, as WAV files on the listening page, so Brody can compare by ear.
+- **WebKit soak** (variant D + a placement storm): live sounds stay bounded, with no new nodes per note.
+- **Playtest** (`playtest`): Brody on the test link on his phone's speaker, then Player One after the release.
+
+### Vibe check
+**Relaxing · chill · fun:** solving becomes playing a soft song. **Calm risk:** perceived lag. It's capped at 80 ms, and sight and haptics stay instant.
+
+### Estimate
+**3.** The ladder and fold are small and pure. Most of the work is threading it through every place her digits sing, the ambience, and the tests.
+
+### Dependencies
+None. It should go first: PTL-206 (the new instruments) builds on its proxies and sounds better on top of it.
 
 ## Activity
 
 - 2026-11-13 23:09 · claude · created in Todo
+- 2026-11-13 23:09 · claude · plan written
