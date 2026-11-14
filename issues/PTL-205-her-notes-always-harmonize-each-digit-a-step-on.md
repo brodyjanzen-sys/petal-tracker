@@ -4,7 +4,7 @@ title: "Her notes always harmonize: each digit a step on the chord, gently on th
 status: Awaiting Approval
 priority: high
 project: web
-milestone: null
+milestone: "M2 Avril & Xtal"
 labels: [audio, playtest]
 assignee: sound-designer
 estimate: 3
@@ -83,3 +83,4 @@ None. It should go first: PTL-206 (the new instruments) builds on its proxies an
 - 2026-11-13 23:09 · claude · plan written
 - 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
 - 2026-11-13 23:09 · claude · plan revised
+- 2026-11-13 23:59 · claude · milestone: none → M2 Avril & Xtal
