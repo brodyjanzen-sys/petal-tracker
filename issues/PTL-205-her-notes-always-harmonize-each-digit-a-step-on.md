@@ -1,7 +1,7 @@
 ---
 id: PTL-205
 title: "Her notes always harmonize: each digit a step on the chord, gently on the beat, no random pitches"
-status: Todo
+status: Awaiting Approval
 priority: high
 project: web
 milestone: null
@@ -81,3 +81,4 @@ None. It should go first: PTL-206 (the new instruments) builds on its proxies an
 
 - 2026-11-13 23:09 · claude · created in Todo
 - 2026-11-13 23:09 · claude · plan written
+- 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
