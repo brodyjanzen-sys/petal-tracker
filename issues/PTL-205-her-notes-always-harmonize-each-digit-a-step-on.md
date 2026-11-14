@@ -93,3 +93,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 01:05 · claude · status: Ready for Development → In Progress
 - 2026-11-14 01:31 · claude · comment: built in 15fbb4a on milestone/web-m2-avril-and-xtal — try: place ten numbers quickly then slowly on Dawn Garden; every note fits the chord and the line moves in small steps. Gate: 647 tests pass, typecheck clean, before/after render loudness equal (−16.8 dBFS RMS). Note: finished-digit shimmer now glides with each chord instead of muting; bells walk the chord. Soak not yet run (with PTL-206).
 - 2026-11-14 03:24 · claude · status: In Progress → QA
+- 2026-11-14 12:14 · brody · comment: Brody (try-it): happy
