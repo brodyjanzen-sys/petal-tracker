@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-205]
 branch: null
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-14
 ---
 
 ## User story
@@ -52,7 +52,7 @@ Today every voice is built from plain oscillators, and the echo is generated fro
 ## Plan
 
 ### Approach
-Two phases with one stop between them: candidates on a listening page → Brody picks → wire in and mix.
+Two phases, no stop between them (milestone decision, 2026-11-14): candidates and my best pick per instrument are wired in together; Brody picks by ear on the listening page at the milestone's try-it, and any swap is a fix-now (a one-line voice id change in the track JSON).
 
 **Phase 1: source, prepare, listen**
 1. **Source (licences checked file by file):**
@@ -67,7 +67,7 @@ Two phases with one stop between them: candidates on a listening page → Brody 
    - bass: a round sine with soft saturation;
    - tape: one shared WaveShaper plus a slowly modulated short delay on the music bus (one long-lived node set, never per note), and a very low hiss bed.
 4. **Listening page:** `?listen` (dev builds only, like `?dev`). Each instrument old vs. candidates across its range; Dawn Garden old vs. new; a placement run (with PTL-205's ladder). Plus offline-rendered WAVs to download.
-5. **Stop:** Brody listens on his phone and picks. His picks are recorded on the ticket (`--as brody`), and anything he doesn't like goes back for another round.
+5. **Picks at the try-it:** I wire in my best pick per instrument; at the milestone try-it Brody listens on his phone (speaker + AirPods) and picks. His picks are recorded on the ticket (`--as brody`); a swap is a fix-now commit before landing.
 
 **Phase 2: wire in, mix, verify**
 1. **A sampler voice** (`sampled(id)`): nearest zone, re-pitched within ±1.5 semitones, the velocity layer by velocity. Buffers decoded once and shared, and each note a Chain that disconnects itself, as today.
@@ -80,7 +80,7 @@ Two phases with one stop between them: candidates on a listening page → Brody 
 `audio/tools/` (prep script), `audio/LICENSES.md`, `web/public/audio/`, `web/src/audio/instruments.ts`, `engine.ts`, `tracks.ts`, `audio/tracks/*.json`, `web/scripts/sw.template.js` / `build.ts` (cache the audio), a `?listen` page under `web/src/dev/`, tests in `web/test/` (sampler zone/velocity choice, chains disposed, fallback while loading, size budget).
 
 ### Branch
-`audio/ptl-206-avril-xtal` from `staging`, after PTL-205 merges.
+`milestone/web-m2-avril-and-xtal` (milestone run), built on top of PTL-205; one commit.
 
 ### QA
 - **Gate:** tracker, tk, web `bun test`, typecheck, build (total size and audio size reported), engine.
@@ -98,9 +98,12 @@ Two phases with one stop between them: candidates on a listening page → Brody 
 ### Dependencies
 **Blocked by PTL-205** (the ladder: the piano plays her notes on it, and it touches the same engine code). The native app's PTL-161 (sampled instruments) can reuse the sets Brody picks here.
 
+Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-xtal.md
+
 ## Activity
 
 - 2026-11-13 23:09 · claude · created in Todo
 - 2026-11-13 23:09 · claude · plan written
 - 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
 - 2026-11-13 23:59 · claude · milestone: none → M2 Avril & Xtal
+- 2026-11-14 01:05 · claude · plan revised
