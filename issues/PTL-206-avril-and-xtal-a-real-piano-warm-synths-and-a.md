@@ -51,8 +51,54 @@ Today every voice is built from plain oscillators, and the echo is generated fro
 
 ## Plan
 
-_No plan yet._
+### Approach
+Two phases with one stop between them: candidates on a listening page → Brody picks → wire in and mix.
+
+**Phase 1: source, prepare, listen**
+1. **Source (licences checked file by file):**
+   - **Piano:** the [Versilian Community Sample Library](https://versilian-studios.com/vcsl/) (CC0, [mirror](https://github.com/sgossner/VCSL)) uprights, plus up to two other free pianos only if their licence allows bundling in an app. Treated "felt": a soft low-pass, a slower attack and close, dry placement, with any key/pedal noise the recordings carry kept quietly.
+   - **Bells, celesta, music box, kalimba:** VCSL's CC0 instruments where they exist, side by side with improved synth versions.
+   - **Space:** CC0/CC-BY room or plate impulse responses, and a designed impulse rendered offline (no licence needed) as the fallback.
+   - **The Rush break:** CC0 drum-machine one-shots, or synthesized, whichever is softer.
+2. **Prepare (a script in `audio/tools/`, reproducible):** trim, normalize, fade the tails at ~3–4 s, mono, zones every 3 semitones from C3 to C6 with two velocity layers, encoded as AAC `.m4a` (plays on iOS and Chrome). Files go in `web/public/audio/` and are cached by the service worker, within a ~6 MB budget.
+3. **Synths, rebuilt (`web/src/audio/instruments.ts`):**
+   - pad: 5 detuned voices per note with a slow filter drift;
+   - "ahh": a saw through two formant band-passes, gently moving;
+   - bass: a round sine with soft saturation;
+   - tape: one shared WaveShaper plus a slowly modulated short delay on the music bus (one long-lived node set, never per note), and a very low hiss bed.
+4. **Listening page:** `?listen` (dev builds only, like `?dev`). Each instrument old vs. candidates across its range; Dawn Garden old vs. new; a placement run (with PTL-205's ladder). Plus offline-rendered WAVs to download.
+5. **Stop:** Brody listens on his phone and picks. His picks are recorded on the ticket (`--as brody`), and anything he doesn't like goes back for another round.
+
+**Phase 2: wire in, mix, verify**
+1. **A sampler voice** (`sampled(id)`): nearest zone, re-pitched within ±1.5 semitones, the velocity layer by velocity. Buffers decoded once and shared, and each note a Chain that disconnects itself, as today.
+2. **Tracks:** each track's `instruments.lead` becomes the piano; pads and textures switch to the picks. `audio/tracks/*.json` and `audio/tracks/README.md` are updated, and the old synth voices stay as a fallback while samples load (the first notes never wait).
+3. **The Rush:** the soft break and walking round bass in place of the brushes, at today's Rush loudness or below.
+4. **Mix:** −18 LUFS measured on offline renders; the bus levels and the compressor tuned; checked on the iPhone speaker and AirPods.
+5. **Docs:** `docs/game-design/audio.md` §5 as built, `audio/LICENSES.md`, and a credits line in How Petal works if anything is CC-BY.
+
+### Files
+`audio/tools/` (prep script), `audio/LICENSES.md`, `web/public/audio/`, `web/src/audio/instruments.ts`, `engine.ts`, `tracks.ts`, `audio/tracks/*.json`, `web/scripts/sw.template.js` / `build.ts` (cache the audio), a `?listen` page under `web/src/dev/`, tests in `web/test/` (sampler zone/velocity choice, chains disposed, fallback while loading, size budget).
+
+### Branch
+`audio/ptl-206-avril-xtal` from `staging`, after PTL-205 merges.
+
+### QA
+- **Gate:** tracker, tk, web `bun test`, typecheck, build (total size and audio size reported), engine.
+- **Renders:** Dawn Garden old vs. new (idle and placing) as WAVs; LUFS script output.
+- **WebKit soak** D/G/placement storm: memory plateau ≤ today + 25 MB, live sounds bounded, flat elements and listeners.
+- **Screenshots:** the listening page (Read), and the app unchanged on screen.
+- **Playtest** (`playtest`): Brody on the test link, then Player One after the release.
+
+### Vibe check
+**Girly · chill · relaxing · fun:** a soft real piano under her fingers, dreamy pads, warm tape space. **Calm risks:** loudness or brightness jumps (LUFS-checked and faded), and memory on her phone (soak-checked).
+
+### Estimate
+**8.** Sourcing and licence checks, the prep pipeline, the sampler, the rebuilt synths, the tape and space, the Rush break, the listening page, the mix and the soak.
+
+### Dependencies
+**Blocked by PTL-205** (the ladder: the piano plays her notes on it, and it touches the same engine code). The native app's PTL-161 (sampled instruments) can reuse the sets Brody picks here.
 
 ## Activity
 
 - 2026-11-13 23:09 · claude · created in Todo
+- 2026-11-13 23:09 · claude · plan written
