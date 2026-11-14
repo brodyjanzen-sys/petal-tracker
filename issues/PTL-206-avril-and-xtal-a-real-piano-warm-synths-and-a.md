@@ -1,7 +1,7 @@
 ---
 id: PTL-206
 title: "Avril & Xtal: a real piano, warm synths and a real space for Petal's music"
-status: QA
+status: In Review
 priority: high
 project: web
 milestone: "M2 Avril & Xtal"
@@ -114,3 +114,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 03:22 · claude · comment: built in dda7727 on milestone/web-m2-avril-and-xtal — try: ?listen on the test link, flip Old/New on Dawn Garden at the Board and in the Rush, on speaker and AirPods. Gate: 697 tests, typecheck, build 3878 KB (audio 2542 KB); LUFS new vs old within ±0.8 LU, Rush quieter or level; offline soak +20 MB (≤ +25). Real-time WebKit soak can't play audio headless (clock stalls) — offline soak used instead.
 - 2026-11-14 03:24 · claude · status: In Progress → QA
 - 2026-11-14 12:14 · brody · comment: Brody (try-it): happy — picks kept as built (piano lead on all three tracks, chimes, analog pad + ahh)
+- 2026-11-14 12:14 · claude · status: QA → In Review
