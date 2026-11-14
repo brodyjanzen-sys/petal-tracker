@@ -1,7 +1,7 @@
 ---
 id: PTL-206
 title: "Avril & Xtal: a real piano, warm synths and a real space for Petal's music"
-status: Todo
+status: Awaiting Approval
 priority: high
 project: web
 milestone: null
@@ -102,3 +102,4 @@ Two phases with one stop between them: candidates on a listening page → Brody 
 
 - 2026-11-13 23:09 · claude · created in Todo
 - 2026-11-13 23:09 · claude · plan written
+- 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
