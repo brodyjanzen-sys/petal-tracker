@@ -1,7 +1,7 @@
 ---
 id: PTL-190
 title: "Rush without the streak; mistakes you can actually see"
-status: QA
+status: Done
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -45,3 +45,4 @@ _No plan yet._
 - 2026-11-03 07:57 · claude · comment: Released in web v0.2.2 (Brody: 'release when done', 2026-11-03): main 7b91b8e, tag v0.2.2, live on her link + test link; second open verified, no console errors. Gate: tracker valid, tk 13/13, web 127/127, typecheck clean, engine ✓.
 - 2026-11-03 07:57 · claude · status: In Progress → QA
 - 2026-11-13 22:28 · brody · comment: Brody (2026-11-13, chat): 'all good' — the Rush without the streak and the clearer mistakes feel right on her phone.
+- 2026-11-13 22:28 · claude · status: QA → Done
