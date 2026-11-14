@@ -115,3 +115,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 03:24 · claude · status: In Progress → QA
 - 2026-11-14 12:14 · brody · comment: Brody (try-it): happy — picks kept as built (piano lead on all three tracks, chimes, analog pad + ahh)
 - 2026-11-14 12:14 · claude · status: QA → In Review
+- 2026-11-14 12:28 · claude · comment: Review: 1, 2, 5, 6 fixed (piano tail fades before a clashing chord; decorative notes free their slot sooner; sparkle stays on chimes; failed load stops early — all tested, new tests fail pre-fix). 7 → PTL-207 (Backlog). Security (manual): no findings.
