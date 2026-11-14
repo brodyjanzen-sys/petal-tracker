@@ -4,7 +4,7 @@ title: "Avril & Xtal: a real piano, warm synths and a real space for Petal's mus
 status: Awaiting Approval
 priority: high
 project: web
-milestone: null
+milestone: "M2 Avril & Xtal"
 labels: [audio, design, playtest]
 assignee: sound-designer
 estimate: 8
@@ -103,3 +103,4 @@ Two phases with one stop between them: candidates on a listening page → Brody 
 - 2026-11-13 23:09 · claude · created in Todo
 - 2026-11-13 23:09 · claude · plan written
 - 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
+- 2026-11-13 23:59 · claude · milestone: none → M2 Avril & Xtal
