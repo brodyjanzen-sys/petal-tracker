@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-03
+updated: 2026-11-13
 ---
 
 ## User story
@@ -49,3 +49,4 @@ _No plan yet._
 - 2026-11-03 02:31 · qa-playtester · comment: WebKit soak (Playwright WebKit 27.2, iPhone 15 Pro profile, automated Journey play) on v0.2.1: A full app 8 min — WebContent 238→492 MB (+18 MB/min, no plateau), CPU web 95% / GPU-proc 86%; B no audio +5.4 MB/min (CPU 81/90); C reduced motion + no sky/FX +17 MB/min but CPU 30/40; D Isle idle flat (+1.5, CPU 11%); F board w/o moves flat; micro: pure node churn with disposal flat (152 MB). Causes fixed on fix/ptl-188b-webkit-soak: (1) per-frame style churn — --breath on #play every frame (inherited prop → ~1,900-element recalc) driving an animated 22–86px blur aura + soft-light blend; getComputedStyle per frame/particle in the canvases; 60 fps full-screen canvases → composited opacity layers, cached colours, 30 fps canvases (A after: CPU web 28% / GPU 49%). (2) audio: light renditions for Rush arps/sparkles, shared panners, onended cleared. (3) an audio clock that stalls while 'running' makes every note leak (reproduced: 666 live sounds) → stall guard + 12 s wall-clock expiry for one-shots; verified live with a frozen clock (sounds bounded 5–14, 42 released). Memory still rises ~12–16 MB/min during active play in desktop WebKit even with no sounds (likely lazy GC on a 64 GB Mac; unproven) → App health 0.2.2 now records uptime, Rush stage, sounds, audio state, DOM/anims and moves at each heartbeat and logs the previous session's snapshot on an unexpected restart. Needs her iPhone to confirm.
 - 2026-11-03 07:57 · claude · comment: Released in web v0.2.2 (Brody: 'release when done', 2026-11-03): main 7b91b8e, tag v0.2.2, live on her link + test link; second open verified, no console errors. Gate: tracker valid, tk 13/13, web 127/127, typecheck clean, engine ✓.
 - 2026-11-03 07:57 · claude · comment: WebKit soak (iPhone 15 Pro profile) on v0.2.2: CPU web/gpu 32%/45% (was 95%/86%), audio ≤48 live, DOM/timers/listeners flat — but page memory still rises (~189→418 MB in 3 min; fork's 8-min run +16.5 MB/min). Unexplained (possibly desktop WebKit lazy GC). Next: Brody's Safari Web Inspector session with her iPhone (memory timeline), App health after ~20 min Journey. Mitigation idea if it's real: recycle the AudioContext between puzzles.
+- 2026-11-13 22:28 · brody · comment: Brody (2026-11-13, chat): 'all good' — no more jumping back to the start screen on her iPhone (playtest on her phone, through v0.2.2–v0.3.0).
