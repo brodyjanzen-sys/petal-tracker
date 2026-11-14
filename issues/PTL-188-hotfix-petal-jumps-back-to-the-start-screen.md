@@ -1,7 +1,7 @@
 ---
 id: PTL-188
 title: "Hotfix: Petal jumps back to the start screen while she plays (iPhone)"
-status: QA
+status: Done
 priority: urgent
 project: web
 milestone: M0 Seedling
@@ -50,3 +50,4 @@ _No plan yet._
 - 2026-11-03 07:57 · claude · comment: Released in web v0.2.2 (Brody: 'release when done', 2026-11-03): main 7b91b8e, tag v0.2.2, live on her link + test link; second open verified, no console errors. Gate: tracker valid, tk 13/13, web 127/127, typecheck clean, engine ✓.
 - 2026-11-03 07:57 · claude · comment: WebKit soak (iPhone 15 Pro profile) on v0.2.2: CPU web/gpu 32%/45% (was 95%/86%), audio ≤48 live, DOM/timers/listeners flat — but page memory still rises (~189→418 MB in 3 min; fork's 8-min run +16.5 MB/min). Unexplained (possibly desktop WebKit lazy GC). Next: Brody's Safari Web Inspector session with her iPhone (memory timeline), App health after ~20 min Journey. Mitigation idea if it's real: recycle the AudioContext between puzzles.
 - 2026-11-13 22:28 · brody · comment: Brody (2026-11-13, chat): 'all good' — no more jumping back to the start screen on her iPhone (playtest on her phone, through v0.2.2–v0.3.0).
+- 2026-11-13 22:28 · claude · status: QA → Done
