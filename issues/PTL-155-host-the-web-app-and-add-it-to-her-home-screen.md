@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-154]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-13
 ---
 
 ## User story
@@ -45,3 +45,4 @@ _No plan yet._
 - 2026-11-02 21:27 · claude · status: Todo → In Progress
 - 2026-11-02 22:22 · claude · comment: Preview channel set up (2026-11-02): Cloudflare Pages branch 'preview' → https://preview.petal-bloom-1g8.pages.dev for Brody's testing; production (her link) only changes on 'release'.
 - 2026-11-02 22:55 · claude · comment: v0.2.0 is live on her link. Remaining: add it to her iPhone's home screen (Safari → Share → Add to Home Screen) — the gift moment.
+- 2026-11-13 22:28 · brody · comment: Brody (2026-11-13, chat): 'all good' — Petal is on her home screen and she plays it there.
