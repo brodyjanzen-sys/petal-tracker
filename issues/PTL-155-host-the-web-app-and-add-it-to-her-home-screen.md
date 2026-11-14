@@ -21,11 +21,11 @@ As Brody, I want the Petal web app hosted at a private-feeling HTTPS address and
 
 ## Acceptance criteria
 
-- [ ] Hosting chosen by Brody and set up (HTTPS, free tier); the address isn't guessable or spoilery
-- [ ] No personal content (love notes, dates, names) in the public web build — that stays native-only
-- [ ] Deployed build works from the URL on an iPhone: Share → Add to Home Screen → launches standalone, plays offline
-- [ ] Redeploy is one documented command (recorded in docs/local-dev.md)
-- [ ] Brody tries it on his own phone first, then installs it on hers (the release ritual)
+- [x] Hosting chosen by Brody and set up (HTTPS, free tier); the address isn't guessable or spoilery
+- [x] No personal content (love notes, dates, names) in the public web build — that stays native-only
+- [x] Deployed build works from the URL on an iPhone: Share → Add to Home Screen → launches standalone, plays offline
+- [x] Redeploy is one documented command (recorded in docs/local-dev.md)
+- [x] Brody tries it on his own phone first, then installs it on hers (the release ritual)
 
 ## QA test points
 

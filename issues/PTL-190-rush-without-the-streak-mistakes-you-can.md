@@ -21,10 +21,10 @@ As Player One, I want the Rush to feel exciting without anything streaking acros
 
 ## Acceptance criteria
 
-- [ ] No sweep/streak ever crosses the board's cells; Rush beat energy lives in the rim, aura and world instead
-- [ ] A wrong number (Gentle mode) is clearly noticeable: the digit turns a strong rose, a rose ring stays on the cell until fixed, a clearer wobble + the soft sigh
-- [ ] The digit it clashes with (row/column/box) gets a matching rose outline so she sees why (Gentle + Teacher)
-- [ ] Still calm: no harsh red, no buzzer, contrast ≥ 4.5:1 in Dawn and Moonlight; Reduce Motion → no wobble
+- [x] No sweep/streak ever crosses the board's cells; Rush beat energy lives in the rim, aura and world instead
+- [x] A wrong number (Gentle mode) is clearly noticeable: the digit turns a strong rose, a rose ring stays on the cell until fixed, a clearer wobble + the soft sigh
+- [x] The digit it clashes with (row/column/box) gets a matching rose outline so she sees why (Gentle + Teacher)
+- [x] Still calm: no harsh red, no buzzer, contrast ≥ 4.5:1 in Dawn and Moonlight; Reduce Motion → no wobble
 
 ## QA test points
 

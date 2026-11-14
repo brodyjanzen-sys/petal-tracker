@@ -21,10 +21,10 @@ As Player One, I want to play the Journey without Petal suddenly jumping back to
 
 ## Acceptance criteria
 
-- [ ] Every per-note audio chain disconnects itself when it ends (all voices, beat/rush hits, UI ticks); a polyphony cap protects against bursts
-- [ ] Hidden views stop animating and leave the compositor (`display:none` after fade); no heavy world layers render under the board
-- [ ] If iOS restarts the app anyway, Petal resumes exactly where she was (same screen, same puzzle) without the "touch to bloom" splash; music wakes on her first touch
-- [ ] A small on-device diagnostics log (restarts + errors) Brody can open from Settings to confirm the fix
+- [x] Every per-note audio chain disconnects itself when it ends (all voices, beat/rush hits, UI ticks); a polyphony cap protects against bursts
+- [x] Hidden views stop animating and leave the compositor (`display:none` after fade); no heavy world layers render under the board
+- [x] If iOS restarts the app anyway, Petal resumes exactly where she was (same screen, same puzzle) without the "touch to bloom" splash; music wakes on her first touch
+- [x] A small on-device diagnostics log (restarts + errors) Brody can open from Settings to confirm the fix
 
 ## QA test points
 

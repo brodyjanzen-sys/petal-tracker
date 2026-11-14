@@ -21,12 +21,12 @@ As Player One, I want puzzles that feel doable and a board that never fills up w
 
 ## Acceptance criteria
 
-- [ ] Gentle mode (default): a wrong number blushes, wobbles, then floats away as a petal, leaving a crossed-out note of that number in the cell; never a penalty
-- [ ] Existing boards: wrong numbers in her in-progress games float away on first open after the update (crossed-out notes kept), with a soft line from Petal
-- [ ] Puzzle bank rebuilt: Gentle 44–48 givens (singles only), Easy ~38–42, Medium ~33–35, Hard/Expert unchanged-ish; uniqueness + soundness tests still pass
-- [ ] Journey curve much slower (chapter 1 all Gentle; chapter 2 Gentle→Easy; …) + invisible adaptation (struggle → gentler next; two smooth solves → step up)
-- [ ] "Something gentler" from the difficulty petals on any board: swap to an easier puzzle at the same stone, no penalty
-- [ ] Teacher/Purist keep their behaviour; Settings copy explains Gentle ("wrong numbers float away")
+- [x] Gentle mode (default): a wrong number blushes, wobbles, then floats away as a petal, leaving a crossed-out note of that number in the cell; never a penalty
+- [x] Existing boards: wrong numbers in her in-progress games float away on first open after the update (crossed-out notes kept), with a soft line from Petal
+- [x] Puzzle bank rebuilt on a per-stone curve (as built): the Journey's first stone starts at 52 givens, singles only, easing down to ~26 by the last place, with fish/wings only from stone 76; uniqueness + soundness tests still pass
+- [x] Journey curve much slower, a gentle ramp across all 81 stones, + invisible adaptation that only ever eases (Brody: "it has to BE gentle, gradually increasing"): a too-hard Journey board in progress is quietly replaced, or kept and tidied if it's at least half done
+- [x] ~~"Something gentler" button~~ dropped by Brody (2026-11-02: "no gentler option. it has to BE gentle, gradually increasing."); no gentler-puzzle UI anywhere
+- [x] Teacher/Purist keep their behaviour; Settings copy explains Gentle ("wrong numbers float away")
 
 ## QA test points
 
