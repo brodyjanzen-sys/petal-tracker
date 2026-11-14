@@ -10,7 +10,7 @@ assignee: sound-designer
 estimate: 8
 parent: null
 blocked_by: [PTL-205]
-branch: null
+branch: milestone/web-m2-avril-and-xtal
 created: 2026-11-13
 updated: 2026-11-14
 ---
@@ -109,3 +109,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 01:05 · claude · plan revised
 - 2026-11-14 01:05 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-14 01:05 · brody · comment: approved in chat — milestone plan
+- 2026-11-14 01:31 · claude · branch: none → milestone/web-m2-avril-and-xtal
