@@ -64,7 +64,7 @@ Brody (2026-11-13): "when it plays the random tones in a line it sounds too aton
 - **Gate:** `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`, engine tests.
 - **Unit:** the QA test points above.
 - **Listen proxies:** 200 seeded placements across all three tracks and both Isles' soundscapes (Dawn Garden woken, Petal Steps' wind, Mist Lake's echo): 0 clashes; leaps folded; every ambience pitch a chord tone.
-- **Rendered audio:** an offline render (OfflineAudioContext in WebKit) of 30 s of fast placement before and after, as WAV files on the listening page, so Brody can compare by ear.
+- **Rendered audio:** an offline render (OfflineAudioContext in WebKit) of 30 s of fast placement before and after, as two WAV files Brody can compare by ear (the listening page itself arrives with PTL-206).
 - **WebKit soak** (variant D + a placement storm): live sounds stay bounded, with no new nodes per note.
 - **Playtest** (`playtest`): Brody on the test link on his phone's speaker, then Player One after the release.
 
@@ -82,3 +82,4 @@ None. It should go first: PTL-206 (the new instruments) builds on its proxies an
 - 2026-11-13 23:09 · claude · created in Todo
 - 2026-11-13 23:09 · claude · plan written
 - 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
+- 2026-11-13 23:09 · claude · plan revised
