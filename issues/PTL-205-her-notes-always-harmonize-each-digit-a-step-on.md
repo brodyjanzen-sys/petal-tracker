@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-14
 ---
 
 ## User story
@@ -58,7 +58,7 @@ Brody (2026-11-13): "when it plays the random tones in a line it sounds too aton
 `web/src/audio/theory.ts`, `engine.ts`, `soundscape.ts`, `instruments.ts` (ambience pitch only); tests `web/test/theory.test.ts`, new `web/test/harmony.test.ts`; existing Duet/Chime Tree/echo tests updated to the ladder (expectations change only where the note itself changes; none weakened). `docs/game-design/audio.md` §3 (the harmonizer) updated as built. No tracks' JSON change. No visuals change.
 
 ### Branch
-`audio/ptl-205-notes-harmonize` from `staging`, squash-merged back.
+`milestone/web-m2-avril-and-xtal` (milestone run), built first; one commit.
 
 ### QA
 - **Gate:** `scripts/tk validate`, tk tests, web `bun test`, `bun run typecheck`, `bun run build`, engine tests.
@@ -77,6 +77,8 @@ Brody (2026-11-13): "when it plays the random tones in a line it sounds too aton
 ### Dependencies
 None. It should go first: PTL-206 (the new instruments) builds on its proxies and sounds better on top of it.
 
+Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-xtal.md
+
 ## Activity
 
 - 2026-11-13 23:09 · claude · created in Todo
@@ -84,3 +86,4 @@ None. It should go first: PTL-206 (the new instruments) builds on its proxies an
 - 2026-11-13 23:09 · claude · status: Todo → Awaiting Approval
 - 2026-11-13 23:09 · claude · plan revised
 - 2026-11-13 23:59 · claude · milestone: none → M2 Avril & Xtal
+- 2026-11-14 01:05 · claude · plan revised
