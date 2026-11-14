@@ -1,7 +1,7 @@
 ---
 id: PTL-206
 title: "Avril & Xtal: a real piano, warm synths and a real space for Petal's music"
-status: Ready for Development
+status: In Progress
 priority: high
 project: web
 milestone: "M2 Avril & Xtal"
@@ -110,3 +110,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 01:05 · brody · status: Awaiting Approval → Ready for Development
 - 2026-11-14 01:05 · brody · comment: approved in chat — milestone plan
 - 2026-11-14 01:31 · claude · branch: none → milestone/web-m2-avril-and-xtal
+- 2026-11-14 01:31 · claude · status: Ready for Development → In Progress
