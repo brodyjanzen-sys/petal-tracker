@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-180]
 branch: fix/ptl-201-road-rewind
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-13
 ---
 
 ## User story
@@ -189,3 +189,4 @@ Built as planned. Where the build settled a detail:
   Vibe check: chill · fun — only the dots go back; her garden, Bloom, songs, picture and Dawn Garden's postcard stay, and the arrival makes it a beginning.
 - 2026-11-07 20:29 · claude · status: In Review → Ready to Merge
 - 2026-11-07 20:29 · claude · comment: Merged to staging as cba6cd2 (Brody 'happy' on the round-6 test link). Left open — code merged ≠ done. Outstanding: (1) Brody backs up her save on her phone before the release (Settings → Backup → Save, keep the file private); (2) at the release, Brody next to her for the first open; (3) playtest on her phone: the arrival plays, Petal Steps pale with stone 1 glowing, garden/Bloom/songs as she left them, Dawn Garden's postcard in the scrapbook. Then Done.
+- 2026-11-13 20:03 · claude · comment: Released in web v0.4.0 (main dd39240, tag v0.4.0), published to her link 2026-11-13 after Brody confirmed her save was backed up. Live smoke test on her link (WebKit iPhone 15 Pro, a save shaped like hers: Petal Steps stone 6, unmarked): rewound to {1,0} with the mark set, petals and Dawn Garden's postcard kept; Home in full colour; the first Road tap plays Petal Steps' arrival, then Petal Steps pale with stone 1 glowing. No console errors. Outstanding: Brody's check on her phone (the arrival plays; garden, Bloom, songs, picture and Dawn Garden's postcard as she left them). Then Done.
