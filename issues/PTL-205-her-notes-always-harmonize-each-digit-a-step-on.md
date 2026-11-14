@@ -95,3 +95,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 03:24 · claude · status: In Progress → QA
 - 2026-11-14 12:14 · brody · comment: Brody (try-it): happy
 - 2026-11-14 12:14 · claude · status: QA → In Review
+- 2026-11-14 12:28 · claude · comment: Review: 3, 8, 9 fixed (Chime Tree strictly rises — regression test fails pre-fix; one ladder per tap; shared tonesBetween). 4 dismissed (9 ms tape delay below audibility). Security: none.
