@@ -34,3 +34,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-14 12:28 · claude · created in Backlog
+- 2026-11-14 12:28 · claude · comment: From the web M2 milestone /code-review (finding 7): the ?listen old/new comparison runs through production engine paths as `if (this.vintage)` branches (kick, roll, rain-groove snare, beatTone, space, buildTape, VERB_OUT). Once Brody's picks are final, either remove the vintage path or express it as track data (e.g. rush.kit set by vintageOf()). Vibe: none directly — keeps her build lean.
