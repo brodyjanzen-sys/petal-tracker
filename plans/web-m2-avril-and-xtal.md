@@ -1,5 +1,5 @@
 # Web M2 Avril & Xtal: milestone plan
-Status: draft. Recon: `staging` dae72f2, 2026-11-14.
+Status: approved by Brody 2026-11-14. Recon: `staging` dae72f2, 2026-11-14.
 
 **What this milestone gives her.** Petal's music grows up. Every number she places plays a note that
 belongs to the song: a step on a ladder built from the chord sounding now, landing gently on the beat
