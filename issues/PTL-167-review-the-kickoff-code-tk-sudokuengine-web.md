@@ -32,7 +32,15 @@ As Brody, I want the code that landed at kickoff reviewed properly, because it w
 
 ## Plan
 
-_No plan yet._
+**Milestone:** M1 First Bloom, ticket 3. Blocked by PTL-7 (fixes go through the new gate).
+
+**Approach.** `/code-review` over `tools/tk` and `Packages/SudokuEngine` (about 5,800 lines, as they stand on the milestone branch), plus `/security-review` of `tk serve` (the local board on 127.0.0.1 that writes the tracker). The finished web app is out of scope (decided in planning). Each finding: fixed in this milestone when small, with a test that fails before the fix; engine fixes keep the soundness property and never weaken a test; anything bigger becomes a Backlog ticket in the right project. A findings summary (fixed / ticketed / dismissed with reason) goes on this ticket.
+
+**Touches:** `tools/tk/`, `Packages/SudokuEngine/`, only where findings land.
+**Tests:** `bash scripts/qa.sh` green after the fixes; each fix's new test shown failing before and passing after.
+**`playtest`:** no. **Calm risks:** none. **Vibe check:** chill, no surprises later from code nobody reviewed.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
@@ -40,3 +48,4 @@ _No plan yet._
 - 2026-12-18 16:48 · claude · milestone: M0 Seedling → M1 First Bloom
 - 2026-12-18 16:48 · claude · blocked_by: +PTL-7
 - 2026-12-18 16:48 · claude · title: "Review the kickoff code (tk, SudokuEngine, web) — merged before review" → "Review the kickoff code (tk, SudokuEngine) — merged before review"
+- 2026-12-18 16:49 · claude · plan written
