@@ -4,7 +4,7 @@ title: "Christmas cut: fit M2 The Gift to 2026-12-24"
 status: Canceled
 priority: high
 project: ship
-milestone: M2 The Gift
+milestone: null
 labels: [human, docs]
 assignee: game-designer
 estimate: 2
@@ -40,3 +40,4 @@ _No plan yet._
 - 2026-11-02 19:58 · claude · created in Todo
 - 2026-12-18 14:23 · claude · comment: Canceled by Brody 2026-12-18: there's no Christmas deadline. The native app ships when it's ready, project by project.
 - 2026-12-18 14:23 · brody · status: Todo → Canceled
+- 2026-12-18 14:28 · brody · milestone: M2 The Gift → none
