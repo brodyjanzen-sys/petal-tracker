@@ -32,9 +32,18 @@ As Brody, I want to pick the app's real name (Petal is a codename), so the icon,
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M0 Seedling, ticket 3, in the same sitting as PTL-13 (no blockers).
+
+**Approach.** I write a 6–10 name shortlist with short reasons, in chat only: options inspired by her never go in the tracker, git or the devlog. Brody picks. Bundle id `com.brodyjanzen.petal` (decided in planning; permanent once on TestFlight or iCloud). PTL-8 sets the display name via `InfoPlist.xcstrings` (`CFBundleDisplayName`); "Petal" stays the codename in code, targets and scheme. If no pick by build time, it ships as "Petal" and the pick is a one-line change at the milestone check. Only the picked name is recorded here.
+
+**Touches:** `App/project.yml`, `App/Petal/Resources/InfoPlist.xcstrings` (both created in PTL-8).
+**Tests & screenshots:** a simulator home-screen screenshot, label not truncated.
+**`playtest`:** no. **Calm risks:** none. **Vibe check:** girly, her name under the icon.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
 - 2026-12-18 16:48 · claude · milestone: M1 First Bloom → M0 Seedling
+- 2026-12-18 16:49 · claude · plan revised
