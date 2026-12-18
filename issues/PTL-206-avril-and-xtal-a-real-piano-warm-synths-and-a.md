@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-205]
 branch: milestone/web-m2-avril-and-xtal
 created: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-18
 ---
 
 ## User story
@@ -116,3 +116,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 12:14 · brody · comment: Brody (try-it): happy — picks kept as built (piano lead on all three tracks, chimes, analog pad + ahh)
 - 2026-11-14 12:14 · claude · status: QA → In Review
 - 2026-11-14 12:28 · claude · comment: Review: 1, 2, 5, 6 fixed (piano tail fades before a clashing chord; decorative notes free their slot sooner; sparkle stays on chimes; failed load stops early — all tested, new tests fail pre-fix). 7 → PTL-207 (Backlog). Security (manual): no findings.
+- 2026-12-18 14:23 · claude · comment: Canceled by Brody 2026-12-18: the music doesn't sound good enough to ship. The code is kept as git tag archive/web-m2-avril-and-xtal; music is revisited in the native app (project sound).
