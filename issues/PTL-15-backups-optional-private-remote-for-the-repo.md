@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -32,8 +32,17 @@ As Brody, I want an off-machine backup of the code and the tracker, so months of
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M1 First Bloom, ticket 4 (no blockers). Human step.
+
+**Approach.** Decision (planning, 2026-12-18): a second private GitHub repo for the tracker; the code already backs up to `origin` (private). Brody creates an empty private repo (e.g. `petal-tracker`) before M1. In the run: check that no secrets file is tracked in either repo (`git ls-files | grep -i secrets.local`, both repos); update `docs/local-dev.md` and add an update note to `docs/adr/0002-local-tracker.md`; devlog entry. Adding the remote and pushing are never inside a command: they happen in chat, only on Brody's word "push", every time. The ticket stays open (Ready to Merge) until the first push is done.
+
+**Touches:** `docs/local-dev.md`, `docs/adr/0002-local-tracker.md`, `docs/devlog.md`.
+**Tests:** the `git ls-files` check returns nothing on both repos; after the push, the remote shows the tracker's latest commit.
+**`playtest`:** no. **Calm risks:** secret tickets live in a private repo she can't see. **Vibe check:** chill, months of work and her secrets are safe if this Mac dies.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-12-18 16:49 · claude · plan revised
