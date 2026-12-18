@@ -21,13 +21,13 @@ As Brody, I want the code that landed at kickoff reviewed properly, because it w
 
 ## Acceptance criteria
 
-- [ ] `/code-review` run once over `tools/tk`, `Packages/SudokuEngine` and `web/` (and `/security-review` over `tk serve`'s local HTTP endpoints and the web app's storage/import)
+- [ ] `/code-review` run once over `tools/tk` and `Packages/SudokuEngine`, and `/security-review` over `tk serve`'s local HTTP endpoints. The finished web app is out of scope (decided 2026-12-18: any fix there would mean a release to her phone)
 - [ ] Every finding fixed on a ticket branch, or consciously scoped out into a new ticket
 - [ ] Findings summary recorded on this ticket
 
 ## QA test points
 
-- After fixes: `bash scripts/swift-test.sh`, `bun test tools/tk`, `cd web && bun test && bun run build` all green.
+- After fixes: `bash scripts/qa.sh` green (it runs `swift-test.sh` and `bun test tools/tk`).
 - Vibe: chill — no surprises later
 
 ## Plan

@@ -21,18 +21,18 @@ As Brody, I want Xcode and the iOS tools installed on my Mac, so that agents can
 
 ## Acceptance criteria
 
-- [ ] Xcode installed (Mac App Store, or the `.xip` from developer.apple.com as in `docs/local-dev.md`) and opened once so it finishes installing components
-- [ ] `sudo xcode-select -s /Applications/Xcode.app` run, so plain `xcodebuild` works in any terminal (our scripts also find Xcode on their own via `scripts/env.sh`)
-- [ ] License accepted (`sudo xcodebuild -license accept`, or by agreeing when Xcode first opens)
+- [ ] Xcode 27 installed (the `.xip` from developer.apple.com as in `docs/local-dev.md`) and opened once so it finishes installing components
+- [ ] Plain `xcodebuild` works without `sudo xcode-select` (our scripts find Xcode on their own via `scripts/env.sh`)
+- [ ] License accepted (by agreeing when Xcode first opens)
 - [ ] An iOS Simulator runtime installed (Xcode › Settings › Components) and an iPhone simulator boots
-- [ ] `brew install xcodegen swiftlint swiftformat` done; each tool prints a version (Xcode also ships Apple's `swift-format`)
-- [ ] Versions recorded on this issue with `scripts/tk comment PTL-4 "…"`
+- [ ] `brew install xcodegen swiftlint` done; each tool prints a version (no formatter in the gate; Xcode ships Apple's `swift-format` if one is ever wanted)
+- [ ] Versions recorded on this issue with `scripts/tk comment PTL-4 "…"`, and a `docs/devlog.md` entry
 
 ## QA test points
 
 - `xcodebuild -version` prints an Xcode version, not an error about Command Line Tools.
 - `xcrun simctl list runtimes` lists an iOS runtime.
-- `xcodegen --version`, `swiftlint version` and `swiftformat --version` all succeed.
+- `xcodegen --version` and `swiftlint version` succeed.
 - `bash scripts/swift-test.sh` still passes with full Xcode selected.
 
 ## Plan

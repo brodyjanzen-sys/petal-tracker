@@ -21,9 +21,9 @@ As Brody, I want to pick the app's real name (Petal is a codename), so the icon,
 
 ## Acceptance criteria
 
-- [ ] A shortlist of 6–10 names with short rationales (including options inspired by her, chosen privately)
-- [ ] Brody picks one; bundle id decided (reverse-DNS under his Apple ID)
-- [ ] Display name set in the project; codename kept internally
+- [ ] A shortlist of 6–10 names with short rationales, given in chat only (options inspired by her never go in the tracker or git)
+- [ ] Brody picks one; bundle id `com.brodyjanzen.petal` (decided 2026-12-18 in planning)
+- [ ] Display name set in the project (`InfoPlist.xcstrings`); codename Petal kept internally
 
 ## QA test points
 

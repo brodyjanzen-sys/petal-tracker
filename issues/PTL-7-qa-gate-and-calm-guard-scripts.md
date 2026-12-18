@@ -21,9 +21,9 @@ As Brody, I want one command that tells me whether a change is safe to merge —
 
 ## Acceptance criteria
 
-- [ ] `scripts/qa.sh` runs, in order: `scripts/swift-test.sh`, `scripts/tk validate`, SwiftLint and SwiftFormat (lint mode) when installed, and `xcodebuild test` once the app project exists
+- [ ] `scripts/qa.sh` runs, in order: `scripts/tk validate`, `bun test tools/tk`, `scripts/swift-test.sh`, SwiftLint (errors fail, warnings show; one `.swiftlint.yml` tuned to our style), `scripts/app-test.sh` (`xcodebuild test`), `scripts/check-calm.sh`, and `cd web && bun run check` only when `web/` differs from `staging`. No formatter step
 - [ ] Missing optional tools show as "skipped", never as failures; any real failure makes the script exit non-zero
-- [ ] `scripts/check-calm.sh` fails on hard-coded user-facing strings in app code outside the String Catalog
+- [ ] `scripts/check-calm.sh` fails on user-facing string literals (`Text`, `Label`, `Button`, …) missing from the committed String Catalog, and on `Text(verbatim:)`
 - [ ] `scripts/check-calm.sh` fails on raw colours (`Color(red:…)`, hex literals, `Color.red`, `UIColor(…)`) outside the design-system package
 - [ ] `scripts/check-calm.sh` fails on stress words ("Game Over", "Wrong!", "Hurry", "Time's up", "Failed", …) in app sources and strings
 - [ ] An allowlist file lets intentional exceptions through, each with a reason

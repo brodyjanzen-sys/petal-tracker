@@ -92,7 +92,7 @@ In the run: check that no secrets file is tracked in either repo, and update loc
 
 ## Before the build — Brody
 - **Before M0:**
-  - Install the two MCP connectors. After you approve, I'll give you exact commands I've checked first (local-dev.md's install line doesn't match the tap that's installed). Then start a fresh session, because new connectors only load when a session starts.
+  - Install the two MCP connectors with the commands in `docs/local-dev.md` § One-time setup, step 3 (checked against MobileBuildMCP's README on 2026-12-18). Then start a fresh session, because new connectors only load when a session starts.
   - Have her iPhone model and iOS version handy (Settings → General → About).
 - **Before M1:** create an empty private GitHub repo for the tracker (e.g. `petal-tracker`).
 

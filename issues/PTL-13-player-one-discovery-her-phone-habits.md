@@ -23,13 +23,15 @@ As Brody, I want to answer a short questionnaire about her, so Petal can be desi
 
 - [ ] Her iPhone model and iOS version recorded here (sets the deployment target and whether on-device AI is possible)
 - [ ] Current sudoku app, usual difficulty, when/where she plays, sound on or off — recorded here
+- [ ] What she loves and what bugs her in the web app (v0.4.0), and whether she plays it with sound — recorded here (folded in from PTL-12, canceled 2026-12-18)
+- [ ] `App/Personal/Secrets.example.json` gives the shape of the personal file (keys only, no values)
 - [ ] Personal material (names, dates, songs, inside jokes, notes) goes only into `App/Personal/Secrets.local.json`, never this ticket
 - [ ] Vision and design brief updated with the non-personal findings
 
 ## QA test points
 
 - `git check-ignore App/Personal/Secrets.local.json` confirms the personal file is ignored.
-- Deployment target in `App/project.yml` matches her iOS version.
+- Deployment target in `App/project.yml` (iOS 26) is no newer than her iOS version; the default simulator in `scripts/env.sh` matches her phone's screen.
 - Vibe: girly (personal, made for her)
 
 ## Plan

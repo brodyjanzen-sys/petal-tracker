@@ -21,7 +21,7 @@ As Brody, I want Claude to be able to build, run, tap and screenshot the app its
 
 ## Acceptance criteria
 
-- [ ] MobileBuildMCP installed (`brew tap getsentry/xcodebuildmcp && brew install mobilebuildmcp`) and added (`claude mcp add MobileBuildMCP -- mobilebuildmcp mcp`)
+- [ ] MobileBuildMCP installed (`brew tap getsentry/xcodebuildmcp && brew install mobilebuildmcp`) and added (`claude mcp add MobileBuildMCP -- mobilebuildmcp mcp`), by Brody before the M0 run (new connectors load only in a fresh session)
 - [ ] Xcode → Settings → Intelligence MCP server enabled and added (`claude mcp add --transport stdio xcode -- xcrun mcpbridge`)
 - [ ] Claude demonstrates: launch the app in the simulator, tap the screen, capture a screenshot
 - [ ] Steps recorded in `docs/devlog.md` and `docs/local-dev.md`
