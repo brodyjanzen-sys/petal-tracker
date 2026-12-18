@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-8]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -34,8 +34,20 @@ As Brody, I want `bash scripts/run-sim.sh` to build and open the app in the simu
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M0 Seedling, ticket 5. Blocked by PTL-8.
+
+**Approach.** Two small bash scripts on top of PTL-8's `scripts/env.sh` (default simulator, `DEVELOPER_DIR`, never `sudo xcode-select`):
+- `scripts/run-sim.sh [simulator name]`: boot the simulator if needed, build with the same `xcodebuild` call as `app-test.sh` (derived data under `out/`), install, launch `com.brodyjanzen.petal`, bring Simulator.app forward.
+- `scripts/shoot.sh <name> [--dark]`: set the booted simulator's appearance, `xcrun simctl io booted screenshot` to `out/screens/<name>.png` (gitignored via `out/`).
+- Friendly, plain-language errors with what to do and a non-zero exit when there is no full Xcode (`PETAL_HAS_XCODE=0`), no iOS runtime, or no simulator of that name.
+
+**Touches:** `scripts/run-sim.sh`, `scripts/shoot.sh` (new), `docs/local-dev.md` (everyday commands).
+**Tests & screenshots:** both scripts from a shut-down simulator; the PNG written and read; a run with `DEVELOPER_DIR` pointed at Command Line Tools shows the helpful message and exits non-zero.
+**`playtest`:** no. **Calm risks:** none. **Vibe check:** chill, trying a change is one command.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-12-18 16:49 · claude · plan revised
