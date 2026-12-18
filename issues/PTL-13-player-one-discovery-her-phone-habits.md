@@ -1,7 +1,7 @@
 ---
 id: PTL-13
 title: "Player One discovery: her phone, habits, favourites & dates"
-status: Todo
+status: Awaiting Approval
 priority: high
 project: foundations
 milestone: M0 Seedling
@@ -51,3 +51,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-11-02 19:52 · claude · created in Todo
 - 2026-12-18 16:48 · claude · milestone: M1 First Bloom → M0 Seedling
 - 2026-12-18 16:49 · claude · plan revised
+- 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
