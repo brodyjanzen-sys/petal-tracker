@@ -34,10 +34,19 @@ As Claude, I want to render any PetalKit or PetalWorld view to a PNG on macOS, s
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M1 First Bloom, ticket 1. Blocked by PTL-8 (the PetalKit seed).
+
+**Approach.** A test-only `PetalSnapshot` library target inside the PetalKit package, never linked into the app (PetalWorld's tests can use it later). `snapshot(view, name:, size:, theme:)` renders with `ImageRenderer` on the main actor at the given scale and writes a PNG via ImageIO to `out/snapshots/<name>.png`. An optional `compare(to:)` checks a committed reference in `Packages/PetalKit/Tests/PetalKitTests/References/` with a small tolerance (each channel within 2/255 on at least 99.9% of pixels) and writes a diff PNG on failure. `PETAL_RECORD_SNAPSHOTS=1 bash scripts/swift-test.sh PetalKit` re-records. First specimen: `SkyBackground` at 393×852 in Dawn and Moonlight, with references. Documented in `docs/architecture.md` § Testing layers, including the note that a macOS update can shift pixels (re-record on purpose, never loosen the tolerance).
+
+**Touches:** `Packages/PetalKit/Package.swift`, `Packages/PetalKit/Sources/PetalSnapshot/` (new), `Packages/PetalKit/Tests/PetalKitTests/` (+ `References/`), `docs/architecture.md`.
+**Tests & screenshots:** `bash scripts/swift-test.sh PetalKit`; both PNGs read; temporarily changing a sky token makes the comparison fail, reverting makes it pass (shown, then reverted).
+**`playtest`:** no. **Calm risks:** none. **Vibe check:** chill, visual changes are caught before anyone sees them.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
 - 2026-12-18 16:48 · claude · milestone: M0 Seedling → M1 First Bloom
 - 2026-12-18 16:48 · claude · blocked_by: +PTL-8
+- 2026-12-18 16:49 · claude · plan revised
