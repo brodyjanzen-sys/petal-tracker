@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -40,3 +40,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-12-18 16:49 · claude · comment: Heads-up from the foundations master plan: PTL-8 creates a seed Packages/PetalKit with only the Dawn and Moonlight sky tokens, a SkyBackground view and system light/dark theming; PTL-11 adds a test-only PetalSnapshot target to it. This ticket grows that seed into the full token set rather than creating the package. See tracker/plans/foundations.md § Shared pieces.
