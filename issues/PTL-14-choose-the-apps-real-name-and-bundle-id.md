@@ -4,7 +4,7 @@ title: "Choose the app's real name & bundle id"
 status: Todo
 priority: medium
 project: foundations
-milestone: M1 First Bloom
+milestone: M0 Seedling
 labels: [human]
 assignee: brody
 estimate: 1
@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -37,3 +37,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-12-18 16:48 · claude · milestone: M1 First Bloom → M0 Seedling
