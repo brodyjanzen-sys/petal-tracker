@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -40,3 +40,4 @@ _Plan via /ticket-plan._
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-12-18 16:49 · brody · comment: Canceled in planning (2026-12-18): the web app she has played since v0.4.0 replaced the feel prototype. What she loves and what bugs her in the web app is now part of PTL-13's questions. Master plan: tracker/plans/foundations.md
