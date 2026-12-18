@@ -1,7 +1,7 @@
 ---
 id: PTL-4
 title: "Install Xcode & the iOS toolchain"
-status: Todo
+status: Awaiting Approval
 priority: urgent
 project: foundations
 milestone: M0 Seedling
@@ -53,3 +53,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-11-02 19:38 · ios-engineer · plan written
 - 2026-11-02 19:46 · brody · milestone: Toolchain → M0 Seedling
 - 2026-12-18 16:49 · claude · plan revised
+- 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
