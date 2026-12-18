@@ -39,23 +39,19 @@ As Brody, I want one command that tells me whether a change is safe to merge —
 
 ## Plan
 
-### Approach
-Two small bash scripts with no dependencies beyond what's installed. `qa.sh` is an orchestrator: it runs each step, records ✓ / ✗ / skipped, prints a summary and exits non-zero if any step failed. `check-calm.sh` is a set of `grep -rnE` rules over `App/` and `Packages/` Swift sources and string catalogs, minus the design-system package for colour rules, with an allowlist (`scripts/calm-allowlist.txt`, one `path:line  # reason` per line).
+**Milestone:** M1 First Bloom, ticket 2. Blocked by PTL-8 (`app-test.sh`) and PTL-11 (snapshots run inside `swift-test.sh`).
 
-### Files / areas
-- `scripts/qa.sh`
-- `scripts/check-calm.sh`
-- `scripts/calm-allowlist.txt`
-- `scripts/env.sh` — reuse it to locate Xcode for the `xcodebuild` step
+**Approach.** As in the earlier plan, updated by the master plan's decisions.
+- `scripts/qa.sh` runs in order: `scripts/tk validate` · `bun test tools/tk` · `scripts/swift-test.sh` · SwiftLint (errors fail, warnings shown) · `scripts/app-test.sh` · `scripts/check-calm.sh` · `cd web && bun run check` only when `web/` differs from `staging` (else "skipped: unchanged"). Missing optional tools are "skipped", never failures. Ends with a ✓ / ✗ / skipped line per step and the time taken; exits non-zero on any ✗.
+- `.swiftlint.yml` tuned to our style: short maths identifiers (`r`, `c`, `d`, …) and the engine's type names allowed (460 of today's 488 errors), real-issue rules kept on. Excludes `.build`, `out`, `web`, generated files. Any remaining real errors in the engine are fixed, not silenced. No formatter step.
+- `scripts/check-calm.sh` over `App/` and `Packages/` Swift sources and `.xcstrings`: user-facing literals in `Text` / `Label` / `Button` / `Toggle` / `.accessibilityLabel` must exist as keys in the committed String Catalog, and `Text(verbatim:)` fails; raw colours (`Color(red:…)`, hex literals, `Color.red` and other system colours, `UIColor(…)`) fail outside `Packages/PetalKit`; stress words ("Game Over", "Wrong!", "Hurry", "Time's up", "Failed", …) fail anywhere. `scripts/calm-allowlist.txt` holds `path:line  # reason` exceptions. Every failure names the file and line.
+- `docs/Workflow.md` § The gate and `docs/local-dev.md` point at `qa.sh`.
 
-### Branch
-`chore/ptl-7-qa-gate`
+**Touches:** `scripts/qa.sh`, `scripts/check-calm.sh`, `scripts/calm-allowlist.txt` (new), `.swiftlint.yml` (new), `docs/Workflow.md`, `docs/local-dev.md`; engine files only for real lint errors.
+**Tests:** the five QA test points with scratch files on the branch (removed before the commit); `qa.sh` on a clean tree; the "skipped" path with `swiftlint` hidden from `PATH`.
+**`playtest`:** no. **Calm risks:** none; this is the Calm Contract's guard. **Vibe check:** chill, harsh words and stray colours can't slip into her app.
 
-### QA
-Walk the QA test points with scratch files on the branch (removed before merge); run both scripts on a clean tree; confirm the "skipped" path by hiding a tool from `PATH`.
-
-### Vibe check
-Chill: the guard catches harsh words and stray colours so nothing stressful slips into her app.
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
@@ -64,3 +60,4 @@ Chill: the guard catches harsh words and stray colours so nothing stressful slip
 - 2026-11-02 19:46 · brody · milestone: QA gate → M0 Seedling
 - 2026-12-18 16:48 · claude · milestone: M0 Seedling → M1 First Bloom
 - 2026-12-18 16:48 · claude · blocked_by: +PTL-8 +PTL-11
+- 2026-12-18 16:49 · claude · plan revised
