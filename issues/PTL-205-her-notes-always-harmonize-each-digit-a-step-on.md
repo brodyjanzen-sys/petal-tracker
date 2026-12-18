@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: milestone/web-m2-avril-and-xtal
 created: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-18
 ---
 
 ## User story
@@ -96,3 +96,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 12:14 · brody · comment: Brody (try-it): happy
 - 2026-11-14 12:14 · claude · status: QA → In Review
 - 2026-11-14 12:28 · claude · comment: Review: 3, 8, 9 fixed (Chime Tree strictly rises — regression test fails pre-fix; one ladder per tap; shared tonesBetween). 4 dismissed (9 ms tape delay below audibility). Security: none.
+- 2026-12-18 14:23 · claude · comment: Canceled by Brody 2026-12-18: the music doesn't sound good enough to ship. The code is kept as git tag archive/web-m2-avril-and-xtal; music is revisited in the native app (project sound).
