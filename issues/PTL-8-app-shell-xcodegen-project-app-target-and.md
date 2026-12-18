@@ -12,7 +12,7 @@ parent: null
 blocked_by: [PTL-4]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -38,8 +38,24 @@ As Brody, I want a real iPhone app that builds from a text-defined project and b
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M0 Seedling, ticket 4. Blocked by PTL-4.
+
+**Approach.**
+- `App/project.yml` (XcodeGen; the generated `Petal.xcodeproj` stays gitignored): app target `Petal`, iOS 26.0, Swift 6 language mode with complete strict concurrency, bundle id `com.brodyjanzen.petal`, display name from PTL-14, simulator only with no signing team (the ship project adds signing). `PetalTests` unit-test target (Swift Testing). Scheme `Petal` with the test action.
+- Local packages: `SudokuEngine` and a new **seed `Packages/PetalKit`** (iOS 26 + macOS 26, so it tests with `swift test`): Dawn and Moonlight sky tokens only, a `SkyBackground` view, and a theme that follows the system light/dark setting. PTL-33 grows it into the full token set later. Audio, Progression and World arrive with their projects.
+- Launch view: the sky gradient full-bleed, wordless (VoiceOver label from the String Catalog). At launch a small model generates one puzzle with the engine off the main thread to prove the wiring; nothing of it shows yet. A `#Preview` of the launch view for PTL-10.
+- `Localizable.xcstrings` and `InfoPlist.xcstrings` from day one. Launch screen background = Dawn sky top (asset-catalog colour).
+- `scripts/env.sh` gains the default simulator (`PETAL_SIM`, closest to her phone from PTL-13, falls back to the first available iPhone) and `scripts/app-test.sh` (`xcodegen` + `xcodebuild build test` on it, one command). `.gitignore` already ignores `App/*.xcodeproj`.
+- Docs: `docs/local-dev.md` (app-test), `docs/architecture.md` (PetalKit seed).
+
+**Design source:** `design/brief.md` § Colours (Blossom Dawn sky `#D6DBF7` → `#F2DFF0` → `#FFEEDD`; Moonlight `#262449` → `#4A3F7A`), matching `web/src/styles.css`.
+**Touches:** `App/` (new: `project.yml`, `Petal/`, `PetalTests/`), `Packages/PetalKit/` (new), `scripts/env.sh`, `scripts/app-test.sh` (new), `docs/local-dev.md`, `docs/architecture.md`.
+**Tests & screenshots:** `bash scripts/app-test.sh` output (PetalTests: the launch model produces a valid, uniquely solvable puzzle); `bash scripts/swift-test.sh PetalKit`; simulator screenshots in light and dark, read; a fresh clone in the scratchpad runs `app-test.sh` with no manual Xcode steps.
+**`playtest`:** no. **Calm risks:** none (wordless, no motion, no sound). **Vibe check:** chill, a calm dawn sky and nothing else.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
+- 2026-12-18 16:49 · claude · plan revised
