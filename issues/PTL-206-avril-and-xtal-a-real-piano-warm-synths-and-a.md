@@ -1,7 +1,7 @@
 ---
 id: PTL-206
 title: "Avril & Xtal: a real piano, warm synths and a real space for Petal's music"
-status: In Review
+status: Canceled
 priority: high
 project: web
 milestone: "M2 Avril & Xtal"
@@ -117,3 +117,4 @@ Part of the Web M2 Avril & Xtal milestone plan: tracker/plans/web-m2-avril-and-x
 - 2026-11-14 12:14 · claude · status: QA → In Review
 - 2026-11-14 12:28 · claude · comment: Review: 1, 2, 5, 6 fixed (piano tail fades before a clashing chord; decorative notes free their slot sooner; sparkle stays on chimes; failed load stops early — all tested, new tests fail pre-fix). 7 → PTL-207 (Backlog). Security (manual): no findings.
 - 2026-12-18 14:23 · claude · comment: Canceled by Brody 2026-12-18: the music doesn't sound good enough to ship. The code is kept as git tag archive/web-m2-avril-and-xtal; music is revisited in the native app (project sound).
+- 2026-12-18 14:23 · brody · status: In Review → Canceled
