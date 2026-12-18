@@ -1,7 +1,7 @@
 ---
 id: PTL-10
 title: "Connect MobileBuildMCP and Xcode's MCP bridge"
-status: Awaiting Approval
+status: Ready for Development
 priority: high
 project: foundations
 milestone: M0 Seedling
@@ -50,3 +50,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:48 · claude · blocked_by: +PTL-8
 - 2026-12-18 16:49 · claude · plan revised
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
+- 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
