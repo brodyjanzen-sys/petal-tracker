@@ -20,7 +20,8 @@ tracker/
   team.yml              team, members, statuses, priorities, labels, estimates, initiatives
   projects/<slug>.md    one file per project (frontmatter + description)
   issues/PTL-<n>-<slug>.md   one file per issue
-  plans/<project>-<m>.md     milestone plans written by /milestone-work (draft → approved)
+  plans/<project>.md         master plans written by /project-plan (draft → approved); older
+                        <project>-<m>.md files are the web app's milestone plans, kept as history
   out/                  generated board (ignored)
 ```
 
