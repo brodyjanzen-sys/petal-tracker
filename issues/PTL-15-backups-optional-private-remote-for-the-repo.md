@@ -1,7 +1,7 @@
 ---
 id: PTL-15
 title: "Backups: optional private remote for the repo and tracker"
-status: Todo
+status: Awaiting Approval
 priority: low
 project: foundations
 milestone: M1 First Bloom
@@ -46,3 +46,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 
 - 2026-11-02 19:52 · claude · created in Todo
 - 2026-12-18 16:49 · claude · plan revised
+- 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
