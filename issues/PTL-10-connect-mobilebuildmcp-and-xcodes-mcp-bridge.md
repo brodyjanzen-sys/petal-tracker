@@ -34,9 +34,18 @@ As Brody, I want Claude to be able to build, run, tap and screenshot the app its
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M0 Seedling, ticket 6. Blocked by PTL-4 and PTL-8. Human step.
+
+**Approach.** Before the M0 run Brody installs and adds both connectors (new MCP servers load only when a session starts), with the commands in `docs/local-dev.md` § One-time setup, step 3, checked against MobileBuildMCP's README on 2026-12-18: `brew tap getsentry/xcodebuildmcp && brew install mobilebuildmcp`, `claude mcp add MobileBuildMCP -- mobilebuildmcp mcp` (Homebrew form; the README's npx form is `claude mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`); Xcode → Settings → Intelligence → enable the MCP server, `claude mcp add --transport stdio xcode -- xcrun mcpbridge`. Brody runs them himself (agents don't change Claude's own config). In the run, after PTL-8/9: launch the app, tap the screen and capture a screenshot through MobileBuildMCP, and render the launch view's `#Preview` through the Xcode bridge. Whatever actually worked goes into `docs/local-dev.md` and the devlog. If they aren't installed by then, walk Brody through it at the end of the run and do the demo at the start of the next session.
+
+**Touches:** `docs/local-dev.md`, `docs/devlog.md`.
+**Tests & screenshots:** the MCP tools listed in the session; a screenshot returned through them, read; the preview render, read.
+**`playtest`:** no. **Calm risks:** none. **Vibe check:** fun, Claude sees its own work, so tuning the feel goes faster.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
 - 2026-12-18 16:48 · claude · blocked_by: +PTL-8
+- 2026-12-18 16:49 · claude · plan revised
