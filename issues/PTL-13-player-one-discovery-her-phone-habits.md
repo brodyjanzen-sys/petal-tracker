@@ -36,9 +36,18 @@ As Brody, I want to answer a short questionnaire about her, so Petal can be desi
 
 ## Plan
 
-_Plan via /ticket-plan._
+**Milestone:** M0 Seedling, ticket 2, asked in the same sitting as PTL-14 at the run's start (no blockers).
+
+**Approach.** One chat sitting with Brody (AskUserQuestion where it helps): her iPhone model and iOS version; her current sudoku app, usual difficulty, when and where she plays, sound on or off; what she loves and what bugs her in the web app v0.4.0 and whether she plays it with sound (folded in from PTL-12). Non-personal answers go on this ticket and into `docs/vision.md` (§ Known), `design/brief.md` and, for sound habits, `docs/game-design/audio.md`. Personal material (names, dates, songs, notes) goes only into the gitignored `App/Personal/Secrets.local.json`. This ticket creates its shape, `App/Personal/Secrets.example.json` (keys from `docs/game-design/secrets.md`, empty values). Her model sets the default simulator in `scripts/env.sh` (built by PTL-8); her iOS version confirms the iOS 26 target.
+
+**Touches:** `App/Personal/Secrets.example.json` (new), `docs/vision.md`, `design/brief.md`, `docs/game-design/audio.md`.
+**Tests:** `git check-ignore App/Personal/Secrets.local.json`; `git diff --cached` read before the commit for any personal content; deployment target ≤ her iOS.
+**`playtest`:** no. **Calm risks:** personal content reaching git or the tracker. **Vibe check:** girly, Petal made for her specifically.
+
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:52 · claude · created in Todo
 - 2026-12-18 16:48 · claude · milestone: M1 First Bloom → M0 Seedling
+- 2026-12-18 16:49 · claude · plan revised
