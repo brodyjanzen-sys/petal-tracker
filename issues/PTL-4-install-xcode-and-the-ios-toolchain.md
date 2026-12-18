@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -37,32 +37,19 @@ As Brody, I want Xcode and the iOS tools installed on my Mac, so that agents can
 
 ## Plan
 
-### Approach
-A human step: the download needs Brody's Apple ID and the install prompts need his Mac password, so an agent walks him through it in plain language and records each step in `docs/devlog.md`. `docs/local-dev.md` § One-time setup is the step-by-step; if it and this ticket ever disagree, the doc wins and this ticket is updated.
+**Milestone:** M0 Seedling, ticket 1 (no blockers). Human step, mostly done.
 
-1. Install Xcode (App Store, or the `.xip` from developer.apple.com) — a long download, so start it first.
-2. Open Xcode once: agree to the license, add the iOS platform (simulator) when offered.
-3. Terminal: `sudo xcode-select -s /Applications/Xcode.app`.
-4. Terminal: `brew install xcodegen swiftlint swiftformat`.
-5. Paste the version output into `scripts/tk comment PTL-4 "…"`, then Brody moves this to Done.
+**Approach.** Already in place (checked 2026-12-18): Xcode 27.3 (27C47) in /Applications and selected, license accepted, iOS 27.3 simulator runtime, `xcodegen` 2.49.1, `swiftlint` 0.65.1; `bash scripts/swift-test.sh` passes with full Xcode (engine 92/92). No `swiftformat`: the gate uses SwiftLint only (master plan § Decisions). Left: re-run the version commands, record them with `scripts/tk comment PTL-4 "…"`, add a devlog entry for the install (it isn't logged yet).
 
-### Files / areas
-None in the repo — machine setup only (plus a `docs/devlog.md` entry).
+**Touches:** `docs/devlog.md`.
+**Tests:** the QA test points' version commands; `bash scripts/swift-test.sh`.
+**`playtest`:** no. **Calm risks:** none. **Vibe check:** chill, nothing left for Brody to do but read the versions.
 
-### Branch
-None — no code changes.
-
-### Unblocks
-The app shell (XcodeGen project + SwiftUI target) and the `xcodebuild test` step of the QA gate (PTL-7).
-
-### QA
-Run the version commands in the QA test points; an agent re-runs `bash scripts/swift-test.sh` afterwards.
-
-### Vibe check
-Chill: one sitting with a cup of tea, no surprises; the agent explains every prompt before it appears.
+Part of the foundations master plan: tracker/plans/foundations.md
 
 ## Activity
 
 - 2026-11-02 19:38 · brody · created in Todo
 - 2026-11-02 19:38 · ios-engineer · plan written
 - 2026-11-02 19:46 · brody · milestone: Toolchain → M0 Seedling
+- 2026-12-18 16:49 · claude · plan revised
