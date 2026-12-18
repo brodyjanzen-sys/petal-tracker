@@ -12,7 +12,7 @@ parent: null
 blocked_by: []
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -38,3 +38,4 @@ _No plan yet._
 ## Activity
 
 - 2026-11-02 19:58 · claude · created in Todo
+- 2026-12-18 14:23 · claude · comment: Canceled by Brody 2026-12-18: there's no Christmas deadline. The native app ships when it's ready, project by project.
