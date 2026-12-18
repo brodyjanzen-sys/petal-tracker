@@ -4,15 +4,15 @@ title: "QA gate & calm guard scripts"
 status: Todo
 priority: high
 project: foundations
-milestone: M0 Seedling
+milestone: M1 First Bloom
 labels: [infra]
 assignee: qa-playtester
 estimate: 3
 parent: null
-blocked_by: []
+blocked_by: [PTL-8, PTL-11]
 branch: null
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ## User story
@@ -62,3 +62,5 @@ Chill: the guard catches harsh words and stray colours so nothing stressful slip
 - 2026-11-02 19:38 · brody · created in Todo
 - 2026-11-02 19:38 · qa-playtester · plan written
 - 2026-11-02 19:46 · brody · milestone: QA gate → M0 Seedling
+- 2026-12-18 16:48 · claude · milestone: M0 Seedling → M1 First Bloom
+- 2026-12-18 16:48 · claude · blocked_by: +PTL-8 +PTL-11
