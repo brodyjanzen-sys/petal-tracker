@@ -1,7 +1,7 @@
 ---
 id: PTL-14
 title: "Choose the app's real name & bundle id"
-status: Awaiting Approval
+status: Ready for Development
 priority: medium
 project: foundations
 milestone: M0 Seedling
@@ -48,3 +48,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:48 · claude · milestone: M1 First Bloom → M0 Seedling
 - 2026-12-18 16:49 · claude · plan revised
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
+- 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
