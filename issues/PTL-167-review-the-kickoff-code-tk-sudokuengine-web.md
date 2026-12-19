@@ -65,3 +65,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
   Ticketed (Backlog, foundations): PTL-208, atomic takeover of a stale lock (a crash plus two simultaneous waiters can create duplicate ids; needs an atomic-steal protocol and a deterministic race test, too big for here). PTL-209, keep secret tickets out of the board page source and /api/data (changes how spoilers work, so it's Brody's call).
   Dismissed: none. bun test tools/tk 20/20.
 - 2026-12-18 23:21 · claude · status: In Progress → QA
+- 2026-12-18 23:21 · claude · comment: built on milestone/foundations-m1
