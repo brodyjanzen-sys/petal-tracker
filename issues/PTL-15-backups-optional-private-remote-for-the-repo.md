@@ -49,3 +49,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
+- 2026-12-18 23:12 · claude · comment: Built on milestone/foundations-m1 (c6d1a3d): local-dev.md § Backups and an ADR 0002 update note. Checked: `git ls-files | grep -i secrets.local` prints nothing in the code repo and in tracker/; Secrets.local.json is ignored by .gitignore:28. Tracker has no remote yet. Still open: Brody adds the private petal-tracker repo as the tracker's remote and says "push" (in chat, never inside a command).
