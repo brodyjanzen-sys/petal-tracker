@@ -55,3 +55,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 22:57 · claude · status: Ready for Development → In Progress
 - 2026-12-18 22:57 · claude · branch: none → milestone/foundations-m1
+- 2026-12-18 23:01 · claude · comment: Built on milestone/foundations-m1 (51cd29b). PetalSnapshot renders at 3x to out/snapshots/, compares to References/ (2/255 on 99.9% of pixels), writes a .diff.png on mismatch. Checks: 8/8 PetalKit tests with Xcode and with Command Line Tools only; changing Dawn's middle token failed with '2158112 of 3013524 pixels (71.6%) differ… largest 10/255', reverting passed. Small drift fixed in place: PetalKit's #Preview blocks (from PTL-8) needed Xcode's macro plugin and broke the CLT build, so they're PreviewProvider now (the app's own #Preview stays).
