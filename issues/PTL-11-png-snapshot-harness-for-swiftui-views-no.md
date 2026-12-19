@@ -1,7 +1,7 @@
 ---
 id: PTL-11
 title: "PNG snapshot harness for SwiftUI views (no simulator needed)"
-status: Ready for Development
+status: In Progress
 priority: high
 project: foundations
 milestone: M1 First Bloom
@@ -53,3 +53,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
+- 2026-12-18 22:57 · claude · status: Ready for Development → In Progress
