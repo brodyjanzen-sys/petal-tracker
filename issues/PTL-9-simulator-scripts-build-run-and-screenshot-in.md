@@ -1,7 +1,7 @@
 ---
 id: PTL-9
 title: "Simulator scripts: build, run & screenshot in one command"
-status: Ready for Development
+status: In Progress
 priority: high
 project: foundations
 milestone: M0 Seedling
@@ -54,3 +54,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
+- 2026-12-18 22:47 · claude · status: Ready for Development → In Progress
