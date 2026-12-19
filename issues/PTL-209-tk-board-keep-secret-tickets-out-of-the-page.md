@@ -39,3 +39,4 @@ _No plan yet._
 
 - 2026-12-18 23:20 · claude · created in Backlog
 - 2026-12-18 23:27 · claude · status: Backlog → Todo
+- 2026-12-18 23:27 · brody · comment: Brody 2026-12-18: yes, schedule it, before real surprises go into the secrets project. PTL-126 (secrets framework) now waits on it.
