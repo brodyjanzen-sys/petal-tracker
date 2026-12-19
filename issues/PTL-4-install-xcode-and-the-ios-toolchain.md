@@ -58,3 +58,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 22:18 · brody · status: Ready for Development → In Progress
 - 2026-12-18 22:18 · claude · branch: none → milestone/foundations-m0
+- 2026-12-18 22:19 · claude · comment: Toolchain recorded 2026-12-18: Xcode 27.3 (27C47) at /Applications/Xcode.app, selected without sudo; Apple Swift 6.4.4; iOS 27.3 simulator runtime (24C64) with iPhone 17/17e/Air/18 Pro/18 Pro Max sims; xcodegen 2.49.1; swiftlint 0.65.1; no swiftformat (SwiftLint only, master plan § Decisions). bash scripts/swift-test.sh with full Xcode: SudokuEngine 92 tests in 14 suites passed. (The move to In Progress above was recorded as brody; it was claude, TK_ACTOR unset.)
