@@ -1,7 +1,7 @@
 ---
 id: PTL-10
 title: "Connect MobileBuildMCP and Xcode's MCP bridge"
-status: QA
+status: Ready to Merge
 priority: high
 project: foundations
 milestone: M0 Seedling
@@ -56,3 +56,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 22:52 · claude · status: Ready for Development → QA
 - 2026-12-18 22:52 · claude · comment: built on milestone/foundations-m0
 - 2026-12-18 22:56 · claude · comment: merged into project/foundations as 60428ad
+- 2026-12-18 22:56 · claude · status: QA → Ready to Merge
