@@ -1,7 +1,7 @@
 ---
 id: PTL-8
 title: "App shell: XcodeGen project, app target & package wiring"
-status: Ready for Development
+status: In Progress
 priority: urgent
 project: foundations
 milestone: M0 Seedling
@@ -62,3 +62,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
+- 2026-12-18 22:42 · claude · status: Ready for Development → In Progress
