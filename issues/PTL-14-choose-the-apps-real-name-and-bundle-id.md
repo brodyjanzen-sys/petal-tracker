@@ -55,3 +55,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 22:42 · claude · comment: Brody picked **Nine Petals** from the shortlist (2026-12-18). Display name set in PTL-8's InfoPlist.xcstrings; codename Petal stays for targets, scheme and code.
 - 2026-12-18 22:52 · claude · status: In Progress → QA
 - 2026-12-18 22:52 · claude · comment: built on milestone/foundations-m0
+- 2026-12-18 22:56 · claude · comment: merged into project/foundations as 60428ad
