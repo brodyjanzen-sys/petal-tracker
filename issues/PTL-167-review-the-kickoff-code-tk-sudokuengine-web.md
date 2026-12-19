@@ -1,7 +1,7 @@
 ---
 id: PTL-167
 title: "Review the kickoff code (tk, SudokuEngine) — merged before review"
-status: Ready for Development
+status: In Progress
 priority: high
 project: foundations
 milestone: M1 First Bloom
@@ -52,3 +52,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · claude · status: Todo → Awaiting Approval
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
+- 2026-12-18 23:11 · claude · status: Ready for Development → In Progress
