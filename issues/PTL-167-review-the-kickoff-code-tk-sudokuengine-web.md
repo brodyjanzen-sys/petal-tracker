@@ -54,3 +54,13 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 23:11 · claude · status: Ready for Development → In Progress
 - 2026-12-18 23:11 · claude · branch: none → milestone/foundations-m1
+- 2026-12-18 23:20 · claude · comment: Findings summary (/code-review over tools/tk + Packages/SudokuEngine; /security-review can't take a path, it only reviews a branch diff against origin/HEAD, so tk serve got a careful manual security read instead, which the code review's own security finding matched). Built on milestone/foundations-m1.
+  Fixed (each with a test shown failing first, then passing):
+  1. Engine: Grid("5️…") crashed on a decorated/keycap digit (asciiValue! = nil). Now throws .invalidCharacter. Test rejectsDecoratedDigits: crashed before, passes after; engine 93/93 incl. soundness. (49e90a0)
+  2. tk serve: no Host check, so a DNS-rebound page could read /api/data (secret tickets too), read repo files and move issues. Now answers only on 127.0.0.1/localhost/[::1] at its own port. (9f4b963)
+  3. tk serve: /repo/ served gitignored files, including App/Personal/Secrets.local.json. Now anything git ignores is 404 (tracker files ask the tracker's git). (9f4b963)
+  4. tk serve: content-type check was includes('application/json'); now the exact type. Origin 'null' refused. (9f4b963)
+  5. Markdown: a [link](…) inside a bare URL nested inside its href and could add an onmouseover attribute (stored XSS on the board). URL patterns no longer match stash placeholders. (2d5cd1b)
+  6. tk plan / tk new --body-file: a section ending inside an unclosed code fence swallowed ## Activity on the next read. Fences are now closed on save. (2d5cd1b)
+  Ticketed (Backlog, foundations): PTL-208, atomic takeover of a stale lock (a crash plus two simultaneous waiters can create duplicate ids; needs an atomic-steal protocol and a deterministic race test, too big for here). PTL-209, keep secret tickets out of the board page source and /api/data (changes how spoilers work, so it's Brody's call).
+  Dismissed: none. bun test tools/tk 20/20.
