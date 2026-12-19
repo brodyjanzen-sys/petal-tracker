@@ -56,3 +56,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 22:41 · claude · status: Ready for Development → In Progress
 - 2026-12-18 22:41 · claude · branch: none → milestone/foundations-m0
+- 2026-12-18 22:42 · claude · comment: Answers (Brody, in chat 2026-12-18): iPhone 15 Pro on iOS 27.x (6.1", 393×852 pt) → iOS 26 target fits; default simulator becomes an iPhone 15 Pro on iOS 27.3 (exact match). Plays at Medium. Sound on. Still open (Brody skipped for now): the sudoku app she used before, when/where she plays, what she loves and what bugs her in the web app. Added App/Personal/Secrets.example.json (keys only; Secrets.local.json confirmed gitignored via git check-ignore). Findings recorded in docs/vision.md § Who it's for, design/brief.md (her screen), docs/game-design/audio.md §1. No personal content in git or here.
