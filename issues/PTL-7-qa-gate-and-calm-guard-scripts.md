@@ -1,7 +1,7 @@
 ---
 id: PTL-7
 title: "QA gate & calm guard scripts"
-status: In Progress
+status: QA
 priority: high
 project: foundations
 milestone: M1 First Bloom
@@ -67,3 +67,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 23:01 · claude · status: Ready for Development → In Progress
 - 2026-12-18 23:01 · claude · branch: none → milestone/foundations-m1
 - 2026-12-18 23:10 · claude · comment: Built on milestone/foundations-m1 (b83f3ba). qa.sh on a clean tree: ✓ tk validate (207 issues) · ✓ tk tests 13/13 · ✓ Swift packages 100 tests · ✓ SwiftLint 0 errors, 17 warnings · ✓ app built + 2 tests · ✓ calm guard · – web skipped (unchanged), ~50 s. QA points: scratch Text("Game Over") → fails at file:line ([stress] + [words]); Color(red:) in App fails, inside PetalKit passes; tracker status 'Sort Of Ready' → ✗ tk validate '1 error', exit 1; swiftlint hidden from PATH → '– SwiftLint skipped', exit 0; web/ touched → web check runs (619 pass · typecheck · build). Also: Text(verbatim:) fails, interpolated text matches its %lld catalog key, stress words inside .xcstrings fail, allowlist lines without a reason are refused. Lint tuning: 461 short-maths-name errors cleared by identifier_name min 1; the engine's chain/logic-table complexity (21–27) and one 4-tuple are inherent to the search code, so complexity errors at 35 and tuples at 6, still warnings above 15/4; the one real naming issue (where_ in SoundnessTests) renamed. Stress words are checked in App string literals, on-screen text anywhere, and every String Catalog; engine identifiers like wrongLength aren't user-facing so aren't scanned.
+- 2026-12-18 23:21 · claude · status: In Progress → QA
