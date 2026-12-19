@@ -10,7 +10,7 @@ assignee: brody
 estimate: 1
 parent: null
 blocked_by: []
-branch: null
+branch: milestone/foundations-m1
 created: 2026-11-02
 updated: 2026-12-18
 ---
@@ -52,3 +52,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 23:12 · claude · comment: Built on milestone/foundations-m1 (c6d1a3d): local-dev.md § Backups and an ADR 0002 update note. Checked: `git ls-files | grep -i secrets.local` prints nothing in the code repo and in tracker/; Secrets.local.json is ignored by .gitignore:28. Tracker has no remote yet. Still open: Brody adds the private petal-tracker repo as the tracker's remote and says "push" (in chat, never inside a command).
 - 2026-12-18 23:21 · claude · status: Ready for Development → QA
 - 2026-12-18 23:21 · claude · comment: built on milestone/foundations-m1
+- 2026-12-18 23:21 · claude · branch: none → milestone/foundations-m1
