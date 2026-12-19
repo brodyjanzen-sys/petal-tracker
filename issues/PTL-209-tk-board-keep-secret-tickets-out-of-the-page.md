@@ -1,7 +1,7 @@
 ---
 id: PTL-209
 title: "tk board: keep secret tickets out of the page source and /api/data"
-status: Backlog
+status: Todo
 priority: medium
 project: foundations
 milestone: null
@@ -38,3 +38,4 @@ _No plan yet._
 ## Activity
 
 - 2026-12-18 23:20 · claude · created in Backlog
+- 2026-12-18 23:27 · claude · status: Backlog → Todo
