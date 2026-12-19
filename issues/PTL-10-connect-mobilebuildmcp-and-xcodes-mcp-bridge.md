@@ -1,7 +1,7 @@
 ---
 id: PTL-10
 title: "Connect MobileBuildMCP and Xcode's MCP bridge"
-status: Ready for Development
+status: QA
 priority: high
 project: foundations
 milestone: M0 Seedling
@@ -53,3 +53,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 22:52 · claude · comment: Built on milestone/foundations-m0 (5035b32). MobileBuildMCP: session defaults set; build_run_sim SUCCEEDED (6 s, 0 warnings) on Petal iPhone 15 Pro; screenshot + snapshot_ui returned and read. Xcode bridge: XcodeOpenWorkspace OK; RenderPreview rendered LaunchView 'Moonlight' on iPhone 15 Pro (iOS 27.3), read; tap via DeviceInteractionSynthesize 't 196 426' reached the running app (hierarchy shows 'Nine Petals', label 'A soft dawn sky'). Drift from the plan: MobileBuildMCP's tap tools are an optional workflow that's off, so the tap went through Xcode's bridge instead; nothing for Brody to change. Steps in docs/local-dev.md § One-time setup step 3 and the devlog.
+- 2026-12-18 22:52 · claude · status: Ready for Development → QA
