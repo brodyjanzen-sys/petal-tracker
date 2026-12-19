@@ -10,7 +10,7 @@ assignee: ios-engineer
 estimate: 3
 parent: null
 blocked_by: [PTL-8]
-branch: null
+branch: milestone/foundations-m1
 created: 2026-11-02
 updated: 2026-12-18
 ---
@@ -54,3 +54,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 22:57 · claude · status: Ready for Development → In Progress
+- 2026-12-18 22:57 · claude · branch: none → milestone/foundations-m1
