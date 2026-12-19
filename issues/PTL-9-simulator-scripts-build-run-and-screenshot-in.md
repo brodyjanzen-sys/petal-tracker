@@ -58,3 +58,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 22:47 · claude · branch: none → milestone/foundations-m0
 - 2026-12-18 22:49 · claude · comment: Built on milestone/foundations-m0 (a78995a). From a shut-down simulator: run-sim.sh woke it, built, installed and launched Petal in ~8 s. shoot.sh wrote out/screens/ptl9-dawn.png and ptl9-moonlight.png (--dark), both read, and put the simulator back in light mode. With DEVELOPER_DIR=/Library/Developer/CommandLineTools all three scripts print a fix-it message and exit 1; a missing simulator name falls back to the first iPhone. Found: Xcode 27.3 has no Simulator.app; DeviceHub.app (Xcode/Contents/Applications) replaces it, so run-sim.sh opens DeviceHub (Simulator.app on older Xcodes).
 - 2026-12-18 22:52 · claude · status: In Progress → QA
+- 2026-12-18 22:52 · claude · comment: built on milestone/foundations-m0
