@@ -10,7 +10,7 @@ assignee: brody
 estimate: 2
 parent: null
 blocked_by: []
-branch: null
+branch: milestone/foundations-m0
 created: 2026-11-02
 updated: 2026-12-18
 ---
@@ -57,3 +57,4 @@ Part of the foundations master plan: tracker/plans/foundations.md
 - 2026-12-18 16:49 · brody · status: Awaiting Approval → Ready for Development
 - 2026-12-18 16:49 · brody · comment: approved in chat — master plan
 - 2026-12-18 22:18 · brody · status: Ready for Development → In Progress
+- 2026-12-18 22:18 · claude · branch: none → milestone/foundations-m0
